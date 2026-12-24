@@ -50,8 +50,7 @@
 /* Outside the layers, so that it holds in every theme: a long title still takes two lines on a phone */
 @media (max-width: 480px) { .title-row h1[data-long] { font-size: 1.45rem; hyphens: manual; } }
 
-/* A pressed card grows into the calculator, and back. boot.ts names the two ends */
-@view-transition { navigation: auto; }
+/* A pressed card grows into the calculator, and back. The layout turns them on, boot.ts names the two ends */
 ::view-transition { pointer-events: none; }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.18s; }
 ::view-transition-group(card) { animation-duration: 0.32s; animation-timing-function: cubic-bezier(0.25, 1, 0.4, 1); }

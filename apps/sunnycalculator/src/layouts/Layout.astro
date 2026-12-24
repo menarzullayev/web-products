@@ -32,6 +32,8 @@ const data = JSON.stringify({ lang, languages, index: `/calculators.${lang}.json
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {/* Before anything else: Chrome decides about the transition before the stylesheet has arrived */}
+    {!embed && <style is:inline set:html="@view-transition{navigation:auto}" />}
     <script is:inline set:html={boot} />
     <noscript><link rel="stylesheet" href={themes[SITE.theme]} /></noscript>
     <title>{title}</title>

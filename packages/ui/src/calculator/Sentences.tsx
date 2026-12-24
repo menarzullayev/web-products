@@ -23,7 +23,8 @@ export function Sentences({ def, raw, prefs, t, onInput }: SentenceProps) {
                 const id = /^\{(\w+)\}$/.exec(part)?.[1];
                 if (!id) return part;
                 const value = raw[id] ?? '';
-                return <input key={id} type="text" inputMode="decimal" autocomplete="off" aria-label={`${t(`mode.${mode}`)}: ${t(`field.${id}`)}`} size={Math.max(4, value.length + 1)} value={value} onInput={(e) => onInput({ mode, [id]: e.currentTarget.value })} />;
+                // Not `size`: that follows the font, so the words would jump when the web font arrives
+                return <input key={id} type="text" inputMode="decimal" autocomplete="off" aria-label={`${t(`mode.${mode}`)}: ${t(`field.${id}`)}`} style={{ width: `calc(${Math.max(4, value.length + 1)} * 0.65em + 28px)` }} value={value} onInput={(e) => onInput({ mode, [id]: e.currentTarget.value })} />;
               })}{' '}
             <output>{out.ok ? formatVal(out.result.main, prefs, t) : '—'}</output>
           </p>

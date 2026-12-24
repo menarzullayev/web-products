@@ -133,22 +133,30 @@ test.describe('the light behind the page', () => {
   });
 });
 
-test('a pressed card and the calculator page are one shape', async ({ page }) => {
+test('a pressed card and the calculator page are one shape, also when the stylesheet is late', async ({ page }) => {
+  const problems: string[] = [];
+  page.on('pageerror', (e) => problems.push(e.message));
   await page.addInitScript(() => {
     addEventListener('pagereveal', (e) => {
-      const vt = (e as unknown as { viewTransition: object | null }).viewTransition;
-      // After the page's own listener
-      setTimeout(() => sessionStorage.setItem('seen', vt ? document.getElementById('calculator')!.style.viewTransitionName : 'none'));
+      const w = window as unknown as { seen: string };
+      const vt = (e as unknown as { viewTransition: { ready: Promise<void> } | null }).viewTransition;
+      w.seen = 'none';
+      vt?.ready.then(() => (w.seen = document.getElementById('calculator')!.style.viewTransitionName), (x: Error) => (w.seen = x.message));
     });
   });
-  const able = await page.evaluate(() => 'onpagereveal' in window);
   await open(page, '/');
+  const able = await page.evaluate(() => 'onpagereveal' in window);
+  await page.route(/Layout\.[\w-]+\.css/, async (r) => {
+    await new Promise((f) => setTimeout(f, 300));
+    await r.continue();
+  });
   const card = page.locator('#cards a[href="/percentage-calculator"]');
   await card.scrollIntoViewIfNeeded();
   await card.click();
   await expect(page).toHaveURL(/percentage-calculator$/);
   await expect(value(page)).toBeVisible();
-  if (able) expect(await page.evaluate(() => sessionStorage.getItem('seen'))).toBe('card');
+  if (able) await expect.poll(() => page.evaluate(() => (window as unknown as { seen: string }).seen)).toBe('card');
+  expect(problems).toEqual([]);
   // The name is only lent for the transition, and the page works during it
   await page.locator('#calculator input.field-input').first().fill('50');
   await expect.poll(() => page.locator('#calculator').evaluate((e) => e.style.viewTransitionName)).toBe('');

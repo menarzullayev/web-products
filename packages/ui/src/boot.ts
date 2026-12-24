@@ -23,7 +23,8 @@ if(d.referrer.indexOf(location.origin+'/')!==0)D.arrive='';
 var Q=function(u){return[].filter.call(d.querySelectorAll('a.calc-card,.recent a'),function(a){var r=a.getBoundingClientRect();return a.href===u&&r.bottom>0&&r.top<innerHeight&&r.width})[0]},
 C=function(){return d.getElementById('cards')?null:d.getElementById('calculator')},
 N=function(x,o){if(!x.viewTransition)return;if(D.motion==='reduced'){x.viewTransition.skipTransition();return}
-if(o){o.style.viewTransitionName='card';x.viewTransition.finished.finally(function(){o.style.viewTransitionName=''})}};
+x.viewTransition.ready.catch(function(){});var R=function(){if(o)o.style.viewTransitionName=''};
+if(o){o.style.viewTransitionName='card';x.viewTransition.finished.then(R,R)}};
 addEventListener('pageswap',function(x){var a=x.activation;N(x,a&&a.entry&&a.entry.url&&Q(a.entry.url)||C())});
 addEventListener('pagereveal',function(x){var f=w.navigation&&navigation.activation&&navigation.activation.from;D.vt=C()?'in':'out';N(x,C()||f&&Q(f.url))})}
 d.write('<link id="theme-css" rel="stylesheet" href="'+T[th]+'">');
