@@ -34,7 +34,7 @@
     "@types/katex": "^0.16.8",
     "@wp/config": "workspace:*",
     "sharp": "^0.35.6",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vite": "^8.4.5",
     "vitest": "^5.1.2",
     "wrangler": "4.177.0"
