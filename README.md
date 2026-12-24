@@ -19,7 +19,7 @@ pnpm turbo run typecheck test build
 pnpm --filter @wp/sunnycalculator dev
 ```
 
-Browser tests: `pnpm --filter @wp/sunnycalculator build:full`, then `pnpm --filter @wp/sunnycalculator e2e`. How to add a calculator: `docs/AUTHORING.md`. How to translate: `docs/TRANSLATING.md`.
+Browser tests: `pnpm --filter @wp/sunnycalculator build:full`, then `pnpm --filter @wp/sunnycalculator e2e`. A push to `main` runs every check and then deploys; changes to documents only do neither. How to add a calculator: `docs/AUTHORING.md`. How to translate: `docs/TRANSLATING.md`.
 
 ## Notice
 
