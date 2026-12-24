@@ -12,10 +12,10 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with: { fetch-depth: 0 }
-      - uses: pnpm/action-setup@v5
-      - uses: actions/setup-node@v6
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
         with: { node-version: 24, cache: pnpm }
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
@@ -26,7 +26,7 @@ jobs:
       - run: pnpm --filter @wp/sunnycalculator test:build
       - run: pnpm --filter @wp/sunnycalculator exec playwright install --with-deps chromium webkit
       - run: pnpm --filter @wp/sunnycalculator e2e
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         if: failure()
         with: { name: test-results, path: apps/sunnycalculator/test-results }
       # The tests above use a build without IDs. A preview never gets analytics or ads.
@@ -44,7 +44,7 @@ jobs:
           PUBLIC_CF_BEACON: ${{ github.event_name == 'push' && vars.PUBLIC_CF_BEACON || '' }}
           PUBLIC_ADS: ${{ github.event_name == 'push' && vars.PUBLIC_ADS || '' }}
           PUBLIC_POPUNDER: ${{ github.event_name == 'push' && vars.PUBLIC_POPUNDER || 'off' }}
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         with: { name: site, path: apps/sunnycalculator/dist, include-hidden-files: true }
   # Forks and a repository without the Cloudflare secrets skip the deployment instead of failing
   gate:
@@ -63,12 +63,12 @@ jobs:
     if: github.event_name == 'pull_request' && needs.gate.outputs.ready == 'true'
     runs-on: ubuntu-latest
     steps: &upload
-      - uses: actions/checkout@v6
-      - uses: pnpm/action-setup@v5
-      - uses: actions/setup-node@v6
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
         with: { node-version: 24, cache: pnpm }
       - run: pnpm install --frozen-lockfile
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with: { name: site, path: apps/sunnycalculator/dist }
       # Every branch other than main becomes a preview with an address of its own
       - run: pnpm --filter @wp/sunnycalculator exec node deploy.ts "$BRANCH"
