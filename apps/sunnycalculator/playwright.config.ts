@@ -15,11 +15,13 @@ export default defineConfig({
     ? undefined
     : ['dist', 'dist-full'].map((dir, i) => ({ command: `node tests/serve.ts ${port + i} ${dir}`, url: `http://127.0.0.1:${port + i}/`, reuseExistingServer: false })),
   projects: [
-    { name: 'chromium', use: { ...devices['Pixel 7'] }, testIgnore: /performance/ },
+    { name: 'chromium', use: { ...devices['Pixel 7'] }, testIgnore: /performance|themes/ },
+    // Long tests of their own, so that CI can share them out evenly
+    { name: 'themes', use: { ...devices['Pixel 7'] }, testMatch: /themes/ },
     // Theme rules do not depend on the browser; every calculator and feature is still used in WebKit
     { name: 'webkit', use: { ...devices['iPhone 14'] }, testIgnore: /performance|themes|visual/ },
     // Alone and last, so that other tests do not slow the page down
-    { name: 'performance', use: { ...devices['Pixel 7'] }, testMatch: /performance/, dependencies: ['chromium', 'webkit'] },
+    { name: 'performance', use: { ...devices['Pixel 7'] }, testMatch: /performance/, dependencies: ['chromium', 'themes', 'webkit'] },
   ],
 });
 export const FULL = `http://127.0.0.1:${port + 1}`;
