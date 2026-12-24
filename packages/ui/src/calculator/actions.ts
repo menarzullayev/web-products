@@ -115,6 +115,14 @@ export async function image(a: ActionInput) {
     text(formatVal(o, a.prefs, a.t), W - 80, y, 30, '--result-text', '--font-num', 700, 'right', 420);
   });
   text(location.host, W - 40, H - 32, 26, '--muted', '--font', 600, 'right');
+  // The mark of the site before its address: the drawing of icon.svg, scaled to the text
+  c.translate(W - 40 - c.measureText(location.host).width - 52, H - 64);
+  c.scale(0.1, 0.1);
+  c.fill(new Path2D('M168 250a88 88 0 0 1 176 0zM113 298h286a21 21 0 0 1 0 42h-286a21 21 0 0 1 0-42zM113 384h286a21 21 0 0 1 0 42h-286a21 21 0 0 1 0-42z'));
+  c.strokeStyle = c.fillStyle;
+  c.lineWidth = 36;
+  c.lineCap = 'round';
+  c.stroke(new Path2D('M130 250H92M167 161L140 134M256 124V86M345 161L372 134M382 250H420'));
   const blob = await new Promise<Blob | null>((ok) => canvas.toBlob(ok, 'image/png'));
   if (!blob) throw new Error('no image');
   download(`${a.def.id}.png`, blob);

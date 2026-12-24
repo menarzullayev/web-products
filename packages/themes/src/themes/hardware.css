@@ -12,7 +12,7 @@ h1 { font-size: 1.55rem; font-weight: 700; }
 
 .site-header { min-height: 56px; padding: 0 0 8px; background: none; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; }
 .brand-mark { border-radius: 50%; background: var(--key); color: var(--text); border: 1px solid var(--border); box-shadow: var(--moulded); }
-.brand-mark svg circle { fill: var(--accent); }
+.brand-mark .sun { fill: var(--accent); }
 .header-actions .icon-btn > * { border-radius: 99px; background: var(--key); border: 1px solid var(--border); box-shadow: var(--moulded); font-family: var(--font-num); }
 .header-actions .icon-btn:hover > * { background: var(--subtle); }
 .title-row h1 { margin-right: auto; }
@@ -119,5 +119,5 @@ h1 { font-size: 1.55rem; font-weight: 700; }
 .home-calc .keys { gap: 7px 8px; }
 /* Motion: a machine. Things snap into place, and the light is a lamp above the desk */
 :root { --spring: cubic-bezier(0.3, 1.1, 0.4, 1); --roll: steps(9, end); --deal: translateY(8px); --squeeze: 1; --squeeze-card: 1; --slide-fill: var(--accent); --slide-rest: var(--dark); --track: 8px; --thumb: var(--key); --thumb-line: 1px solid var(--border); --thumb-round: 7px; --thumb-shadow: var(--moulded); --sun-shape: radial-gradient(50% 32% at 50% 50%, var(--sun), transparent); }
-.rays { transition-timing-function: steps(5, end); }
+:root { --sun-ease: steps(6, end); }
 .key[data-down] { translate: 0 2px; }

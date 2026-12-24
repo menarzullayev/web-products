@@ -12,17 +12,25 @@
   :root[data-sun='night'] { --sun: var(--sky-night, transparent); --sun-x: 80%; --sun-y: 110px; }
   :root[data-contrast='high'] .sky { display: none; }
   @keyframes rise { from { translate: -50% -20%; opacity: 0; } }
-  @keyframes ray { from { stroke-dashoffset: 2.6; } }
-  .rays { transform-origin: 12px 12px; rotate: var(--turn, 0deg); transition: rotate 0.5s var(--spring); }
-  .rays path { stroke-dasharray: 2.6 9; }
   .sky i { animation: rise 1s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
   /* From page to page the light only comes back; it rises for a visitor from elsewhere */
   :root:not([data-arrive]) .sky i { animation: dawn 0.4s ease-out backwards; }
   @keyframes dawn { from { opacity: 0; } }
-  [data-arrive] .rays path { animation: ray 0.3s ease-out backwards; }
-  [data-arrive] .rays path:nth-child(2n) { animation-delay: 60ms; }
-  [data-arrive] .rays path:nth-child(3n) { animation-delay: 120ms; }
-  [data-arrive] .rays path:nth-child(4n) { animation-delay: 180ms; }
+  /* The mark: the bars slide in, the sun rises from behind the upper one, the rays appear; under a second in all */
+  @keyframes slide-in { from { translate: -420px 0; } }
+  @keyframes sunrise { from { translate: 0 100px; } }
+  @keyframes shine { from { opacity: 0; } }
+  @keyframes dip { 45% { translate: 0 62px; } }
+  [data-arrive] .brand .bar { animation: slide-in 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+  [data-arrive] .brand .bar:last-child { animation-delay: 0.08s; }
+  [data-arrive] .brand .sun { animation: sunrise 0.35s var(--sun-ease, cubic-bezier(0.2, 0.8, 0.2, 1)) 0.25s backwards; }
+  [data-arrive] .brand .rays path { animation: shine 0.12s ease-out 0.55s backwards; }
+  [data-arrive] .brand .rays path:nth-child(2) { animation-delay: 0.61s; }
+  [data-arrive] .brand .rays path:nth-child(3) { animation-delay: 0.67s; }
+  [data-arrive] .brand .rays path:nth-child(4) { animation-delay: 0.73s; }
+  [data-arrive] .brand .rays path:nth-child(5) { animation-delay: 0.79s; }
+  /* After a result the sun goes down and comes up once */
+  [data-dip] .brand .sun { animation: dip 0.6s var(--sun-ease, ease-in-out); }
   .key, .btn, .tab, .seg, .calc-card, .icon-btn > * { transition: translate 0.16s var(--spring), scale 0.16s var(--spring), box-shadow 0.16s; }
   :is(.key, .btn:not(:disabled), .tab, .seg):active, .key[data-down], .icon-btn:active > * { translate: 0 var(--press, 2px); scale: var(--squeeze, 0.96); transition-duration: 0.04s; }
   .calc-card:active { scale: var(--squeeze-card, 0.97); transition-duration: 0.04s; }

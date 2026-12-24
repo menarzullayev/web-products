@@ -11,7 +11,7 @@
 .site-header { margin: 0 -20px 8px; padding: 6px 14px 6px 20px; border-width: 0 0 1px; border-radius: 0; background: none; }
 .brand { font-weight: 800; }
 .brand-mark { background: none; color: var(--accent); }
-.brand-mark svg { width: 24px; height: 24px; stroke-width: 2.4; }
+.brand-mark svg { width: 27px; height: 27px; }
 .header-actions .icon-btn > * { background: none; border-radius: 99px; color: var(--muted); }
 .header-actions [data-open='language'] > * { background: var(--surface); border: 1px solid var(--border); color: var(--text); height: 32px; }
 .crumbs, .title-row, .lede, .note { padding-inline: 0; }

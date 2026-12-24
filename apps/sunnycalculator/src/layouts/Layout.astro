@@ -2,6 +2,7 @@
 import '@wp/themes/base.css';
 import { bootScript } from '@wp/ui/boot.ts';
 import Icon from '../components/SiteIcon.astro';
+import Logo from '../components/Logo.astro';
 import { LANGS, LANGUAGES, type Lang } from '@wp/ui/languages.ts';
 import { pageContent, uiText } from '../content.ts';
 import { LEGAL } from '../manifest.ts';
@@ -43,8 +44,9 @@ const data = JSON.stringify({ lang, languages, index: `/calculators.${lang}.json
     {canonical && !embed && <link rel="canonical" href={canonical} />}
     {alternates.length > 1 && alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={a.url} />)}
     {alternates.length > 1 && <link rel="alternate" hreflang="x-default" href={alternates[0]!.url} />}
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icon-maskable.png" />
     {!embed && <link rel="manifest" href={`/manifest.${lang}.webmanifest`} />}
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -68,7 +70,7 @@ const data = JSON.stringify({ lang, languages, index: `/calculators.${lang}.json
           <header class="site-header">
             <a class="brand" href={homePath(lang)}>
               <span class="brand-mark" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none" /><g class="rays">{[0, 1, 2, 3, 4, 5, 6, 7].map((n) => <path d="M12 4.500V2" transform={`rotate(${n * 45} 12 12)`} />)}</g></svg>
+                <Logo />
               </span>
               <span class="brand-name">{SITE.name}</span>
             </a>

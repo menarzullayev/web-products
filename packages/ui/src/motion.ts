@@ -68,12 +68,16 @@ function roll(node: Text, old: string) {
   rolling.set(el, { strips, end });
 }
 
-/** The rays of the logo take one step after a result, once the visitor pauses. */
-let turn = 0;
+/** The sun of the logo dips and rises once after a result, when the visitor pauses. */
 let pause: ReturnType<typeof setTimeout>;
 function sun() {
   clearTimeout(pause);
-  pause = setTimeout(() => moves() && document.documentElement.style.setProperty('--turn', `${(turn += 45)}deg`), 400);
+  pause = setTimeout(() => {
+    if (!moves()) return;
+    const { dataset } = document.documentElement;
+    dataset.dip = '';
+    setTimeout(() => delete dataset.dip, 620);
+  }, 400);
 }
 
 /** The light behind the page follows the visitor's clock while the page stays open. */

@@ -126,10 +126,23 @@ test.describe('the light behind the page', () => {
       await expect(page.locator('html')).toHaveAttribute('data-mode', hour === 10 ? 'dark' : 'light');
       await expect(page.locator('.sky')).toHaveCSS('pointer-events', 'none');
     });
-  test('the rays take one step after a result', async ({ page }) => {
+  test('the sun of the logo dips once after a result', async ({ page }) => {
     await ready(page, LOAN);
+    await page.evaluate(() => {
+      const w = window as unknown as { dips: number };
+      w.dips = 0;
+      new MutationObserver(() => { if ('dip' in document.documentElement.dataset) w.dips++; }).observe(document.documentElement, { attributeFilter: ['data-dip'] });
+    });
     await field(page, 'amount').fill('31000');
-    await expect.poll(() => page.locator('html').evaluate((e) => e.style.getPropertyValue('--turn'))).toBe('45deg');
+    await page.waitForTimeout(1500);
+    expect(await page.evaluate(() => (window as unknown as { dips: number }).dips)).toBe(1);
+    await expect(page.locator('html')).not.toHaveAttribute('data-dip');
+  });
+  test('on arrival the logo is complete in under a second', async ({ page }) => {
+    await page.goto('/');
+    await expect.poll(() => page.evaluate(() => document.getAnimations().filter((a) => (a.effect as KeyframeEffect).target?.closest('.brand')).length)).toBe(8);
+    const ends = await page.evaluate(() => document.getAnimations().filter((a) => (a.effect as KeyframeEffect).target?.closest('.brand')).map((a) => Number(a.effect!.getComputedTiming().endTime)));
+    expect(Math.max(...ends)).toBeLessThan(1000);
   });
 });
 
@@ -252,7 +265,7 @@ for (const how of ['the site setting', 'the system setting'])
     const charts = await frames(page, typeRate, chartLine, 400);
     expect(new Set(charts).size).toBeLessThanOrEqual(2);
     await page.waitForTimeout(500);
-    expect(await page.locator('html').evaluate((e) => e.style.getPropertyValue('--turn'))).toBe('');
+    await expect(page.locator('html')).not.toHaveAttribute('data-dip');
   });
 
 test('keys go down under the finger and with a real keyboard', async ({ page }) => {
@@ -274,7 +287,7 @@ test('an embedded calculator gets digits and keys, but no light, sliders or arri
   await page.goto('/embed/en/loan');
   await expect(page.locator('.calc[data-ready]')).toBeVisible();
   await page.waitForTimeout(300);
-  for (const part of ['.sky', '.slide', '.rays']) await expect(page.locator(part)).toHaveCount(0);
+  for (const part of ['.sky', '.slide', '.brand']) await expect(page.locator(part)).toHaveCount(0);
   await expect(page.locator('html')).not.toHaveAttribute('data-arrive');
   const seen = await frames(page, typeAmount, () => document.querySelectorAll('.roll').length, 200);
   expect(seen.some((n) => +n > 0)).toBe(true);

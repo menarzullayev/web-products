@@ -1,5 +1,6 @@
 ---
 import { LANGS } from '@wp/ui/settings.ts';
+import Logo from '../../../components/Logo.astro';
 import Island from '../../../components/Island.astro';
 import { contentOf, uiText } from '../../../content.ts';
 import Layout from '../../../layouts/Layout.astro';
@@ -16,5 +17,5 @@ const t = uiText(lang);
   <Island id={id} lang={lang} embed />
   {category === 'health' && <p class="note">{t.healthNote}</p>}
   {category === 'finance' && <p class="note">{advice ? t.financeNote : t.currencyNote}</p>}
-  <p class="embed-credit"><a href={SITE.url + pathOf(id, lang)} target="_blank" rel="nofollow noopener">{SITE.name}</a></p>
+  <p class="embed-credit"><a href={SITE.url + pathOf(id, lang)} target="_blank" rel="nofollow noopener"><Logo />{SITE.name}</a></p>
 </Layout>
