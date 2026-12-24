@@ -5,6 +5,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
  * Sends dist to Cloudflare Pages. `node deploy.ts` is production, `node deploy.ts <branch>` a preview.
  * After production it reports new and changed pages to IndexNow, which passes them on to Bing, Yandex and others.
  * `node deploy.ts --all-pages` deploys and reports every open page.
+ * A build that lost its variables would close the site to search engines, so production refuses it; `--allow-removal` insists.
  */
 const all = process.argv.includes('--all-pages');
 const branch = process.argv.slice(2).find((a) => !a.startsWith('-')) ?? 'main';
@@ -16,6 +17,24 @@ const live = async () => {
   return r.ok ? ((await r.json()) as { versions?: Record<string, string> }).versions ?? {} : {};
 };
 const before = await live().catch(() => ({}) as Record<string, string>);
+
+/** What must not disappear by accident: search engines, their verification codes, analytics. */
+const marks = (home: string, sitemap: string) => [
+  ...(sitemap.includes('<loc>') ? ['open to search engines'] : []),
+  ...[...home.matchAll(/<meta name="(google-site-verification|yandex-verification|msvalidate\.01)"/g)].map((m) => m[1]!),
+  ...(/"ga":"G-/.test(home) ? ['Google Analytics'] : []),
+];
+if (branch === 'main' && !process.argv.includes('--allow-removal')) {
+  const text = async (p: string) => {
+    const r = await fetch(site + p, { cache: 'no-store', signal: AbortSignal.timeout(20_000) });
+    if (!r.ok) throw new Error(`${site}${p} answers ${r.status}, so the build cannot be compared with the live site`);
+    return r.text();
+  };
+  const now = marks(readFileSync('dist/index.html', 'utf8'), readFileSync('dist/sitemap.xml', 'utf8'));
+  const lost = marks(await text('/'), await text('/sitemap.xml')).filter((m) => !now.includes(m));
+  if (lost.length) throw new Error(`Not deployed. The live site has, and this build lacks: ${lost.join(', ')}. Check the build variables`);
+  console.log(`Kept: ${now.join(', ')}`);
+}
 
 const run = spawnSync('pnpm', ['exec', 'wrangler', 'pages', 'deploy', 'dist', '--project-name', 'sunnycalculator', '--branch', branch], { stdio: 'inherit', shell: process.platform === 'win32' });
 if (run.status !== 0) process.exit(run.status ?? 1);

@@ -4,6 +4,9 @@ updates:
     directory: /
     schedule: { interval: weekly, day: monday }
     open-pull-requests-limit: 5
+    ignore:
+      # @astrojs/check accepts TypeScript 5 and 6 only. Remove this when it accepts 7
+      - { dependency-name: typescript, update-types: ['version-update:semver-major'] }
     groups:
       npm: { patterns: ['*'], update-types: [minor, patch] }
       npm-major: { patterns: ['*'], update-types: [major] }
