@@ -130,7 +130,8 @@ function shortcut(e: KeyboardEvent, search: () => void) {
 
 /** Everything the calculator does not need. A failure here never reaches the visitor. */
 function background(page: Page) {
-  const { ga, cloudflare, ads } = page.trackers;
+  // <hash>.name.pages.dev is a preview or an old version: nothing is counted or advertised there
+  const { ga, cloudflare, ads } = /^[\w-]+\.[\w-]+\.pages\.dev$/.test(location.hostname) ? { ga: '', cloudflare: '', ads: [] } : page.trackers;
   if (ga) reportErrors();
   if (ga || cloudflare || ads.length) import('./site/trackers.ts').then((m) => m.startTrackers(page.trackers, page.lang)).catch(() => {});
   const cards = document.getElementById('cards');

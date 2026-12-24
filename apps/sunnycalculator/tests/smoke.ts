@@ -13,19 +13,27 @@ const LANGS = ['en', 'es', 'ru', 'pt', 'uz'];
 const { calculators, pages } = JSON.parse(readFileSync('dist/pages.json', 'utf8')) as { calculators: Record<string, string>; pages: string[] };
 
 const bad: string[] = [];
-let closed = 0;
+// An open build has a sitemap with pages in it
+const open = new Set([...readFileSync('dist/sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/[^/]+([^<]*)</g)].map((m) => m[1]!));
+const wrong: string[] = [];
 const queue = [...pages];
 await Promise.all(
   Array.from({ length: 12 }, async () => {
     for (let p = queue.shift(); p; p = queue.shift()) {
       const r = await fetch(base + p, { redirect: 'manual' });
       if (r.status !== 200) bad.push(`${p} ${r.status}`);
-      if (r.headers.get('x-robots-tag')?.includes('noindex') && (await r.text()).includes('content="noindex"')) closed++;
+      const marks = [r.headers.get('x-robots-tag')?.includes('noindex') === true, (await r.text()).includes('content="noindex"')];
+      if (marks.some((m) => m === open.has(p))) wrong.push(p);
     }
   }),
 );
 check(!bad.length, `${pages.length} pages answer 200 ${bad.slice(0, 5)}`);
-check(closed === pages.length, `noindex on every page (${closed}/${pages.length})`);
+check(!wrong.length, `${open.size} pages are open to search engines, the other ${pages.length - open.size} say noindex ${wrong.slice(0, 5)}`);
+const get = async (p: string) => (await fetch(base + p)).text();
+const map = await get('/sitemap.xml');
+check((map.match(/<loc>/g) ?? []).length === open.size && (!open.size || (map.match(/hreflang="x-default"/g) ?? []).length === open.size), `the sitemap lists ${open.size} pages with hreflang`);
+check((await get('/robots.txt')).includes(`Sitemap: ${base}/sitemap.xml`) === open.size > 0, 'robots.txt names the sitemap when the site is open');
+check((await get('/ru/')).includes(`<link rel="canonical" href="${base}/ru/"`), 'canonical points to this address');
 check((await fetch(`${base}/does-not-exist`)).status === 404, 'an unknown address answers 404');
 const head = async (p: string, h: string) => (await fetch(base + p)).headers.get(h);
 check((await head('/percentage-calculator', 'content-security-policy'))?.includes("frame-ancestors 'none'") === true, 'pages cannot be framed');

@@ -18,6 +18,12 @@ export const SITE = {
   email: env.PUBLIC_CONTACT_EMAIL ?? '',
   owner: env.PUBLIC_OWNER_NAME ?? '',
   theme: 'bento',
+  verification: {
+    'google-site-verification': env.PUBLIC_GOOGLE_VERIFICATION,
+    'yandex-verification': env.PUBLIC_YANDEX_VERIFICATION,
+    'msvalidate.01': env.PUBLIC_BING_VERIFICATION,
+  },
+  indexNow: env.PUBLIC_INDEXNOW_KEY ?? '',
   trackers: { ga: env.PUBLIC_GA_ID ?? '', cloudflare: env.PUBLIC_CF_BEACON ?? '', ads: readAds() },
 };
 

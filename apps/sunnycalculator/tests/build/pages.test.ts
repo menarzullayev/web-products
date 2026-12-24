@@ -103,6 +103,29 @@ it('every internal link leads to a page', () => {
   expect([...broken]).toEqual([]);
 });
 
+describe('verification and IndexNow', () => {
+  const metas = (f: string, dir = 'dist-full') => all(read(f, dir), /<meta name="(google-site-verification|yandex-verification|msvalidate\.01)"/g);
+  it('codes stand on the English home page only, and only when they are set', () => {
+    expect(html('/', 'dist-full')).toContain('<meta name="google-site-verification" content="google-code"');
+    expect(html('/', 'dist-full')).toContain('<meta name="yandex-verification" content="yandex-code"');
+    for (const f of (readdirSync('dist-full', { recursive: true }) as string[]).filter((x) => x.endsWith('.html'))) expect(metas(f), f).toHaveLength(f === 'index.html' ? 2 : 0);
+    expect(metas('index.html', 'dist')).toEqual([]);
+  });
+  it('the key file holds its own name; every open page has a version', () => {
+    expect(read('test-key-123.txt', 'dist-full')).toBe('test-key-123');
+    const { versions } = JSON.parse(read('pages.json', 'dist-full')) as { versions: Record<string, string> };
+    expect(Object.keys(versions).sort()).toEqual(all(read('sitemap.xml', 'dist-full'), /<loc>https:\/\/[^/]+([^<]*)</g).sort());
+    expect(Object.keys(versions)).toHaveLength(175);
+    expect(JSON.parse(read('pages.json')).versions).toEqual({});
+  });
+  it('an open build marks only embeds, start and foreign pages as noindex', () => {
+    const headers = read('_headers', 'dist-full');
+    const rules = headers.split('\n').reduce<{ path: string; noindex: boolean }[]>((r, l) => (/^\S/.test(l) ? [...r, { path: l, noindex: false }] : (/X-Robots-Tag: noindex/.test(l) && (r.at(-1)!.noindex = true), r)), []);
+    expect(rules.filter((r) => r.noindex).map((r) => r.path).sort()).toEqual(['/ad/*', '/embed/*', '/start', 'https://:version.sunnycalculator.pages.dev/*']);
+    for (const p of pages) expect(html(p.url, 'dist-full'), p.url).not.toContain('content="noindex"');
+  });
+});
+
 describe('popunder', () => {
   it('has its own switch and is off without it', () => {
     const data = (dir: string) => /id="page-data"[^>]*>([^<]*)</.exec(html('/percentage-calculator', dir))![1]!;

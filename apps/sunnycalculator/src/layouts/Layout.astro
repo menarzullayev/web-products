@@ -36,6 +36,7 @@ const data = JSON.stringify({ lang, languages, index: `/calculators.${lang}.json
     <noscript><link rel="stylesheet" href={themes[SITE.theme]} /></noscript>
     <title>{title}</title>
     <meta name="description" content={description} />
+    {page === 'home' && lang === 'en' && !embed && Object.entries(SITE.verification).map(([name, content]) => content && <meta name={name} content={content} />)}
     {!index && <meta name="robots" content="noindex" />}
     {canonical && !embed && <link rel="canonical" href={canonical} />}
     {alternates.length > 1 && alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={a.url} />)}

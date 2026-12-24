@@ -1,5 +1,6 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { withFallbacks } from './fallback.ts';
 import { highContrast } from './pairs.ts';
 import { THEMES } from './registry.ts';
 import type { Mode, Theme } from './types.ts';
@@ -32,7 +33,7 @@ export function themeCss(theme: Theme): string {
     theme.accents.slice(1).forEach((a, i) =>
       block(`:root:root[data-contrast=high]${mode === 'dark' ? '[data-mode=dark]' : ':not([data-mode=dark])'}[data-accent="${i + 1}"]`, all(a, true), all(theme.accents[0], true)));
   }
-  css.push(readFileSync(`${here}themes/${theme.id}.css`, 'utf8'));
+  css.push(withFallbacks(readFileSync(`${here}themes/${theme.id}.css`, 'utf8')));
   return css.join('\n');
 }
 

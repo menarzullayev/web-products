@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
+import { THEME_IDS } from '@wp/themes';
 import { FULL } from '../../playwright.config.ts';
 import { field, open, panel, PCT, setting, stored, value } from './helpers.ts';
 
@@ -233,6 +234,29 @@ test('ads: never above the inputs, over the calculator or moving it', async ({ p
   expect(await page.evaluate(() => !!(document.querySelector('#calculator')!.compareDocumentPosition(document.querySelector('.ad')!) & Node.DOCUMENT_POSITION_FOLLOWING))).toBe(true);
   await open(page, PCT);
   await expect(page.locator('.ad')).toHaveCount(0);
+});
+
+test('the page stays in place when the web fonts arrive late, in every theme', async ({ browser, browserName }) => {
+  test.skip(browserName === 'webkit', 'WebKit does not measure layout shift');
+  const moved = await Promise.all(THEME_IDS.map(async (theme) => {
+    const page = await browser.newPage({ serviceWorkers: 'block' });
+    await page.addInitScript((s) => localStorage.setItem('wp.settings', s), JSON.stringify({ theme }));
+    await page.route(/woff2/, async (r) => {
+      await new Promise((done) => setTimeout(done, 900));
+      await r.continue();
+    });
+    await page.goto(PCT);
+    await page.waitForTimeout(2500);
+    const sum = await page.evaluate(() => new Promise<number>((done) => {
+      let n = 0;
+      new PerformanceObserver((l) => l.getEntries().forEach((e) => (n += (e as unknown as { value: number }).value))).observe({ type: 'layout-shift', buffered: true });
+      setTimeout(() => done(n), 100);
+    }));
+    await page.close();
+    return `${theme} ${sum.toFixed(3)}`;
+  }));
+  console.log(moved.join(', '));
+  expect(moved.filter((m) => Number(m.split(' ')[1]) >= 0.1)).toEqual([]);
 });
 
 test.describe('notebook', () => {

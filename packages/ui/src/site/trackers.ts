@@ -96,8 +96,8 @@ function analytics(id: string, lang: Lang) {
   };
   const page = { page_location: location.origin + location.pathname, page_title: document.title, language: lang };
   w.gtag('js', new Date());
-  w.gtag('config', id, { ...page, send_page_view: false, allow_google_signals: !gpc(), allow_ad_personalization_signals: false });
-  w.gtag('event', 'page_view', page);
+  // This also sends the one page_view, with the address from `page`. Google does so even when told not to, so an event of our own counted every visit twice
+  w.gtag('config', id, { ...page, allow_google_signals: !gpc(), allow_ad_personalization_signals: false });
   script(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`);
   document.documentElement.dataset.stats = 'on';
   window.dispatchEvent(new Event('wp:stats'));

@@ -8,4 +8,8 @@ interface ImportMetaEnv {
   readonly PUBLIC_CF_BEACON?: string;
   readonly PUBLIC_ADS?: string;
   readonly PUBLIC_POPUNDER?: string;
+  readonly PUBLIC_GOOGLE_VERIFICATION?: string;
+  readonly PUBLIC_YANDEX_VERIFICATION?: string;
+  readonly PUBLIC_BING_VERIFICATION?: string;
+  readonly PUBLIC_INDEXNOW_KEY?: string;
 }

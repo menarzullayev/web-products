@@ -24,7 +24,15 @@ export function finish(indexing: boolean, trackers: TrackerConfig): AstroIntegra
         // For the smoke test on the live site
         const first = (lang: string) => (JSON.parse(readFileSync(join(root, `calculators.${lang}.json`), 'utf8')) as { url: string }[])[0]!.url;
         const every = files.filter((f) => f.endsWith('.html') && f !== '/404.html' && !f.startsWith('/ad/')).map((f) => f.replace(/(index)?\.html$/, ''));
-        writeFileSync(join(root, 'pages.json'), JSON.stringify({ calculators: Object.fromEntries(Object.keys(pages).map((l) => [l, first(l)])), pages: every }));
+        // What a reader sees of each open page, so that a deployment can tell search engines what has changed. Dates of the build do not count
+        const open = [...readFileSync(join(root, 'sitemap.xml'), 'utf8').matchAll(/<loc>https?:\/\/[^/]+([^<]*)</g)].map((m) => m[1]!);
+        const text = (p: string) => {
+          const s = readFileSync(join(root, p.endsWith('/') ? `${p}index.html` : `${p}.html`), 'utf8');
+          const main = /<main[^>]*>([^]*)<\/main>/.exec(s)![1]!.replace(/<div id="calculator">[^]*?<script type="application\/json" id="calculator-data">[^]*?<\/script>/, '').replace(/<section class="card (?:example|cite)[^]*?<\/section>/g, '');
+          return /<title>[^<]*/.exec(s)![0] + /<meta name="description"[^>]*/.exec(s)![0] + main.replace(/<[^>]*>/g, ' ');
+        };
+        const versions = Object.fromEntries(open.map((p) => [p, createHash('sha256').update(text(p)).digest('hex').slice(0, 12)]));
+        writeFileSync(join(root, 'pages.json'), JSON.stringify({ calculators: Object.fromEntries(Object.keys(pages).map((l) => [l, first(l)])), pages: every, versions }));
         // Without this the browser learns of each script only after the one before it has run
         const chunk = (name: string) => files.find((f) => new RegExp(`^/_astro/${name}\\.[\\w-]{8}\\.js$`).test(f));
         const parts = (f: string, seen = new Set<string>()): Set<string> => {

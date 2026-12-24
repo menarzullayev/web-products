@@ -103,6 +103,10 @@ test('typed values, results, names and link fragments are never sent', async ({ 
   expect(sent).not.toMatch(/918273|645738|645739|37[.,]25|num=|pct=/);
   expect(sent.replace(/\D/g, '')).not.toContain(result);
   expect(sent).toContain('"calculator":"percentage"');
+  // The page view comes from the configuration; an event of our own would count it twice
+  const calls = await page.evaluate(() => (window as unknown as { dataLayer: IArguments[] }).dataLayer.map((a) => [...a]));
+  expect(calls.filter((a) => a[0] === 'config')).toEqual([['config', 'G-TEST123', expect.objectContaining({ page_location: page1 })]]);
+  expect(calls.filter((a) => a[1] === 'page_view')).toEqual([]);
   // Once per calculator per page view
   expect(bodies.filter((b) => b.includes('g/collect') && b.includes('"calculate"'))).toHaveLength(1);
 });

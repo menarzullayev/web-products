@@ -14,7 +14,7 @@
     "screens": "node tests/screens.ts",
     "smoke": "node tests/smoke.ts",
     "uptime": "node tests/uptime.ts",
-    "deploy": "wrangler pages deploy dist --project-name sunnycalculator --branch main"
+    "deploy": "node deploy.ts"
   },
   "dependencies": {
     "@astrojs/preact": "^6.1.7",

@@ -37,6 +37,10 @@ jobs:
           PUBLIC_OWNER_NAME: ${{ vars.PUBLIC_OWNER_NAME }}
           PUBLIC_INDEXING: ${{ github.event_name == 'push' && vars.PUBLIC_INDEXING || '' }}
           PUBLIC_GA_ID: ${{ github.event_name == 'push' && vars.PUBLIC_GA_ID || '' }}
+          PUBLIC_GOOGLE_VERIFICATION: ${{ github.event_name == 'push' && vars.PUBLIC_GOOGLE_VERIFICATION || '' }}
+          PUBLIC_YANDEX_VERIFICATION: ${{ github.event_name == 'push' && vars.PUBLIC_YANDEX_VERIFICATION || '' }}
+          PUBLIC_BING_VERIFICATION: ${{ github.event_name == 'push' && vars.PUBLIC_BING_VERIFICATION || '' }}
+          PUBLIC_INDEXNOW_KEY: ${{ github.event_name == 'push' && vars.PUBLIC_INDEXNOW_KEY || '' }}
           PUBLIC_CF_BEACON: ${{ github.event_name == 'push' && vars.PUBLIC_CF_BEACON || '' }}
           PUBLIC_ADS: ${{ github.event_name == 'push' && vars.PUBLIC_ADS || '' }}
           PUBLIC_POPUNDER: ${{ github.event_name == 'push' && vars.PUBLIC_POPUNDER || 'off' }}
@@ -67,7 +71,7 @@ jobs:
       - uses: actions/download-artifact@v7
         with: { name: site, path: apps/sunnycalculator/dist }
       # Every branch other than main becomes a preview with an address of its own
-      - run: pnpm --filter @wp/sunnycalculator exec wrangler pages deploy dist --project-name sunnycalculator --branch "$BRANCH"
+      - run: pnpm --filter @wp/sunnycalculator exec node deploy.ts "$BRANCH"
         env:
           BRANCH: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.number) || 'main' }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
