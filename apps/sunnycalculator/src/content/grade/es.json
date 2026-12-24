@@ -18,7 +18,7 @@
   "labels": {
     "mode.weighted": "Ponderada",
     "mode.final": "Examen final",
-    "field.name": "Tarea (opcional)",
+    "field.name": "Tarea",
     "field.score": "Nota",
     "field.weight": "Peso",
     "field.current": "Nota actual",

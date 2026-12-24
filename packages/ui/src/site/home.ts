@@ -75,3 +75,13 @@ export function startHome(list: HTMLElement) {
 export const HOME_ORDER_SCRIPT = `(function(){try{var l=document.getElementById('cards'),g=function(k){var v=JSON.parse(localStorage.getItem(k));return Array.isArray(v)?v:[]},
 f=g('wp.fav'),o=g('wp.order'),a=[].slice.call(l.children),r=function(c){var i=o.indexOf(c.dataset.id);return(f.indexOf(c.dataset.id)<0?1e4:0)+(i<0?1e3:i)};
 a.map(function(c,i){if(f.indexOf(c.dataset.id)>=0)c.dataset.fav='';return[r(c),i,c]}).sort(function(x,y){return x[0]-y[0]||x[1]-y[1]}).forEach(function(x){l.appendChild(x[2])})}catch(_){}})()`.replace(/\n/g, '');
+
+/**
+ * Runs inline above the calculator: the last three calculators of the history, one tap each. Basic stands right below and is left out. The history is the only
+ * source, so clearing it or switching it off removes the row, and health calculators, which are never saved, never appear.
+ */
+export const HOME_RECENT_SCRIPT = `(function(){var n=document.getElementById('recent'),m=JSON.parse(n.dataset.names);
+function r(){var h=[],s={},u=[];try{s=JSON.parse(localStorage.getItem('wp.settings'))||{};h=JSON.parse(localStorage.getItem('wp.history'))||[]}catch(_){}
+if(s.remember!=='off'&&Array.isArray(h))h.forEach(function(e){var c=e&&e.calc;if(u.length<3&&c!=='basic'&&Object.prototype.hasOwnProperty.call(m,c)&&u.indexOf(c)<0)u.push(c)});
+n.textContent='';u.forEach(function(c){var a=document.createElement('a');a.href=m[c][1];a.textContent=m[c][0];a.className='btn';n.appendChild(a)});n.hidden=!u.length}
+r();addEventListener('wp:store',r);addEventListener('wp:settings',r)})()`.replace(/\n/g, '');

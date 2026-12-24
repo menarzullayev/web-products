@@ -21,7 +21,7 @@ const before = await live().catch(() => ({}) as Record<string, string>);
 /** What must not disappear by accident: search engines, their verification codes, analytics. */
 const marks = (home: string, sitemap: string) => [
   ...(sitemap.includes('<loc>') ? ['open to search engines'] : []),
-  ...[...home.matchAll(/<meta name="(google-site-verification|yandex-verification|msvalidate\.01)"/g)].map((m) => m[1]!),
+  ...[...home.matchAll(/<meta name="(google-site-verification|yandex-verification|msvalidate\.01|monetag)"/g)].map((m) => m[1]!),
   ...(/"ga":"G-/.test(home) ? ['Google Analytics'] : []),
 ];
 if (branch === 'main' && !process.argv.includes('--allow-removal')) {

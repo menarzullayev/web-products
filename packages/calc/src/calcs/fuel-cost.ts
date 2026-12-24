@@ -14,10 +14,10 @@ export default defineCalc<FuelCostInput>({
   usesUnits: true,
   solve: () => ['distance', 'price', 'consumption'],
   fields: [
-    { id: 'trip', kind: 'select', options: ['oneWay', 'return'], default: 'oneWay', wide: true },
     { id: 'distance', kind: 'number', default: '300', unit: { metric: 'km', imperial: 'mi' }, choices: ['km', 'mi'], min: '0' },
-    { id: 'consumption', kind: 'number', wide: true, default: '7.5', unit: { metric: 'L/100km', imperial: 'mpg (US)' }, choices: ['L/100km', 'km/L', 'mpg (US)', 'mpg (UK)'], above: '0' },
-    { id: 'price', kind: 'number', wide: true, default: '1.2', money: true, unit: { metric: '/L', imperial: '/gal (US)' }, choices: ['/L', '/gal (US)', '/gal (UK)'], min: '0' },
+    { id: 'trip', kind: 'select', options: ['oneWay', 'return'], default: 'oneWay' },
+    { id: 'consumption', kind: 'number', default: '7.5', unit: { metric: 'L/100km', imperial: 'mpg (US)' }, choices: ['L/100km', 'km/L', 'mpg (US)', 'mpg (UK)'], above: '0' },
+    { id: 'price', kind: 'number', default: '1.2', money: true, unit: { metric: '/L', imperial: '/gal (US)' }, choices: ['/L', '/gal (US)', '/gal (UK)'], min: '0' },
     { id: 'people', kind: 'number', default: '1', integer: true, min: '1', max: '100' },
   ],
   compute(i, { units }) {

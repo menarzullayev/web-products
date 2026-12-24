@@ -22,6 +22,7 @@ export const SITE = {
     'google-site-verification': env.PUBLIC_GOOGLE_VERIFICATION,
     'yandex-verification': env.PUBLIC_YANDEX_VERIFICATION,
     'msvalidate.01': env.PUBLIC_BING_VERIFICATION,
+    monetag: env.PUBLIC_MONETAG_VERIFICATION,
   },
   indexNow: env.PUBLIC_INDEXNOW_KEY ?? '',
   trackers: { ga: env.PUBLIC_GA_ID ?? '', cloudflare: env.PUBLIC_CF_BEACON ?? '', ads: readAds() },

@@ -14,7 +14,7 @@
   "h1": "GPA Calculator",
   "lede": "Enter a letter grade and the credits for each course. Earlier results are optional.",
   "labels": {
-    "field.name": "Course (optional)",
+    "field.name": "Course",
     "field.grade": "Grade",
     "field.credits": "Credits",
     "field.prevGpa": "Previous GPA",
@@ -47,7 +47,8 @@
     "step.cumulative": "Add the points and credits of earlier terms, then divide again.",
     "err.both": "Fill in both the previous GPA and the previous credits, or neither.",
     "err.divzero": "The courses add up to 0 credits, so there is no average.",
-    "note.scale": "On a 4-point scale. Schools set their own limits, so check the rules of yours."
+    "note.scale": "On a 4-point scale. Schools set their own limits, so check the rules of yours.",
+    "more": "Earlier terms"
   },
   "how": {
     "tex": [

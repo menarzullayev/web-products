@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { FULL } from '../../playwright.config.ts';
-import { field, open, PCT, value } from './helpers.ts';
+import { field, open, PCT } from './helpers.ts';
 
 test('embed: works in a frame, with its theme, without storage, ads or trackers', async ({ page }) => {
   const outside: string[] = [];
@@ -71,5 +71,5 @@ test('the installed app opens the chosen calculator', async ({ page }) => {
   await expect(page).toHaveURL(/\/age-calculator$/);
   await page.goto('/');
   await expect(page).toHaveURL(/\/$/);
-  await expect(value(page)).toHaveCount(0);
+  await expect(page.locator('#cards')).toBeVisible();
 });

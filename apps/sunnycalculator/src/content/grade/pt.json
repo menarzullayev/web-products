@@ -18,7 +18,7 @@
   "labels": {
     "mode.weighted": "Média ponderada",
     "mode.final": "Exame final",
-    "field.name": "Avaliação (opcional)",
+    "field.name": "Avaliação",
     "field.score": "Nota",
     "field.weight": "Peso",
     "field.current": "Nota atual",

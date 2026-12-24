@@ -41,6 +41,13 @@ for (const theme of THEME_IDS) {
         found.push(...violations.map((v) => `panel ${v.id}: ${v.nodes[0]!.target}`));
         expect(found).toEqual([]);
       });
+    test('home: display and keypad on the first screen of a phone', async ({ page }) => {
+      await page.setViewportSize({ width: 390, height: 700 });
+      await page.addInitScript((s) => { localStorage.setItem('wp.settings', s); localStorage.setItem('wp.history', '[{"calc":"loan"}]'); }, JSON.stringify({ theme }));
+      await open(page, '/');
+      await expect(page.locator('.recent a')).toHaveCount(1);
+      for (const part of ['.expr-box', '.keypad']) await expect(page.locator(part)).toBeInViewport({ ratio: 1 });
+    });
     test('largest text, both densities, narrow phone: nothing overflows', async ({ page }) => {
       test.setTimeout(90_000);
       const found: string[] = [];

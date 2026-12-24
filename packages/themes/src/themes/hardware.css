@@ -107,3 +107,13 @@ h1 { font-size: 1.55rem; font-weight: 700; }
   .row { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .row .field:first-of-type { grid-column: 1 / -1; }
 }
+/* On the home page the display and the whole keypad stay on the first screen: the buttons of the result go below the keys */
+.home-calc .calc-main { display: grid; grid-template-rows: auto auto auto; gap: 0; }
+.home-calc .calc-main > .result { grid-area: 1 / 1 / 4 / 2; display: grid; grid-template-rows: subgrid; pointer-events: none; }
+.home-calc .result > * { grid-row: 3; pointer-events: auto; }
+.home-calc .result > .result-message { align-self: end; pointer-events: none; }
+.home-calc .result > .result-live { grid-row: 1; min-height: 0; padding-block: 4px; }
+.home-calc .calc-main > .fields { grid-area: 2 / 1; margin-top: 8px; }
+.home-calc .field:has(.expr-box) { gap: 10px; }
+.home-calc .key { min-height: 45px; }
+.home-calc .keys { gap: 7px 8px; }

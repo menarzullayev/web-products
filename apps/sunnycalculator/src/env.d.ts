@@ -11,5 +11,6 @@ interface ImportMetaEnv {
   readonly PUBLIC_GOOGLE_VERIFICATION?: string;
   readonly PUBLIC_YANDEX_VERIFICATION?: string;
   readonly PUBLIC_BING_VERIFICATION?: string;
+  readonly PUBLIC_MONETAG_VERIFICATION?: string;
   readonly PUBLIC_INDEXNOW_KEY?: string;
 }

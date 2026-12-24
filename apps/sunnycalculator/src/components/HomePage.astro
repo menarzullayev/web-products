@@ -1,27 +1,41 @@
 ---
 import type { Lang } from '@wp/ui/settings.ts';
-import { HOME_ORDER_SCRIPT } from '@wp/ui/site/home.ts';
+import { HOME_ORDER_SCRIPT, HOME_RECENT_SCRIPT } from '@wp/ui/site/home.ts';
 import Cards from './Cards.astro';
+import Island from './Island.astro';
 import Icon from './SiteIcon.astro';
-import { pageContent, uiText } from '../content.ts';
+import { contentOf, pageContent, uiText } from '../content.ts';
 import Layout from '../layouts/Layout.astro';
 import { CALCULATORS } from '../manifest.ts';
-import { homePath, SITE } from '../site.ts';
+import { homePath, pathOf, SITE } from '../site.ts';
 const { lang } = Astro.props as { lang: Lang };
 const c = pageContent(lang).home;
 const t = uiText(lang) as Record<string, string>;
+const basic = contentOf('basic', lang).h1;
+const names = Object.fromEntries(CALCULATORS.map(({ id }) => [id, [contentOf(id, lang).name, pathOf(id, lang)]]));
 const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url + homePath(lang), inLanguage: lang }];
 ---
 <Layout lang={lang} page="home" title={c.title} description={c.description} schema={schema}>
   <div class="title-row"><h1>{c.h1}</h1></div>
-  <p class="lede">{c.lede}</p>
-  <div class="home-tools">
-    <div class="segmented" role="group" aria-label={t.allCalculators}>
-      <button type="button" class="seg" data-filter="all" aria-pressed="true">{t.all}</button>
-      {['math', 'finance', 'health', 'everyday'].map((k) => <button type="button" class="seg" data-filter={k} aria-pressed="false">{t[k]}</button>)}
+  {/* Filled before the first paint, so nothing moves; stays away on the first visit */}
+  <nav class="recent" id="recent" aria-label={t.recent} hidden data-names={JSON.stringify(names)}></nav>
+  <script is:inline set:html={HOME_RECENT_SCRIPT} />
+  <div class="home-grid">
+    <section class="home-calc" aria-label={basic}>
+      <Island id="basic" lang={lang} />
+      <a class="link-row home-full" href={pathOf('basic', lang)}>{t.fullPage}</a>
+    </section>
+    <div class="column">
+      <p class="lede">{c.lede}</p>
+      <div class="home-tools">
+        <div class="segmented" role="group" aria-label={t.allCalculators}>
+          <button type="button" class="seg" data-filter="all" aria-pressed="true">{t.all}</button>
+          {['math', 'finance', 'health', 'everyday'].map((k) => <button type="button" class="seg" data-filter={k} aria-pressed="false">{t[k]}</button>)}
+        </div>
+        <button type="button" class="btn" data-arrange data-label={t.arrange} data-done={t.arrangeDone} aria-pressed="false"><Icon name="arrange" /><span>{t.arrange}</span></button>
+      </div>
+      <Cards ids={CALCULATORS.map((x) => x.id)} lang={lang} id="cards" up={t.moveUp} down={t.moveDown} />
+      <script is:inline set:html={HOME_ORDER_SCRIPT} />
     </div>
-    <button type="button" class="btn" data-arrange data-label={t.arrange} data-done={t.arrangeDone} aria-pressed="false"><Icon name="arrange" /><span>{t.arrange}</span></button>
   </div>
-  <Cards ids={CALCULATORS.map((x) => x.id)} lang={lang} id="cards" up={t.moveUp} down={t.moveDown} />
-  <script is:inline set:html={HOME_ORDER_SCRIPT} />
 </Layout>

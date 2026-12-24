@@ -21,8 +21,8 @@ export default defineCalc<GpaInput>({
       ],
       rows: [{ grade: 'a', credits: '3' }, { grade: 'bPlus', credits: '4' }, { grade: 'aMinus', credits: '3' }],
     },
-    { id: 'prevGpa', kind: 'number', default: '', min: '0', max: '5', optional: true },
-    { id: 'prevCredits', kind: 'number', default: '', min: '0', optional: true },
+    { id: 'prevGpa', kind: 'number', default: '', min: '0', max: '5', optional: true, more: true },
+    { id: 'prevCredits', kind: 'number', default: '', min: '0', optional: true, more: true },
   ],
   validate(i): Record<string, string> | null {
     if (i.prevGpa && !i.prevCredits) return { prevCredits: 'both' };

@@ -24,10 +24,10 @@ export default defineCalc<CompoundInput>({
   quick: (i) => balanceAfter(i.principal, i.monthly ?? D(0), monthlyRate(i), i.years.times(12)),
   fields: [
     { id: 'principal', wide: true, kind: 'number', default: '10000', money: true, min: '0' },
-    { id: 'monthly', wide: true, kind: 'number', default: '100', money: true, min: '0', optional: true },
     { id: 'rate', kind: 'number', default: '5', suffix: '%', min: '-99', max: '1000' },
     { id: 'years', kind: 'number', default: '10', above: '0', max: '100', unit: { metric: 'yr', imperial: 'yr' }, choices: ['yr', 'mo'] },
-    { id: 'freq', kind: 'select', wide: true, options: Object.keys(PERIODS), default: 'yearly' },
+    { id: 'monthly', kind: 'number', default: '100', money: true, min: '0', optional: true },
+    { id: 'freq', kind: 'select', options: Object.keys(PERIODS), default: 'yearly' },
   ],
   validate: (i) => (monthsOf(i.years).isInteger() ? null : { years: 'months' }),
   compute(i) {

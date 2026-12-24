@@ -16,7 +16,8 @@ export function Rows(props: FieldProps & { f: RowsField }) {
         <fieldset class="row" key={i}>
           <legend class="sr-only">{t('row', { n: String(i + 1) })}</legend>
           {f.columns.map((c) => (
-            <FieldBox key={c.id} {...props} f={c} name={`${f.id}.${i}.${c.id}`} label={t(`field.${c.id}`)} />
+            // The headings stand once; a screen reader still hears them in every row
+            <FieldBox key={c.id} {...props} hidden={i > 0} f={c} name={`${f.id}.${i}.${c.id}`} label={t(`field.${c.id}`)} />
           ))}
           <button type="button" class="icon-btn row-remove" disabled={n <= f.minRows} aria-label={t('removeRow', { n: String(i + 1) })} onClick={() => remove(i)}>
             <span aria-hidden="true">×</span>

@@ -50,6 +50,7 @@ h1 { font-size: 1.55rem; }
 .card-name { flex: 1 1 5rem; min-width: 0; }
 .card-tag { flex-basis: 100%; }
 .calc-card:hover { border-color: var(--border); background: var(--subtle); }
+.home-grid .cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 164px), 1fr)); }
 .cards > li[data-fav] .calc-card::after { top: 4px; }
 .site-footer { background: none; border-width: var(--line) 0 0; border-radius: 0; padding-inline: 4px; }
 .theme-choice, .list > li { border-radius: var(--radius-s); }

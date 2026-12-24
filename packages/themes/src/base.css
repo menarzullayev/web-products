@@ -74,6 +74,19 @@
   .title-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 4px; }
   .title-row h1 { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
   .lede { color: var(--muted); padding: 0 4px; font-size: 0.95rem; max-width: 62ch; }
+  @media (max-width: 999px) {
+    /* The explanation follows the calculator on one column: fields and result come first */
+    .calc-column > #calculator { order: -2; }
+    .calc-column > .lede { order: -1; }
+  }
+  .recent { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, max-content); gap: 6px; min-width: 0; }
+  .recent[hidden] { display: none; }
+  .recent .btn { min-width: 0; display: block; padding: 0 12px; line-height: 42px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.8rem; font-weight: 600; }
+  .home-grid { display: grid; gap: var(--gap); min-width: 0; }
+  .home-grid > * { min-width: 0; }
+  .home-full { justify-content: center; font-size: 0.85rem; }
+  .home-calc .calc-tools { display: none; }
+  @media (min-width: 1000px) { .home-grid { grid-template-columns: 360px minmax(0, 1fr); align-items: start; gap: calc(var(--gap) * 1.8); } }
   .star { flex: none; font-size: 1.1rem; }
   .star[aria-pressed='true'] .icon { fill: var(--accent); stroke: var(--link); }
 
@@ -115,10 +128,11 @@
   select { background: var(--field-bg); color: var(--field-text); }
   select option { background: var(--field-bg); color: var(--field-text); }
   textarea.field-input { resize: vertical; padding: 8px 0; line-height: 1.5; }
+  @media (max-width: 480px) { .fields > [data-kind='select']:not(.field-wide) .field-input { font-size: 0.95rem; } }
   .affix { flex: none; color: var(--muted); font-weight: 700; font-size: 0.95rem; }
-  .field-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-  .field-top > .field-label { flex: 1 1 0; min-width: 0; overflow-wrap: anywhere; }
-  .unit { flex: none; max-width: 70%; min-height: 44px; margin: -13px -6px -13px 0; padding: 0 2px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); font-size: 0.8rem; font-weight: 650; text-overflow: ellipsis; }
+  .field-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
+  .field-top > .field-label { flex: 1 1 min-content; min-width: 0; max-width: 100%; overflow-wrap: break-word; }
+  .unit { flex: none; max-width: 100%; field-sizing: content; margin-left: auto !important; min-height: 44px; margin: -13px -6px -13px 0; padding: 0 2px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); font-size: 0.8rem; font-weight: 650; text-overflow: ellipsis; }
   .unit:focus-visible { outline: 2px solid var(--focus) !important; }
   .digits { min-height: 44px; padding: 0; background: none; border: 0; color: var(--result-muted); font-size: 0.8rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
   .more-fields .fields, .reverse .fields { margin: 12px 0 0; }
@@ -352,7 +366,7 @@
 @media print {
   :root:root:root:root:root { --bg: #fff; --surface: #fff; --subtle: #fff; --field-bg: #fff; --result-bg: #fff; --text: #000; --muted: #333; --field-text: #000; --result-text: #000; --result-muted: #333; --border: #999; }
   body { background: #fff !important; }
-  .site-header .header-actions, .site-footer, .ad, .result-actions, .calc-tools, .units, .related, .related-below, .faq, .mistake, .embed-code, .trust, .cite, .helpful, .crumbs, .star, .keypad, .pad, .notebook-bar, .graph-zoom, .graph-readout, .row-remove-line, .row-add, .row-remove, .no-print, .banner, .skip { display: none !important; }
+  .site-header .header-actions, .site-footer, .ad, .result-actions, .recent, .home-full, .calc-tools, .units, .related, .related-below, .faq, .mistake, .embed-code, .trust, .cite, .helpful, .crumbs, .star, .keypad, .pad, .notebook-bar, .graph-zoom, .graph-readout, .row-remove-line, .row-add, .row-remove, .no-print, .banner, .skip { display: none !important; }
   .card, .result, .field { box-shadow: none !important; break-inside: avoid; }
   .calc-grid { display: block; }
 }

@@ -16,7 +16,7 @@
   "h1": "Calculadora de GPA",
   "lede": "Informe a nota em letra e os créditos de cada disciplina. Os resultados anteriores são opcionais.",
   "labels": {
-    "field.name": "Disciplina (opcional)",
+    "field.name": "Disciplina",
     "field.grade": "Nota",
     "field.credits": "Créditos",
     "field.prevGpa": "GPA anterior",
@@ -49,7 +49,8 @@
     "step.cumulative": "Some os pontos e os créditos dos períodos anteriores e divida novamente.",
     "err.both": "Preencha o GPA anterior e os créditos anteriores, ou nenhum dos dois.",
     "err.divzero": "As disciplinas somam 0 créditos, então não há média.",
-    "note.scale": "Em uma escala de 4 pontos. Cada instituição define seus próprios limites; confira as regras da sua."
+    "note.scale": "Em uma escala de 4 pontos. Cada instituição define seus próprios limites; confira as regras da sua.",
+    "more": "Períodos anteriores"
   },
   "how": {
     "text": [

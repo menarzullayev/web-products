@@ -15,7 +15,7 @@
   "h1": "GPA kalkulyatori",
   "lede": "Har bir fan uchun harfli baho va kreditlarni kiriting. Oldingi natijalar ixtiyoriy.",
   "labels": {
-    "field.name": "Fan (ixtiyoriy)",
+    "field.name": "Fan",
     "field.grade": "Baho",
     "field.credits": "Kredit",
     "field.prevGpa": "Oldingi GPA",
@@ -48,7 +48,8 @@
     "step.cumulative": "Oldingi semestrlarning ballari va kreditlarini qoʻshib, yana boʻling.",
     "err.both": "Oldingi GPA va oldingi kreditlarning ikkalasini ham toʻldiring yoki ikkalasini boʻsh qoldiring.",
     "err.divzero": "Fanlarning jami krediti 0, shuning uchun oʻrtacha yoʻq.",
-    "note.scale": "4 ballik shkala boʻyicha. Oʻquv yurtlari chegaralarni oʻzi belgilaydi, shuning uchun oʻzingiznikining qoidalarini tekshiring."
+    "note.scale": "4 ballik shkala boʻyicha. Oʻquv yurtlari chegaralarni oʻzi belgilaydi, shuning uchun oʻzingiznikining qoidalarini tekshiring.",
+    "more": "Oldingi semestrlar"
   },
   "how": {
     "text": [

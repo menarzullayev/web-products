@@ -16,7 +16,7 @@
   "labels": {
     "mode.weighted": "Weighted grade",
     "mode.final": "Final exam",
-    "field.name": "Task (optional)",
+    "field.name": "Task",
     "field.score": "Score",
     "field.weight": "Weight",
     "field.current": "Current grade",

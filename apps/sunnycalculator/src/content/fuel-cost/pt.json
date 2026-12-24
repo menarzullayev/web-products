@@ -19,7 +19,7 @@
   "labels": {
     "field.trip": "Trajeto",
     "field.distance": "Distância só de ida",
-    "field.consumption": "Consumo de combustível",
+    "field.consumption": "Consumo",
     "field.price": "Preço do combustível",
     "field.people": "Pessoas dividindo",
     "opt.trip.oneWay": "Só ida",

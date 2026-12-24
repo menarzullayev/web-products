@@ -61,7 +61,7 @@ export function Fields(props: FieldProps) {
   );
 }
 
-export function FieldBox({ def, f, name, label, Keypad, raw, errors, prefs, t, prefix = 'f', onInput, onEnter, onUnit }: FieldProps & { f: Exclude<Field, RowsField>; name: string; label: string }) {
+export function FieldBox({ def, f, name, label, Keypad, raw, errors, prefs, t, prefix = 'f', hidden, onInput, onEnter, onUnit }: FieldProps & { f: Exclude<Field, RowsField>; name: string; label: string; hidden?: boolean }) {
   const id = `${prefix}-${name}`;
   const error = errors[name];
   const errorId = `${id}-err`;
@@ -142,7 +142,7 @@ export function FieldBox({ def, f, name, label, Keypad, raw, errors, prefs, t, p
   return (
     <div class={`field${f.wide || f.kind === 'list' || f.kind === 'expr' ? ' field-wide' : ''}`} data-kind={f.kind} data-invalid={error ? '' : undefined}>
       {/* The unit stands beside the label, so the number has the full width of a narrow box */}
-      {unit ? <div class="field-top"><label class="field-label" for={id}>{label}</label>{unit}</div> : <label class="field-label" for={id}>{label}</label>}
+      {unit ? <div class="field-top"><label class="field-label" for={id}>{label}</label>{unit}</div> : <label class={hidden ? 'sr-only' : 'field-label'} for={id}>{label}</label>}
       {box}
       {hasHint && <p class="field-hint" id={`${id}-hint`}>{hint}</p>}
       {error && <p class="field-error" id={errorId} role="alert">{errorText(f, error, raw, prefs, t)}</p>}

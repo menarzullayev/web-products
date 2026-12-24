@@ -52,6 +52,7 @@ jobs:
           PUBLIC_GOOGLE_VERIFICATION: ${{ github.event_name == 'push' && vars.PUBLIC_GOOGLE_VERIFICATION || '' }}
           PUBLIC_YANDEX_VERIFICATION: ${{ github.event_name == 'push' && vars.PUBLIC_YANDEX_VERIFICATION || '' }}
           PUBLIC_BING_VERIFICATION: ${{ github.event_name == 'push' && vars.PUBLIC_BING_VERIFICATION || '' }}
+          PUBLIC_MONETAG_VERIFICATION: ${{ github.event_name == 'push' && vars.PUBLIC_MONETAG_VERIFICATION || '' }}
           PUBLIC_INDEXNOW_KEY: ${{ github.event_name == 'push' && vars.PUBLIC_INDEXNOW_KEY || '' }}
           PUBLIC_CF_BEACON: ${{ github.event_name == 'push' && vars.PUBLIC_CF_BEACON || '' }}
           PUBLIC_ADS: ${{ github.event_name == 'push' && vars.PUBLIC_ADS || '' }}

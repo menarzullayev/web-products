@@ -9,6 +9,7 @@ export const TEST_ENV = {
   PUBLIC_OWNER_NAME: 'Test Owner',
   PUBLIC_GOOGLE_VERIFICATION: 'google-code',
   PUBLIC_YANDEX_VERIFICATION: 'yandex-code',
+  PUBLIC_MONETAG_VERIFICATION: 'monetag-code',
   PUBLIC_INDEXNOW_KEY: 'test-key-123',
   PUBLIC_GA_ID: 'G-TEST123',
   PUBLIC_CF_BEACON: 'test-token',

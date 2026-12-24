@@ -16,7 +16,7 @@
   "h1": "Calculadora de GPA",
   "lede": "Basta con la nota en letra y los créditos de cada asignatura. Los resultados anteriores son opcionales.",
   "labels": {
-    "field.name": "Asignatura (opcional)",
+    "field.name": "Asignatura",
     "field.grade": "Nota",
     "field.credits": "Créditos",
     "field.prevGpa": "GPA anterior",
@@ -49,7 +49,8 @@
     "step.cumulative": "Sumar los puntos y créditos de periodos anteriores y volver a dividir.",
     "err.both": "Hay que rellenar tanto el GPA anterior como los créditos anteriores, o ninguno.",
     "err.divzero": "Las asignaturas suman 0 créditos, así que no hay promedio.",
-    "note.scale": "En una escala de 4 puntos. Cada centro fija sus propios límites; conviene consultar sus normas."
+    "note.scale": "En una escala de 4 puntos. Cada centro fija sus propios límites; conviene consultar sus normas.",
+    "more": "Periodos anteriores"
   },
   "how": {
     "text": [

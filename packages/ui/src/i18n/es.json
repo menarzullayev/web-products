@@ -142,5 +142,7 @@
   "key.ans": "Resultado de la línea anterior",
   "all": "Todas",
   "swap": "Intercambiar las unidades",
-  "functions": "Funciones"
+  "functions": "Funciones",
+  "recent": "Usadas recientemente",
+  "fullPage": "Abrir en su propia página"
 }

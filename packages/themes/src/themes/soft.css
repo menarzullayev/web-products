@@ -39,7 +39,8 @@
 
 .key { border-color: var(--edge); box-shadow: var(--lift-s); }
 .key[data-kind='eq'] { background: var(--btn-bg); }
-.keypad, .keys { gap: 10px; }
+.keypad { gap: 10px; }
+.keys { gap: 8px 10px; }
 .btn, .theme-choice, .swatch, .tool-select select { border-color: var(--edge); box-shadow: var(--lift-s); }
 .tool-select select { background: var(--surface); }
 .btn { border-radius: 999px; }

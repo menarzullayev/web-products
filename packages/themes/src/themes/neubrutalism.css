@@ -42,7 +42,7 @@ h1 { font-size: 1.7rem; letter-spacing: -0.02em; }
 .row .affix { padding: 0 6px; }
 .row .field-box > .field-input { margin-right: 0; }
 
-.keys { gap: 8px; }
+.keys { gap: 7px 8px; }
 .keypad { gap: 10px; }
 .key { box-shadow: 3px 3px 0 var(--border); font-weight: 800; }
 .key[data-kind='op'] { background: var(--c2); color: var(--on-c); }

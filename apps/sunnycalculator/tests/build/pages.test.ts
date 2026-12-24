@@ -104,11 +104,12 @@ it('every internal link leads to a page', () => {
 });
 
 describe('verification and IndexNow', () => {
-  const metas = (f: string, dir = 'dist-full') => all(read(f, dir), /<meta name="(google-site-verification|yandex-verification|msvalidate\.01)"/g);
+  const metas = (f: string, dir = 'dist-full') => all(read(f, dir), /<meta name="(google-site-verification|yandex-verification|msvalidate\.01|monetag)"/g);
   it('codes stand on the English home page only, and only when they are set', () => {
     expect(html('/', 'dist-full')).toContain('<meta name="google-site-verification" content="google-code"');
     expect(html('/', 'dist-full')).toContain('<meta name="yandex-verification" content="yandex-code"');
-    for (const f of (readdirSync('dist-full', { recursive: true }) as string[]).filter((x) => x.endsWith('.html'))) expect(metas(f), f).toHaveLength(f === 'index.html' ? 2 : 0);
+    expect(html('/', 'dist-full')).toContain('<meta name="monetag" content="monetag-code"');
+    for (const f of (readdirSync('dist-full', { recursive: true }) as string[]).filter((x) => x.endsWith('.html'))) expect(metas(f), f).toHaveLength(f === 'index.html' ? 3 : 0);
     expect(metas('index.html', 'dist')).toEqual([]);
   });
   it('the key file holds its own name; every open page has a version', () => {

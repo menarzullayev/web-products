@@ -12,7 +12,7 @@ interface Props { id: string; lang: Lang; embed?: boolean }
 const { id, lang, embed } = Astro.props;
 const def = defOf(id);
 // Only strings the calculator itself shows are sent to the browser
-const page = /^(skip|home|search|language|theme|settings|history|howItWorks|example|faq|related|allCalculators|all|favourite|unfavourite|advertisement|privacy.*|cookies|terms|mistake.*|showEmail|.*Note|embed.*|trust.*|helpful|yes|no|thanks|cite.*|math|finance|health|everyday|arrange.*|move.*|notFound.*)$/;
+const page = /^(skip|home|search|language|theme|settings|history|howItWorks|example|faq|related|allCalculators|all|recent|fullPage|favourite|unfavourite|advertisement|privacy.*|cookies|terms|mistake.*|showEmail|.*Note|embed.*|trust.*|helpful|yes|no|thanks|cite.*|math|finance|health|everyday|arrange.*|move.*|notFound.*)$/;
 const lines = /^(undo|redo|clearLines|lines|line|removeLine|plainEntry|naturalEntry|copyAll|functions|key\.(frac|left|right|ans|∛\())$/;
 const ui = Object.fromEntries(Object.entries(uiText(lang)).filter(([k]) => !page.test(k) && (def.view || !lines.test(k)) && (def.swap || k !== 'swap')));
 const c = contentOf(id, lang);

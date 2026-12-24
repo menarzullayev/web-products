@@ -40,9 +40,9 @@ const schema = [
     <h1>{c.h1}</h1>
     <button type="button" class="icon-btn star" data-star={id} data-on={t.unfavourite} data-off={t.favourite} aria-pressed="false" aria-label={t.favourite}><Icon name="star" /></button>
   </div>
-  <p class="lede">{c.lede}</p>
   <div class="calc-grid">
-    <div class="column">
+    <div class="column calc-column">
+      <p class="lede">{c.lede}</p>
       <Island id={id} lang={lang} />
       {entry.category === 'health' && <p class="note disclaimer">{t.healthNote}</p>}
       {entry.category === 'finance' && <p class="note disclaimer">{entry.advice && `${t.financeNote} `}{t.currencyNote}</p>}

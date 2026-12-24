@@ -115,11 +115,11 @@ function shortcut(e: KeyboardEvent, search: () => void) {
   const input = document.querySelector<HTMLInputElement>('#calculator .field-input');
   if (e.key === '/') search();
   else if (e.key === 'Escape') window.dispatchEvent(new Event('wp:reset'));
-  else if (input && /^\d$/.test(e.key)) {
+  else if (input && (/^\d$/.test(e.key) || (/^[(.,]$/.test(e.key) && input.closest('[data-kind=expr]')))) {
     input.focus();
     if (input.matches('input:not([type=date], [type=time]), textarea')) {
       const expr = input.closest('[data-kind=expr]');
-      input.value = expr ? input.value + e.key : e.key;
+      input.value = expr && !('fresh' in input.dataset) ? input.value + e.key : e.key;
       input.dispatchEvent(new Event('input', { bubbles: true }));
     }
   } else if (input && e.key === 'Enter' && !at.closest?.('a, button, summary')) {
