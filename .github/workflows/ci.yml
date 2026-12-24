@@ -78,6 +78,7 @@ jobs:
       - run: pnpm --filter @wp/sunnycalculator build && pnpm --filter @wp/sunnycalculator build:full
       - run: pnpm --filter @wp/sunnycalculator exec playwright install --with-deps ${{ matrix.project == 'webkit' && 'webkit' || '--only-shell chromium' }}
       - run: pnpm --filter @wp/sunnycalculator exec playwright test --project=${{ matrix.project }} --shard=${{ matrix.shard }} --no-deps
+        env: { WORKERS: 4 }
       - id: name
         if: failure()
         run: echo "shard=$(tr / - <<< '${{ matrix.shard }}')" >> "$GITHUB_OUTPUT"
