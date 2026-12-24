@@ -336,6 +336,26 @@ test.describe('notebook', () => {
     await expect(page.locator('#line-3')).toHaveValue('2^10');
     await expect(line(page, 1)).toHaveText('3.25');
   });
+  test('nothing typed is lost when the screen is redrawn late, as on a slow phone', async ({ page }) => {
+    await page.addInitScript(() => {
+      const w = window as unknown as { late: boolean };
+      const [later, frame] = [window.setTimeout.bind(window), window.requestAnimationFrame.bind(window)];
+      window.requestAnimationFrame = (f) => (w.late ? later(() => f(performance.now()), 300) : frame(f));
+      // 35 ms is what Preact waits for a frame before it runs effects
+      window.setTimeout = ((f: () => void, ms?: number) => later(f, w.late && ms === 35 ? 300 : ms)) as typeof window.setTimeout;
+    });
+    await open(page, S);
+    await expect(page.locator('math-field').first()).toBeVisible({ timeout: 15_000 });
+    await page.locator('[data-act=clear-all]').click();
+    await expect(page.locator('#line-1')).toBeFocused();
+    await page.evaluate(() => ((window as unknown as { late: boolean }).late = true));
+    for (const [i, [typed, result]] of ([['1+2', '3'], ['3/4', '0.75'], ['2^10', '1,024'], ['sin(30)', '0.5']] as const).entries()) {
+      if (i) await page.keyboard.press('Enter');
+      await expect(page.locator(`#line-${i + 1}`)).toBeFocused();
+      await page.keyboard.type(typed, { delay: 40 });
+      await expect(line(page, i + 1)).toHaveText(result);
+    }
+  });
   test('works when the maths field cannot be loaded', async ({ page }) => {
     await page.route(/mathlive/, (r) => r.abort());
     await open(page, S);

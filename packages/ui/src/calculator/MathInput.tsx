@@ -96,9 +96,8 @@ export function pressText(value: string, from: number, to: number, action: strin
 function Natural({ id, label, value, math: Field, prefs, invalid, api, onText, onFocus, onKey, onMount }: MathInputProps & { math: Field }) {
   const host = useRef<HTMLDivElement>(null);
   const field = useRef<MathfieldElement | null>(null);
-  /** What the field shows, and what it has sent that has not come back yet: a late echo must not overwrite newer typing. */
+  /** What the field already shows, so that typing is never overwritten by its own echo. */
   const shown = useRef(value);
-  const sent = useRef<string[]>([]);
   const latest = useRef({ onText, onFocus, onKey, value });
   latest.current = { onText, onFocus, onKey, value };
   const comma = prefs.format !== 'point';
@@ -121,7 +120,6 @@ function Natural({ id, label, value, math: Field, prefs, invalid, api, onText, o
       // Signs without a meaning here stay visible and are reported as unreadable
       const text = latexToExpr(el.getValue('latex')) ?? `${el.getValue('ascii-math')}?`;
       shown.current = text;
-      sent.current.push(text);
       latest.current.onText(text);
     });
     el.addEventListener('focusin', () => latest.current.onFocus());
@@ -134,11 +132,10 @@ function Natural({ id, label, value, math: Field, prefs, invalid, api, onText, o
     return () => el.remove();
   }, [Field]);
 
-  useEffect(() => {
+  // At once with the drawing: after it, a key could be pressed first and an older value would wipe it out
+  useLayoutEffect(() => {
     Field.decimalSeparator = comma ? ',' : '.';
-    const echo = sent.current.indexOf(value);
-    sent.current = echo < 0 ? [] : sent.current.slice(echo + 1);
-    if (value === shown.current || echo >= 0) return;
+    if (value === shown.current) return;
     shown.current = value;
     field.current!.setValue(exprToLatex(value, comma), { silenceNotifications: true });
   }, [value, comma]);
