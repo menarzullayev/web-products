@@ -34,7 +34,8 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
         </div>
         <button type="button" class="btn" data-arrange data-label={t.arrange} data-done={t.arrangeDone} aria-pressed="false"><Icon name="arrange" /><span>{t.arrange}</span></button>
       </div>
-      <Cards ids={CALCULATORS.map((x) => x.id)} lang={lang} id="cards" up={t.moveUp} down={t.moveDown} />
+      {/* The wide card comes first, so that no column count leaves a hole */}
+      <Cards ids={['loan', ...CALCULATORS.map((x) => x.id).filter((x) => x !== 'loan')]} lang={lang} id="cards" up={t.moveUp} down={t.moveDown} />
       <script is:inline set:html={HOME_ORDER_SCRIPT} />
     </div>
   </div>

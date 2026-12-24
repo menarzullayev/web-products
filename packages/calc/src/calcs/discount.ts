@@ -15,9 +15,9 @@ export default defineCalc<DiscountInput>({
   solve: (mode) => ({ price: ['price', 'percent', 'extra'], percent: ['sale', 'price'], original: ['sale', 'percent'] })[mode] ?? [],
   modes: ['price', 'percent', 'original'],
   fields: [
-    { id: 'price', kind: 'number', default: '80', money: true, min: '0', modes: ['price', 'percent'] },
-    { id: 'sale', kind: 'number', default: '60', money: true, min: '0', modes: ['percent', 'original'] },
-    { id: 'percent', kind: 'number', default: '25', suffix: '%', min: '0', max: '100', modes: ['price', 'original'] },
+    { id: 'price', kind: 'number', slider: [1, 500, 1], default: '80', money: true, min: '0', modes: ['price', 'percent'] },
+    { id: 'sale', kind: 'number', slider: [1, 500, 1], default: '60', money: true, min: '0', modes: ['percent', 'original'] },
+    { id: 'percent', kind: 'number', slider: [0, 100, 1], default: '25', suffix: '%', min: '0', max: '100', modes: ['price', 'original'] },
     { id: 'extra', kind: 'number', default: '', suffix: '%', min: '0', max: '100', optional: true, modes: ['price'] },
   ],
   validate(i): Record<string, string> | null {

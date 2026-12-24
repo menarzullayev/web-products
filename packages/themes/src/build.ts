@@ -2,6 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { withFallbacks } from './fallback.ts';
 import { highContrast } from './pairs.ts';
+import { skyVars } from './sky.ts';
 import { THEMES } from './registry.ts';
 import type { Mode, Theme } from './types.ts';
 
@@ -21,7 +22,7 @@ export function themeCss(theme: Theme): string {
     const all = (accent: string, high = false) => {
       const p = theme.palette(mode, accent);
       const q = high ? highContrast(p, mode) : p;
-      return { ...q, ...theme.vars?.(mode, q) } as Record<string, string>;
+      return { ...q, ...theme.vars?.(mode, q), ...(high ? {} : skyVars(theme, mode, accent, p)) } as Record<string, string>;
     };
     const base = all(theme.accents[0]);
     block(root, base, written);

@@ -70,6 +70,9 @@ export const store = {
 /** Health calculators never reach this point: see Calculator.tsx. */
 export function remember(entry: Omit<HistoryEntry, 'at'>) {
   const list = store.history();
-  const old = list.find((e) => e.id === entry.id);
-  store.setHistory([{ ...old, ...entry, at: Date.now() }, ...list.filter((e) => e.id !== entry.id)]);
+  // An entry the visitor named or filed is theirs: a later correction becomes an entry of its own
+  let { id } = entry;
+  for (let old; (old = list.find((e) => e.id === id)) && (old.name || old.note || old.folder); id += 'b')
+    if (JSON.stringify(old.values) === JSON.stringify(entry.values)) return;
+  store.setHistory([{ ...entry, id, at: Date.now() }, ...list.filter((e) => e.id !== id)]);
 }

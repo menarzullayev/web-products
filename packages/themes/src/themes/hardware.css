@@ -117,3 +117,7 @@ h1 { font-size: 1.55rem; font-weight: 700; }
 .home-calc .field:has(.expr-box) { gap: 10px; }
 .home-calc .key { min-height: 45px; }
 .home-calc .keys { gap: 7px 8px; }
+/* Motion: a machine. Things snap into place, and the light is a lamp above the desk */
+:root { --spring: cubic-bezier(0.3, 1.1, 0.4, 1); --roll: steps(9, end); --deal: translateY(8px); --squeeze: 1; --squeeze-card: 1; --slide-fill: var(--accent); --slide-rest: var(--dark); --track: 8px; --thumb: var(--key); --thumb-line: 1px solid var(--border); --thumb-round: 7px; --thumb-shadow: var(--moulded); --sun-shape: radial-gradient(50% 32% at 50% 50%, var(--sun), transparent); }
+.rays { transition-timing-function: steps(5, end); }
+.key[data-down] { translate: 0 2px; }

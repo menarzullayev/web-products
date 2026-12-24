@@ -114,3 +114,7 @@ main, .calc, .calc-main, .column, .extra { gap: var(--gap); }
   .calc-grid { align-items: stretch; }
 }
 @media (max-width: 699px) { .home-tools .seg { padding-inline: 2px; } }
+/* Motion: print on paper. Nothing jumps; keys are pressed into the page, and the sun is an engraving */
+:root { --spring: cubic-bezier(0.3, 0, 0.2, 1); --roll: cubic-bezier(0.4, 0, 0.2, 1); --deal: none; --press: 0px; --squeeze: 1; --squeeze-card: 1; --track: 2px; --slide-fill: var(--link); --slide-rest: var(--border); --thumb: var(--text); --thumb-line: 0 solid; --thumb-shadow: 0 0 #0000; --sun-shape: repeating-radial-gradient(closest-side, var(--sun) 0 1.5px, transparent 2px 13px); }
+.sky i { border-radius: 50%; }
+:is(.key, .btn:not(:disabled), .tab, .seg):active, .key[data-down] { box-shadow: inset 0 2px 7px color-mix(in srgb, var(--text) 45%, transparent); }

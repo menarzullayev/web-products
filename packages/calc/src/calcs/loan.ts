@@ -16,9 +16,9 @@ export default defineCalc<LoanInput>({
   solve: () => ['amount', 'rate', 'years'],
   quick: (i) => paymentOf(i.amount, i.rate, i.years.times(12)),
   fields: [
-    { id: 'amount', kind: 'number', default: '20000', money: true, above: '0', max: '1e15', wide: true },
-    { id: 'rate', kind: 'number', default: '7.5', suffix: '%', min: '0', max: '1000' },
-    { id: 'years', kind: 'number', default: '5', above: '0', max: '50', unit: { metric: 'yr', imperial: 'yr' }, choices: ['yr', 'mo'] },
+    { id: 'amount', kind: 'number', slider: [1000, 60000, 500], default: '20000', money: true, above: '0', max: '1e15', wide: true },
+    { id: 'rate', kind: 'number', slider: [0, 30, 0.1], default: '7.5', suffix: '%', min: '0', max: '1000' },
+    { id: 'years', kind: 'number', slider: [1, 10, 1], default: '5', above: '0', max: '50', unit: { metric: 'yr', imperial: 'yr' }, choices: ['yr', 'mo'] },
   ],
   validate(i) {
     const n = term(i);

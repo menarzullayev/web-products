@@ -2,19 +2,22 @@
 import type { Lang } from '@wp/ui/settings.ts';
 import { contentOf } from '../content.ts';
 import { ICONS } from '../icons.ts';
+import { LIVE } from '../live.ts';
 import { CALCULATORS } from '../manifest.ts';
 import { pathOf } from '../site.ts';
 interface Props { ids: string[]; lang: Lang; id?: string; up?: string; down?: string }
 const { ids, lang, id, up, down } = Astro.props;
 ---
 <ul class="cards" id={id} data-up={up} data-down={down}>
-  {ids.map((c) => {
+  {ids.map((c, n) => {
     const text = contentOf(c, lang);
     const icon = ICONS[c]!;
+    const live = id && LIVE[c];
     return (
-      <li data-id={c} data-cat={CALCULATORS.find((x) => x.id === c)!.category}>
+      <li data-id={c} style={id && n < 12 ? `--i:${n}` : undefined} data-live={live ? (live.stretch ? 'wide' : '') : undefined} data-cat={CALCULATORS.find((x) => x.id === c)!.category}>
         <a class="card calc-card" href={pathOf(c, lang)}>
           <span class="card-icon" aria-hidden="true">{'text' in icon ? icon.text : <svg class="icon" viewBox="0 0 24 24"><path d={icon.path} /></svg>}</span>
+          {live && <svg class="card-live" viewBox={live.box} preserveAspectRatio={live.stretch ? 'none' : 'xMinYMid meet'} aria-hidden="true" set:html={live.svg} />}
           <span class="card-name">{text.name}</span>
           <span class="card-tag">{text.tag}</span>
         </a>

@@ -36,7 +36,8 @@ function defects(): string[] {
     const css = getComputedStyle(e);
     pen.font = `${css.fontWeight} ${css.fontSize} ${css.fontFamily}`;
     const text = e instanceof HTMLSelectElement ? e.selectedOptions[0]!.text : e.type === 'text' ? e.value : '';
-    const room = e.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight) - (e instanceof HTMLSelectElement ? 16 : 0);
+    // A native arrow stands outside the padding; our own one has its place inside it
+    const room = e.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight) - (e instanceof HTMLSelectElement && css.appearance !== 'none' ? 16 : 0);
     if (pen.measureText(text).width > room + 1) out.push(`cut off "${text}" in ${e.name}`);
   }
   // axe skips one-character texts, so the keypad is measured here

@@ -1,0 +1,42 @@
+/*
+ * Movement and the light behind the page. Loaded by motion.ts after the page works, so that none of it holds up the
+ * first paint. What is needed to lay the page out stays in base.css. The reduced-motion rule there covers this too.
+ */
+@layer components {
+  /* A soft light behind the top of the page. Each theme gives it its own shape; the colours come from sky.ts */
+  .sky { position: absolute; z-index: -1; inset: 0 0 auto; height: 620px; overflow: hidden; pointer-events: none; }
+  .sky i { position: absolute; left: var(--sun-x, 78%); top: var(--sun-y, 130px); width: clamp(620px, 56vw, 800px); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: var(--sun-shape, radial-gradient(closest-side, var(--sun), transparent)); transition: left 1.2s cubic-bezier(0.3, 0.8, 0.3, 1), top 1.2s cubic-bezier(0.3, 0.8, 0.3, 1); }
+  :root { --sun: var(--sky-day, transparent); --spring: cubic-bezier(0.3, 1.7, 0.5, 1); --roll: cubic-bezier(0.2, 0.8, 0.2, 1); }
+  :root[data-sun='morning'] { --sun: var(--sky-morning, transparent); --sun-x: 18%; --sun-y: 220px; }
+  :root[data-sun='evening'] { --sun: var(--sky-evening, transparent); --sun-x: 86%; --sun-y: 220px; }
+  :root[data-sun='night'] { --sun: var(--sky-night, transparent); --sun-x: 80%; --sun-y: 110px; }
+  :root[data-contrast='high'] .sky { display: none; }
+  @keyframes rise { from { translate: -50% -20%; opacity: 0; } }
+  @keyframes ray { from { stroke-dashoffset: 2.6; } }
+  .rays { transform-origin: 12px 12px; rotate: var(--turn, 0deg); transition: rotate 0.5s var(--spring); }
+  .rays path { stroke-dasharray: 2.6 9; }
+  .sky i { animation: rise 1s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+  /* From page to page the light only comes back; it rises for a visitor from elsewhere */
+  :root:not([data-arrive]) .sky i { animation: dawn 0.4s ease-out backwards; }
+  @keyframes dawn { from { opacity: 0; } }
+  [data-arrive] .rays path { animation: ray 0.3s ease-out backwards; }
+  [data-arrive] .rays path:nth-child(2n) { animation-delay: 60ms; }
+  [data-arrive] .rays path:nth-child(3n) { animation-delay: 120ms; }
+  [data-arrive] .rays path:nth-child(4n) { animation-delay: 180ms; }
+  .key, .btn, .tab, .seg, .calc-card, .icon-btn > * { transition: translate 0.16s var(--spring), scale 0.16s var(--spring), box-shadow 0.16s; }
+  :is(.key, .btn:not(:disabled), .tab, .seg):active, .key[data-down], .icon-btn:active > * { translate: 0 var(--press, 2px); scale: var(--squeeze, 0.96); transition-duration: 0.04s; }
+  .calc-card:active { scale: var(--squeeze-card, 0.97); transition-duration: 0.04s; }
+  @keyframes wipe { from { clip-path: inset(-9px 100% -9px 0); } to { clip-path: inset(-9px 0 -9px 0); } }
+  @keyframes sweep { from { stroke-dashoffset: 1; } }
+  @keyframes weigh { 0% { translate: -30px 0; } 55% { translate: 34px 0; } }
+  .card-live[data-play]:has(> .live-line:not(.live-ring)), .calc-card:hover > .card-live:has(> .live-line:not(.live-ring)) { animation: wipe 0.9s cubic-bezier(0.4, 0, 0.2, 1); }
+  .card-live[data-play] .live-ring, .calc-card:hover .live-ring { animation: sweep 0.9s cubic-bezier(0.4, 0, 0.2, 1); }
+  .card-live[data-play] .live-dot, .calc-card:hover .live-dot { animation: weigh 1.4s ease-in-out; }
+  /* The rolling copy; the figure itself stays in place, unseen for a quarter of a second */
+  [data-rolling] { -webkit-text-fill-color: transparent; }
+  .roll { position: absolute; left: 0; top: 0; z-index: 1; width: 0; height: 0; pointer-events: none; }
+  .roll span { position: absolute; clip-path: inset(0 -0.15em); text-align: center; white-space: pre; }
+  .roll i { display: block; font-style: inherit; will-change: transform; }
+  .scale-bar i { transition: flex-grow 0.26s ease-out; }
+  .scale-bar b { transition: left 0.26s ease-out; }
+}

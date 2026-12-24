@@ -37,7 +37,7 @@ const schema = [
 <Layout lang={lang} page={id} title={c.title} description={c.description} schema={schema}>
   <nav class="crumbs" aria-label={t.home}><a href={homePath(lang)}>{t.home}</a> / <span>{t[entry.category]}</span></nav>
   <div class="title-row">
-    <h1>{c.h1}</h1>
+    <h1 data-long={c.h1.length > 34 ? '' : undefined}>{c.h1}</h1>
     <button type="button" class="icon-btn star" data-star={id} data-on={t.unfavourite} data-off={t.favourite} aria-pressed="false" aria-label={t.favourite}><Icon name="star" /></button>
   </div>
   <div class="calc-grid">

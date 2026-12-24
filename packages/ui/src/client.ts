@@ -18,13 +18,16 @@ export async function start(defs: Record<string, () => Promise<{ default: CalcDe
       hydrate(h((await import('./calculator/Notebook.tsx')).Notebook, { ...props, def }), root);
     } else await plain(root, props, def);
   }
+  // After the first paint: until then every byte belongs to the page itself
+  requestAnimationFrame(() => setTimeout(() => import('./motion.ts').then((m) => m.startMotion()).catch(() => {})));
   if (!document.body.classList.contains('embed-body')) import('./chrome.ts').then((m) => m.chrome()).catch(() => {});
 }
 async function plain(root: HTMLElement, props: Omit<CalculatorProps, 'def'>, def: CalcDef) {
   const Keypad = def.fields.some((f) => f.kind === 'expr') ? (await import('./calculator/Keypad.tsx')).Keypad : undefined;
   const Rows = def.fields.some((f) => f.kind === 'rows') ? (await import('./calculator/Rows.tsx')).Rows : undefined;
+  const Slider = !props.embed && def.fields.some((f) => 'slider' in f) ? (await import('./calculator/Slider.tsx')).Slider : undefined;
   const Sentences = def.sentences && !props.embed ? (await import('./calculator/Sentences.tsx')).Sentences : undefined;
-  hydrate(h(Calculator, { ...props, def, Keypad, Rows, Sentences }), root);
+  hydrate(h(Calculator, { ...props, def, Keypad, Rows, Slider, Sentences }), root);
   // Ready before a click needs it: browsers allow the clipboard only right after a gesture
   root.addEventListener('pointerdown', () => void import('./calculator/actions.ts').catch(() => {}), { once: true });
 }

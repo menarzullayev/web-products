@@ -19,3 +19,4 @@
 :root[data-contrast='high'] .result { border: 3px solid var(--text); }
 :root[data-contrast='high'] .result .btn-primary { background: var(--btn-bg); color: var(--btn-text); }
 :root[data-contrast='high'] .result .btn:not(.btn-primary) { background: var(--bg); color: var(--text); border-color: var(--text); }
+:root { --press: 3px; }

@@ -68,3 +68,6 @@
 .theme-choice[aria-pressed='true'] { box-shadow: var(--sink); }
 .banner { box-shadow: var(--lift); }
 :root[data-text='xlarge'] .site-header { flex-wrap: wrap; }
+:root { --live-side: center; --slide-bottom: -22px; --track: 10px; --thumb: var(--surface); --thumb-line: 5px solid var(--accent); --thumb-shadow: var(--lift-s); --squeeze-card: 0.985; }
+.slide::-webkit-slider-runnable-track { box-shadow: var(--sink); }
+.key[data-down] { box-shadow: var(--sink); translate: 0; }

@@ -19,6 +19,7 @@ export interface CalculatorProps {
   embed?: boolean;
   Keypad?: FieldProps['Keypad'];
   Rows?: FieldProps['Rows'];
+  Slider?: FieldProps['Slider'];
   Sentences?: ComponentType<SentenceProps>;
 }
 /** What the lazily loaded parts receive. */
@@ -183,7 +184,7 @@ export function Calculator(props: CalculatorProps) {
             ))}
           </div>
         )}
-        <Fields Keypad={props.Keypad} Rows={props.Rows} def={def} raw={raw} errors={out.ok ? {} : out.errors} prefs={prefs} t={t} onInput={change} onEnter={enter} onUnit={unit} />
+        <Fields Keypad={props.Keypad} Rows={props.Rows} Slider={props.Slider} def={def} raw={raw} errors={out.ok ? {} : out.errors} prefs={prefs} t={t} onInput={change} onEnter={enter} onUnit={unit} />
         <section class="result" aria-label={t('result')} tabIndex={-1} data-state={out.ok ? 'ok' : 'none'}>
           <div class="result-live" role="status">
             {out.ok ? (

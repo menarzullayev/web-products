@@ -102,3 +102,7 @@ h1 { font-size: 1.7rem; letter-spacing: -0.02em; }
   .row .field:first-of-type { grid-column: 1 / -1; }
 }
 @media (max-width: 699px) { .home-tools .segmented { gap: 3px; } .home-tools .seg { padding-inline: 1px; box-shadow: 2px 2px 0 var(--border); font-size: clamp(0.62rem, 3vw, 0.75rem); } }
+/* Motion: loud and springy. The sun is printed in dots */
+:root { --spring: cubic-bezier(0.3, 2.2, 0.4, 1); --deal: translate(-10px, -10px) rotate(-2deg); --squeeze: 1; --slide-top: -13px; --slide-bottom: -24px; --track: 10px; --track-line: 2px solid var(--border); --track-inset: 2px; --slide-fill: var(--c1); --slide-rest: var(--surface); --thumb: var(--c3); --thumb-line: 2.5px solid var(--border); --thumb-round: 0; --thumb-shadow: 2px 2px 0 var(--border); --live: var(--on-c); --live-rest: color-mix(in srgb, var(--on-c) 25%, transparent); --sun-shape: radial-gradient(circle, var(--sun) 32%, transparent 36%) 0 0 / 16px 16px; }
+.sky i { width: 460px; }
+.key[data-down] { translate: 3px 3px; box-shadow: none; }

@@ -14,7 +14,7 @@ export default {
     const onAccent = onColor(accent, '#1c1a14');
     return {
       bg, surface, subtle, text,
-      muted: light ? '#524e46' : '#b4aea0',
+      muted: light ? '#48443d' : '#c8c2b4',
       border: light ? '#c9c1b1' : '#45423b',
       fieldBg: light ? '#e5e0d4' : '#1a1917', fieldText: text,
       accent, onAccent, link: readable(light ? mix(accent, '#000000', 0.3) : accent, [bg, surface, subtle]),

@@ -174,6 +174,7 @@ describe('performance budget', () => {
     if (id === 'scientific') add(readdirSync('dist/_astro').find((f) => f.startsWith('Notebook.'))!);
     if (id === 'graphing') add(readdirSync('dist/_astro').find((f) => f.startsWith('Graph.'))!);
     if (id === 'percentage') add(readdirSync('dist/_astro').find((f) => f.startsWith('Sentences.'))!);
+    if (html(url).includes('class="slide"')) add(readdirSync('dist/_astro').find((f) => f.startsWith('Slider.'))!);
     if (id === 'gpa' || id === 'grade') add(readdirSync('dist/_astro').find((f) => f.startsWith('Rows.'))!);
     return [...seen].reduce((n, f) => n + gzipSync(read(`_astro/${f}`)).length, 0);
   };

@@ -60,3 +60,8 @@ h1 { font-size: 1.55rem; }
 :root[data-contrast='high'] :is(.field, .card, .result, .key, .theme-choice, .tool-select select) { border-color: var(--border); }
 :root[data-contrast='high'] .field:focus-within { border-color: var(--focus); outline: 2px solid var(--focus); }
 :root[data-text='xlarge'] .site-header { flex-wrap: wrap; }
+:root { --sun-shape: radial-gradient(closest-side, var(--sun) 25%, transparent); --track: 14px; --slide-rest: var(--tab-bg); --thumb-line: 0 solid; --thumb-round: 4px; }
+.slide::-webkit-slider-thumb { width: 6px; height: 28px; margin-top: -7px; }
+.slide::-moz-range-thumb { width: 6px; height: 28px; }
+/* The bar covers the light on its full width */
+.site-header { box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }

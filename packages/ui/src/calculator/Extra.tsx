@@ -79,6 +79,37 @@ function Parts({ parts, prefs, t }: { parts: NonNullable<ExtraProps['result']['p
 const COLOURS = ['var(--link)', 'color-mix(in srgb, var(--link) 45%, var(--surface))', 'var(--muted)'];
 const DASH = ['', '7 5', '2 5'];
 
+/** Follows `target` for a quarter of a second. A different number of points is first read off the old line. */
+function useFollow(target: number[][]): number[][] {
+  const [shown, setShown] = useState(target);
+  const now = useRef(target);
+  const key = JSON.stringify(target);
+  useEffect(() => {
+    const from = target.map((line, k) => {
+      const old = now.current[k] ?? line;
+      return line.map((_, i) => {
+        const at = line.length < 2 ? 0 : (i / (line.length - 1)) * (old.length - 1);
+        const low = old[Math.floor(at)]!;
+        return low + ((old[Math.ceil(at)] ?? low) - low) * (at % 1);
+      });
+    });
+    const still = document.documentElement.dataset.motion === 'reduced' || JSON.stringify(now.current) === key;
+    let frame = 0;
+    const start = performance.now();
+    const step = (time: number) => {
+      const share = still ? 1 : Math.min(1, Math.max(0, (time - start) / 260));
+      const eased = 1 - (1 - share) ** 3;
+      now.current = share === 1 ? target : target.map((line, k) => line.map((v, i) => from[k]![i]! + (v - from[k]![i]!) * eased));
+      setShown(now.current);
+      if (share < 1) frame = requestAnimationFrame(step);
+    };
+    step(start);
+    return () => cancelAnimationFrame(frame);
+  }, [key]);
+  // Between a change and its first frame the old line may have another number of points
+  return shown.length === target.length && shown.every((l, k) => l.length === target[k]!.length) ? shown : target;
+}
+
 function Chart({ data, prefs, t }: { data: ChartData; prefs: Prefs; t: T }) {
   const W = 340;
   const H = 210;
@@ -88,16 +119,18 @@ function Chart({ data, prefs, t }: { data: ChartData; prefs: Prefs; t: T }) {
   const max = Math.max(...(data.type === 'stack' ? sums : data.series.flatMap((s) => s.values)), 0) || 1;
   const px = (i: number) => left + (n < 2 ? 0 : (i / (n - 1)) * (W - left - right));
   const py = (v: number) => H - bottom - (v / max) * (H - top - bottom);
+  // Heights as shares of the largest value, so a new scale moves the line smoothly too
+  const lines = useFollow(data.series.map((s) => s.values.map((v) => v / max))).map((l) => l.map((v) => v * max));
   const amount = (v: number) => (data.money ? formatMoney(D(v), { ...prefs, decimals: '0' }) : formatNumber(D(v), prefs));
   let floor = data.x.map(() => 0);
   const shapes = data.series.map((s, k) => {
     if (data.type === 'bar') {
       const w = (W - left - right) / n;
-      return s.values.map((v, i) => <rect key={i} x={left + i * w + w * 0.15 + (k * w * 0.7) / data.series.length} width={(w * 0.7) / data.series.length} y={py(v)} height={H - bottom - py(v)} fill={COLOURS[k]} />);
+      return lines[k]!.map((v, i) => <rect key={i} x={left + i * w + w * 0.15 + (k * w * 0.7) / data.series.length} width={(w * 0.7) / data.series.length} y={py(v)} height={H - bottom - py(v)} fill={COLOURS[k]} />);
     }
-    if (data.type === 'line') return <path key={s.key} d={`M${s.values.map((v, i) => `${px(i).toFixed(1)} ${py(v).toFixed(1)}`).join('L')}`} fill="none" stroke={COLOURS[k]} stroke-width="3" stroke-dasharray={DASH[k]} />;
+    if (data.type === 'line') return <path key={s.key} d={`M${lines[k]!.map((v, i) => `${px(i).toFixed(1)} ${py(v).toFixed(1)}`).join('L')}`} fill="none" stroke={COLOURS[k]} stroke-width="3" stroke-dasharray={DASH[k]} />;
     const low = floor;
-    floor = floor.map((f, i) => f + s.values[i]!);
+    floor = floor.map((f, i) => f + lines[k]![i]!);
     const line = (v: number[]) => v.map((y, i) => `${px(i).toFixed(1)} ${py(y).toFixed(1)}`);
     return <path key={s.key} d={`M${line(floor).join('L')}L${line(low).reverse().join('L')}Z`} fill={COLOURS[k]} />;
   });
@@ -138,7 +171,8 @@ function useEdges() {
       el.toggleAttribute('data-before', el.scrollLeft > 1);
       el.toggleAttribute('data-after', el.scrollLeft + el.clientWidth < el.scrollWidth - 1);
     };
-    const size = new ResizeObserver(mark);
+    // In the next frame: Safari reports an error when the marking itself changes the layout being measured
+    const size = new ResizeObserver(() => requestAnimationFrame(mark));
     size.observe(el);
     size.observe(el.firstElementChild!);
     el.addEventListener('scroll', mark, { passive: true });

@@ -15,10 +15,10 @@ export default defineCalc<MarginInput>({
   solve: (mode) => ({ margin: ['price', 'cost'], price: ['cost', 'margin'], markup: ['cost', 'markup'] })[mode] ?? [],
   modes: ['margin', 'price', 'markup'],
   fields: [
-    { id: 'cost', kind: 'number', default: '60', money: true, min: '0' },
-    { id: 'price', kind: 'number', default: '100', money: true, min: '0', modes: ['margin'] },
-    { id: 'margin', kind: 'number', default: '40', suffix: '%', modes: ['price'] },
-    { id: 'markup', kind: 'number', default: '50', suffix: '%', min: '-100', modes: ['markup'] },
+    { id: 'cost', kind: 'number', slider: [1, 500, 1], default: '60', money: true, min: '0' },
+    { id: 'price', kind: 'number', slider: [1, 1000, 1], default: '100', money: true, min: '0', modes: ['margin'] },
+    { id: 'margin', kind: 'number', slider: [0, 95, 1], default: '40', suffix: '%', modes: ['price'] },
+    { id: 'markup', kind: 'number', slider: [0, 300, 1], default: '50', suffix: '%', min: '-100', modes: ['markup'] },
   ],
   validate(i): Record<string, string> | null {
     return i.mode === 'price' && i.margin.gte(100) ? { margin: 'marginMax' } : null;

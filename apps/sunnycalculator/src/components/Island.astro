@@ -4,6 +4,7 @@ import { Sentences } from '@wp/ui/calculator/Sentences.tsx';
 import { Graph } from '@wp/ui/calculator/Graph.tsx';
 import { Notebook } from '@wp/ui/calculator/Notebook.tsx';
 import { Rows } from '@wp/ui/calculator/Rows.tsx';
+import { Slider } from '@wp/ui/calculator/Slider.tsx';
 import { Keypad } from '@wp/ui/calculator/Keypad.tsx';
 import type { Lang } from '@wp/ui/settings.ts';
 import { contentOf, defOf, uiText } from '../content.ts';
@@ -19,5 +20,5 @@ const c = contentOf(id, lang);
 const props = { labels: c.labels, ui, lang, name: c.name, builtOn, embed };
 const json = JSON.stringify({ id, ...props }).replace(/</g, '\\u003c');
 ---
-<div id="calculator">{def.view === 'graph' ? <Graph def={def} {...props} /> : def.view === 'notebook' ? <Notebook def={def} {...props} /> : <Calculator def={def} Keypad={Keypad} Rows={Rows} Sentences={def.sentences && !embed ? Sentences : undefined} {...props} />}</div>
+<div id="calculator">{def.view === 'graph' ? <Graph def={def} {...props} /> : def.view === 'notebook' ? <Notebook def={def} {...props} /> : <Calculator def={def} Keypad={Keypad} Rows={Rows} Slider={embed ? undefined : Slider} Sentences={def.sentences && !embed ? Sentences : undefined} {...props} />}</div>
 <script is:inline type="application/json" id="calculator-data" set:html={json} />

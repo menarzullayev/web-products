@@ -6,7 +6,7 @@ test('theme changes at once, survives a reload and never changes the address', a
   const sheets: string[] = [];
   page.on('request', (r) => r.url().endsWith('.css') && sheets.push(r.url().split('/').pop()!.split('.')[0]!));
   await open(page, PCT);
-  expect(sheets.filter((s) => s !== 'Layout')).toEqual(['bento']);
+  expect(sheets.filter((s) => s !== 'Layout' && s !== 'motion')).toEqual(['bento']);
   await panel(page, 'theme');
   await setting(page, 'theme', 'swiss');
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'swiss');
@@ -17,7 +17,7 @@ test('theme changes at once, survives a reload and never changes the address', a
   // Set by the head script, before any module runs
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'swiss');
   await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
-  expect(sheets.filter((s) => s !== 'Layout')).toEqual(['swiss']);
+  expect(sheets.filter((s) => s !== 'Layout' && s !== 'motion')).toEqual(['swiss']);
   expect(new URL(page.url()).pathname + new URL(page.url()).hash).toBe(PCT);
 });
 
@@ -224,7 +224,8 @@ test('history: name, note, folder, reopen, delete, clear, limit', async ({ page 
   await dialog.locator('#folder-filter').selectOption('Work <b>');
   await expect(dialog.locator('.history > li')).toHaveCount(1);
   await dialog.locator('.history a').click();
-  await expect(field(page, 'num')).toHaveValue(/500|600/);
+  // What was filed stays as it was, whatever was typed afterwards
+  await expect(field(page, 'num')).toHaveValue('500');
   await panel(page, 'history');
   const before = await dialog.locator('.history > li').count();
   await dialog.locator('[data-act=delete]').first().click();

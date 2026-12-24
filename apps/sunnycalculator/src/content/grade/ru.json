@@ -17,7 +17,7 @@
   "labels": {
     "mode.weighted": "Взвешенный балл",
     "mode.final": "Экзамен",
-    "field.name": "Работа",
+    "field.name": "Задание",
     "field.score": "Балл",
     "field.weight": "Вес",
     "field.current": "Текущая оценка",

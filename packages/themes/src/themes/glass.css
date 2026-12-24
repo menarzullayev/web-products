@@ -77,3 +77,4 @@ select.field-input { background: transparent; }
 :root[data-contrast=high] :is(.field, .key, .theme-choice, .tool-select select, .result, .panel, .banner) { background: var(--surface); box-shadow: none; }
 :root[data-contrast=high] .key[data-kind='eq'] { background: var(--btn-bg); }
 :root[data-contrast=high] .btn { box-shadow: none; }
+:root { --slide-rest: var(--pill); --track: 8px; --thumb: #fff; --thumb-line: 1px solid var(--edge); }

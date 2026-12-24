@@ -8,7 +8,7 @@
   --gap: 14px;
 }
 .page { padding: 0 16px 24px; }
-.site-header { margin: 0 -16px; padding: 6px 10px 6px 16px; border-width: 0 0 1px; border-radius: 0; background: var(--bg); }
+.site-header { margin: 0 -16px; padding: 6px 10px 6px 16px; border-width: 0 0 1px; border-radius: 0; background: none; }
 .brand-mark { background: color-mix(in srgb, var(--accent) 15%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); color: var(--link); }
 .header-actions .icon-btn > * { background: var(--surface); border: 1px solid var(--border); }
 .header-actions .icon-btn:hover > * { background: var(--subtle); }
@@ -75,3 +75,5 @@ h1 { font-size: 1.6rem; overflow-wrap: anywhere; hyphens: auto; }
 
 .site-footer { margin: 10px -16px 0; padding: 8px 16px; border-width: var(--line) 0 0; border-radius: 0; background: var(--bg); }
 .site-footer :is(a, button) { text-decoration: none; }
+:root { --thumb: var(--accent); --slide-rest: var(--well); }
+.slide::-webkit-slider-thumb { box-shadow: 0 0 10px color-mix(in srgb, var(--accent) 60%, transparent); }

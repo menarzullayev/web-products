@@ -24,10 +24,10 @@ export default defineCalc<MortgageInput>({
   solve: () => ['price', 'down', 'rate', 'years'],
   quick: (i) => paymentOf(i.price.minus(i.down ?? 0), i.rate, i.years.times(12)),
   fields: [
-    { id: 'price', kind: 'number', default: '300000', money: true, above: '0', max: '1e15', wide: true },
-    { id: 'down', kind: 'number', default: '60000', money: true, min: '0', wide: true, optional: true, percentOf: 'price' },
-    { id: 'rate', kind: 'number', default: '6.5', suffix: '%', min: '0', max: '1000' },
-    { id: 'years', kind: 'number', default: '30', above: '0', max: '50', unit: { metric: 'yr', imperial: 'yr' }, choices: ['yr', 'mo'] },
+    { id: 'price', kind: 'number', slider: [50000, 1000000, 5000], default: '300000', money: true, above: '0', max: '1e15', wide: true },
+    { id: 'down', kind: 'number', slider: [0, 500000, 5000], default: '60000', money: true, min: '0', wide: true, optional: true, percentOf: 'price' },
+    { id: 'rate', kind: 'number', slider: [0, 20, 0.1], default: '6.5', suffix: '%', min: '0', max: '1000' },
+    { id: 'years', kind: 'number', slider: [1, 40, 1], default: '30', above: '0', max: '50', unit: { metric: 'yr', imperial: 'yr' }, choices: ['yr', 'mo'] },
     // Rates of taxes and insurance differ by country, so every extra cost starts empty
     ...COSTS.map((id) => ({ id, kind: 'number' as const, default: '', money: true, min: '0', max: '1e15', optional: true, more: true, wide: true, percentOf: 'price' })),
     { id: 'fee', kind: 'number', default: '', money: true, min: '0', max: '1e15', optional: true, more: true, wide: true },

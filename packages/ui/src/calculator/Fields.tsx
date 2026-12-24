@@ -1,6 +1,7 @@
 import { activeFields, optionsOf, D, formatMoney, formatNumber, convert, unitOf, type CalcDef, type Field, type NumberField, type Prefs, type Raw, type RowsField } from '@wp/calc';
 import type { Keypad as KeypadType } from './Keypad.tsx';
 import type { Rows as RowsType } from './Rows.tsx';
+import type { Slider as SliderType } from './Slider.tsx';
 import type { T } from './text.ts';
 
 export interface FieldProps {
@@ -13,6 +14,8 @@ export interface FieldProps {
   Keypad?: typeof KeypadType;
   /** The same for repeated rows. */
   Rows?: typeof RowsType;
+  /** And for number fields with a slider. */
+  Slider?: typeof SliderType;
   /** Keeps ids unique when two forms are on the page. */
   prefix?: string;
   onInput: (change: Raw) => void;
@@ -61,7 +64,7 @@ export function Fields(props: FieldProps) {
   );
 }
 
-export function FieldBox({ def, f, name, label, Keypad, raw, errors, prefs, t, prefix = 'f', hidden, onInput, onEnter, onUnit }: FieldProps & { f: Exclude<Field, RowsField>; name: string; label: string; hidden?: boolean }) {
+export function FieldBox({ def, f, name, label, Keypad, Slider, raw, errors, prefs, t, prefix = 'f', hidden, onInput, onEnter, onUnit }: FieldProps & { f: Exclude<Field, RowsField>; name: string; label: string; hidden?: boolean }) {
   const id = `${prefix}-${name}`;
   const error = errors[name];
   const errorId = `${id}-err`;
@@ -144,6 +147,7 @@ export function FieldBox({ def, f, name, label, Keypad, raw, errors, prefs, t, p
       {/* The unit stands beside the label, so the number has the full width of a narrow box */}
       {unit ? <div class="field-top"><label class="field-label" for={id}>{label}</label>{unit}</div> : <label class={hidden ? 'sr-only' : 'field-label'} for={id}>{label}</label>}
       {box}
+      {Slider && f.kind === 'number' && f.slider && <Slider f={f} raw={raw} prefs={prefs} onInput={onInput} />}
       {hasHint && <p class="field-hint" id={`${id}-hint`}>{hint}</p>}
       {error && <p class="field-error" id={errorId} role="alert">{errorText(f, error, raw, prefs, t)}</p>}
     </div>

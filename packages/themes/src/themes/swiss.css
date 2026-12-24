@@ -111,3 +111,8 @@ main, .calc-grid, .column, .calc, .calc-main, .extra, .fields, .rows, .cards, .k
   .column.side { border-left: var(--rule); }
 }
 @media (max-width: 699px) { .home-tools .seg { padding-inline: 5px; } }
+/* Motion: straight lines and flat shapes, no bounce. The sun is a plain disc */
+:root { --spring: cubic-bezier(0.2, 0, 0, 1); --roll: cubic-bezier(0.2, 0, 0, 1); --deal: translateX(-14px); --press: 0px; --squeeze: 1; --squeeze-card: 1; --track: 4px; --thumb: var(--link); --thumb-line: 0 solid; --thumb-round: 0; --thumb-shadow: 0 0 #0000; --slide-fill: var(--text); --slide-rest: var(--hair); --sun-shape: var(--sun); }
+.sky i { width: 340px; border-radius: 50%; }
+:root:is([data-sun='morning'], [data-sun='evening']) { --sun-y: 150px; }
+:is(.key, .btn:not(:disabled), .tab, .seg, .calc-card):active, .key[data-down] { box-shadow: inset 0 0 0 3px var(--link); }

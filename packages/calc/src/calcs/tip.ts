@@ -13,9 +13,9 @@ export default defineCalc<TipInput>({
   compare: true,
   solve: () => ['bill', 'tip'],
   fields: [
-    { id: 'bill', kind: 'number', default: '50', money: true, above: '0' },
-    { id: 'tip', kind: 'number', default: '15', suffix: '%', min: '0', max: '1000' },
-    { id: 'people', kind: 'number', default: '2', integer: true, min: '1', max: '1000' },
+    { id: 'bill', kind: 'number', slider: [1, 300, 1], default: '50', money: true, above: '0' },
+    { id: 'tip', kind: 'number', slider: [0, 40, 1], default: '15', suffix: '%', min: '0', max: '1000' },
+    { id: 'people', kind: 'number', slider: [1, 20, 1], default: '2', integer: true, min: '1', max: '1000' },
     { id: 'round', wide: true, kind: 'select', options: ['none', 'up'], default: 'none' },
   ],
   compute(i) {

@@ -59,13 +59,14 @@ const data = JSON.stringify({ lang, languages, index: `/calculators.${lang}.json
   </head>
   <body class={embed ? 'embed-body' : undefined}>
     {!embed && <a class="skip" href="#main">{t.skip}</a>}
+    {!embed && <div class="sky" aria-hidden="true"><i /></div>}
     <div class="page">
       {
         !embed && (
           <header class="site-header">
             <a class="brand" href={homePath(lang)}>
               <span class="brand-mark" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none" /><path d="M12 2v2.500M12 19.500V22M4.930 4.930l1.770 1.770M17.300 17.300l1.770 1.770M2 12h2.500M19.500 12H22M4.930 19.070l1.770-1.770M17.300 6.700l1.770-1.770" /></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none" /><g class="rays">{[0, 1, 2, 3, 4, 5, 6, 7].map((n) => <path d="M12 4.500V2" transform={`rotate(${n * 45} 12 12)`} />)}</g></svg>
               </span>
               <span class="brand-name">{SITE.name}</span>
             </a>

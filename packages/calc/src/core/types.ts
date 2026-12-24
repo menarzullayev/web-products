@@ -38,6 +38,8 @@ export interface NumberField extends FieldBase {
   /** The value must be greater than this. */
   above?: string;
   integer?: boolean;
+  /** A slider beside the typing field: from, to and step, in the same terms as `default`. A typed value may lie outside. */
+  slider?: readonly [from: number, to: number, step: number];
 }
 /** Option label key: `opt.<id>.<option>`, or `opt.<optionLabel>.<option>`. */
 export interface SelectField extends FieldBase { kind: 'select'; optionLabel?: string; options: readonly string[] | ((raw: Record<string, string>) => readonly string[]); default: string }

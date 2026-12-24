@@ -29,11 +29,11 @@ export default defineCalc<SavingsInput>({
   quick: depositFor,
   modes: ['monthly', 'time'],
   fields: [
-    { id: 'goal', wide: true, kind: 'number', default: '20000', money: true, above: '0' },
-    { id: 'saved', wide: true, kind: 'number', default: '2000', money: true, min: '0', optional: true },
-    { id: 'rate', kind: 'number', default: '4', suffix: '%', min: '0', max: '1000' },
-    { id: 'years', kind: 'number', default: '5', above: '0', max: '100', unit: { metric: 'yr', imperial: 'yr' }, choices: ['yr', 'mo'], modes: ['monthly'] },
-    { id: 'deposit', kind: 'number', default: '300', money: true, min: '0', modes: ['time'] },
+    { id: 'goal', wide: true, kind: 'number', slider: [1000, 100000, 500], default: '20000', money: true, above: '0' },
+    { id: 'saved', wide: true, kind: 'number', slider: [0, 50000, 500], default: '2000', money: true, min: '0', optional: true },
+    { id: 'rate', kind: 'number', slider: [0, 20, 0.1], default: '4', suffix: '%', min: '0', max: '1000' },
+    { id: 'years', kind: 'number', slider: [1, 40, 1], default: '5', above: '0', max: '100', unit: { metric: 'yr', imperial: 'yr' }, choices: ['yr', 'mo'], modes: ['monthly'] },
+    { id: 'deposit', kind: 'number', slider: [0, 3000, 10], default: '300', money: true, min: '0', modes: ['time'] },
   ],
   validate(i): Record<string, string> | null {
     if (i.mode === 'monthly') return monthsOf(i.years).isInteger() ? null : { years: 'months' };

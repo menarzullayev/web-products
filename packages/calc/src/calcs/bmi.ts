@@ -23,9 +23,9 @@ export default defineCalc<BmiInput>({
   category: 'health',
   usesUnits: true,
   fields: [
-    { id: 'height', kind: 'number', default: '175', unit: { metric: 'cm', imperial: 'ft+in' }, choices: ['cm', 'm', 'ft+in'], above: '0', max: '300' },
-    { id: 'weight', kind: 'number', default: '70', unit: KG, choices: ['kg', 'lb', 'st'], above: '0', max: '700' },
-    { id: 'age', kind: 'number', default: '30', integer: true, min: '2', max: '120' },
+    { id: 'height', kind: 'number', slider: [100, 220, 1], default: '175', unit: { metric: 'cm', imperial: 'ft+in' }, choices: ['cm', 'm', 'ft+in'], above: '0', max: '300' },
+    { id: 'weight', kind: 'number', slider: [30, 180, 0.5], default: '70', unit: KG, choices: ['kg', 'lb', 'st'], above: '0', max: '700' },
+    { id: 'age', kind: 'number', slider: [2, 100, 1], default: '30', integer: true, min: '2', max: '120' },
   ],
   compute(i) {
     const m = i.height.div(100);
