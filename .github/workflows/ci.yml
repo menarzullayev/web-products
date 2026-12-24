@@ -11,6 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       code: ${{ steps.diff.outputs.code }}
+      playwright: ${{ steps.diff.outputs.playwright }}
     steps:
       - uses: actions/checkout@v7
         with: { fetch-depth: 0 }
@@ -18,6 +19,7 @@ jobs:
         env:
           BASE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
         run: |
+          echo "playwright=$(jq -r '.devDependencies["@playwright/test"]' apps/sunnycalculator/package.json)" >> "$GITHUB_OUTPUT"
           # Without a known starting point everything is tested
           if files=$(git diff --name-only "$BASE...HEAD" 2>/dev/null) && [ -n "$files" ] && ! grep -qvE '^docs/|\.md$' <<< "$files"; then echo "code=false" >> "$GITHUB_OUTPUT"; else echo "code=true" >> "$GITHUB_OUTPUT"; fi
   static:
@@ -62,6 +64,8 @@ jobs:
     name: e2e ${{ matrix.project }} ${{ matrix.shard }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    # Browsers and their libraries are inside: installing them from the Ubuntu servers hung twice
+    container: { image: 'mcr.microsoft.com/playwright:v${{ needs.changes.outputs.playwright }}-noble', options: --ipc=host --init }
     concurrency: { group: 'e2e-${{ matrix.project }}-${{ matrix.shard }}-${{ github.ref }}', cancel-in-progress: true }
     strategy:
       fail-fast: false
@@ -85,10 +89,6 @@ jobs:
       - run: pnpm install --frozen-lockfile
       # Building takes seconds, less than waiting for the build of another machine
       - run: pnpm --filter @wp/sunnycalculator build && pnpm --filter @wp/sunnycalculator build:full
-      # Takes under a minute; a download that hangs is started once more. The tests themselves are never repeated
-      - run: timeout 120 $INSTALL || timeout 240 $INSTALL
-        env:
-          INSTALL: pnpm --filter @wp/sunnycalculator exec playwright install --with-deps ${{ matrix.project == 'webkit' && 'webkit' || '--only-shell chromium' }}
       - run: pnpm --filter @wp/sunnycalculator exec playwright test --project=${{ matrix.project }} --shard=${{ matrix.shard }} --no-deps
       - id: name
         if: failure()
