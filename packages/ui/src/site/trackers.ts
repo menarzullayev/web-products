@@ -3,18 +3,19 @@ import type { Lang } from '../settings.ts';
 import { storage } from '../settings.ts';
 import type { Labels } from '../calculator/text.ts';
 
-/** One ad network. `slots` holds the network's own snippet per slot; it runs in a sandboxed frame. */
+export type AdSize = 'box' | 'wide' | 'tall';
+const SIZES: Record<AdSize, [number, number]> = { box: [300, 250], wide: [728, 90], tall: [160, 600] };
+/** One ad network. Its snippets are on another site; the page knows only which sizes there are. */
 export interface AdNetwork {
   id: string;
   /** Uses personal data, so it is skipped after a refusal or a Global Privacy Control signal. */
   personalised: boolean;
-  slots: Record<string, string>;
+  sizes: AdSize[];
   popunder?: string;
   /** Further addresses that a script of the popunder loads from; the security policy blocks all others. */
   hosts?: string[];
-  adsTxt?: string[];
 }
-export interface TrackerConfig { ga: string; cloudflare: string; ads: AdNetwork[] }
+export interface TrackerConfig { ga: string; cloudflare: string; ads: AdNetwork[]; adsOrigin: string }
 interface Choice { ads: boolean; stats: boolean }
 
 const CONSENT_COUNTRIES = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' ');
@@ -46,10 +47,13 @@ export async function startTrackers(cfg: TrackerConfig, lang: Lang) {
   if (cfg.cloudflare) script('https://static.cloudflareinsights.com/beacon.min.js', { 'data-cf-beacon': JSON.stringify({ token: cfg.cloudflare }) });
   if (!cfg.ga && !cfg.ads.length) return;
   const d = decide(await needsConsent(), savedChoice(), gpc());
-  if (d.ask) return showChoices(lang);
+  if (d.ask) {
+    fillPlaces([], '');
+    return showChoices(lang);
+  }
   if (cfg.ga && d.stats) analytics(cfg.ga, lang);
   const networks = d.ads === 'none' || !navigator.onLine ? [] : cfg.ads.filter((n) => d.ads === 'all' || !n.personalised);
-  fillSlots(networks);
+  fillPlaces(networks, cfg.adsOrigin);
 }
 
 function script(src: string, attrs: Record<string, string> = {}) {
@@ -60,26 +64,51 @@ function script(src: string, attrs: Record<string, string> = {}) {
   document.head.append(s);
 }
 
-function fillSlots(networks: AdNetwork[]) {
-  for (const box of document.querySelectorAll<HTMLElement>('[data-ad-slot]')) {
-    const able = networks.filter((n) => n.slots[box.dataset.adSlot!]);
+/** Takes a place away. Below the screen it goes completely; on the screen its space stays, so nothing moves. */
+function empty(place: HTMLElement) {
+  place.querySelector('iframe')?.remove();
+  delete place.dataset.shown;
+  if (place.getBoundingClientRect().top > innerHeight) place.hidden = true;
+}
+
+function fillPlaces(networks: AdNetwork[], origin: string) {
+  const waiting = new Map<Window, HTMLElement>();
+  window.addEventListener('message', (e: MessageEvent<{ ad?: string } | null>) => {
+    const place = e.origin === origin && waiting.get(e.source as Window);
+    if (!place || !e.data?.ad) return;
+    waiting.delete(e.source as Window);
+    if (e.data.ad === 'shown') place.dataset.shown = '';
+    else empty(place);
+  });
+  const fill = (place: HTMLElement) => {
+    const size = 'adWide' in place.dataset && matchMedia('(min-width: 1000px)').matches ? 'wide' : (place.dataset.ad as AdSize);
+    const able = networks.filter((n) => n.sizes.includes(size));
     const chosen = able[Math.floor(Math.random() * able.length)];
-    if (!chosen) {
-      // The space stays reserved, so nothing on the page moves
-      box.style.visibility = 'hidden';
-      continue;
-    }
+    if (!chosen) return empty(place);
     const frame = document.createElement('iframe');
-    // No same-origin and no top navigation: an ad cannot read the page, cover it or take over the Back button
-    frame.setAttribute('sandbox', 'allow-scripts allow-popups allow-popups-to-escape-sandbox');
-    frame.title = box.dataset.adLabel ?? '';
-    frame.width = '300';
-    frame.height = '250';
-    // A page of its own: a srcdoc frame would inherit the strict policy of this page
-    frame.src = `/ad/${chosen.id}-${box.dataset.adSlot!}`;
-    box.querySelector('.ad-box')!.replaceChildren(frame);
-    box.dataset.network = chosen.id;
-  }
+    // Scripts and an origin of its own, which is not ours: the ad can draw into its nested frames, but cannot read the
+    // page, cover it, move it or take over the Back button. The build refuses an ad address on this site
+    frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');
+    frame.setAttribute('allow', "autoplay 'none'");
+    frame.title = place.dataset.adLabel ?? '';
+    [frame.width, frame.height] = SIZES[size].map(String) as [string, string];
+    frame.src = `${origin}/${chosen.id}-${size}`;
+    place.querySelector('.ad-box')!.replaceChildren(frame);
+    place.dataset.network = chosen.id;
+    waiting.set(frame.contentWindow!, place);
+    // A blocked or silent network never answers
+    setTimeout(() => waiting.delete(frame.contentWindow!) && empty(place), 12_000);
+  };
+  const places = document.querySelectorAll<HTMLElement>('[data-ad]');
+  // A place hidden on this kind of screen never comes near, so it never loads
+  const near = new IntersectionObserver((list) => {
+    for (const { isIntersecting, target } of list)
+      if (isIntersecting) {
+        near.unobserve(target);
+        fill(target as HTMLElement);
+      }
+  }, { rootMargin: '600px 0px' });
+  for (const p of places) if (networks.length) near.observe(p); else empty(p);
   const pop = networks.find((n) => n.popunder);
   const day = new Date().toDateString();
   // Only when the mark can be saved; otherwise it would open on every page

@@ -1,11 +1,16 @@
 ---
+import type { AdSize } from '@wp/ui/site/trackers.ts';
 import { SITE } from '../site.ts';
-/** The size is reserved in the HTML, so a late, missing or refused ad never moves the page. */
-const { slot, label } = Astro.props as { slot: string; label: string };
-const used = SITE.trackers.ads.some((n) => n.slots[slot]);
+/**
+ * One place for an ad. The size is reserved in the HTML, so a late, missing or refused ad never moves the page, and
+ * nothing of it is seen until the ad has been drawn. `on` limits it to one kind of screen; `wide` is used from 1000 px.
+ */
+interface Props { size: AdSize; wide?: boolean; on?: 'phone' | 'desktop' | 'left' | 'right'; label: string }
+const { size, wide, on, label } = Astro.props;
+const has = (s: AdSize) => SITE.trackers.ads.some((n) => n.sizes.includes(s));
 ---
-{used && (
-  <aside class="ad" data-ad-slot={slot} data-ad-label={label} aria-label={label}>
+{has(size) && (
+  <aside class="ad" data-ad={size} data-ad-wide={wide && has('wide') ? '' : undefined} data-on={on} data-ad-label={label} aria-label={label}>
     <span class="ad-label" aria-hidden="true">{label}</span>
     <div class="ad-box"></div>
   </aside>

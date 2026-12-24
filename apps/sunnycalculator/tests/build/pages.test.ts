@@ -122,7 +122,7 @@ describe('verification and IndexNow', () => {
   it('an open build marks only embeds, start and foreign pages as noindex', () => {
     const headers = read('_headers', 'dist-full');
     const rules = headers.split('\n').reduce<{ path: string; noindex: boolean }[]>((r, l) => (/^\S/.test(l) ? [...r, { path: l, noindex: false }] : (/X-Robots-Tag: noindex/.test(l) && (r.at(-1)!.noindex = true), r)), []);
-    expect(rules.filter((r) => r.noindex).map((r) => r.path).sort()).toEqual(['/ad/*', '/embed/*', '/start', 'https://:version.sunnycalculator.pages.dev/*']);
+    expect(rules.filter((r) => r.noindex).map((r) => r.path).sort()).toEqual(['/embed/*', '/start', 'https://:version.sunnycalculator.pages.dev/*']);
     for (const p of pages) expect(html(p.url, 'dist-full'), p.url).not.toContain('content="noindex"');
   });
 });

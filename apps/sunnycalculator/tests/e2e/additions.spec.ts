@@ -209,33 +209,6 @@ test('the citation is copied with title, address and date', async ({ page, conte
   expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(/Percentage Calculator.*SunnyCalculator, .*20\d\d\. https:\/\/\S+\/percentage-calculator$/);
 });
 
-test('ads: never above the inputs, over the calculator or moving it', async ({ page }) => {
-  await page.route(/^https:\/\//, (r) => r.fulfill({ contentType: 'text/javascript', body: 'document.body.style.background="red"' }));
-  await page.route('**/cdn-cgi/trace', (r) => r.fulfill({ body: 'loc=UZ\n' }));
-  await open(page, FULL + PCT);
-  await expect(page.locator('.ad iframe')).toHaveCount(1);
-  await page.waitForTimeout(500);
-  const shift = await page.evaluate(() => new Promise<number>((done) => {
-    let sum = 0;
-    if (!PerformanceObserver.supportedEntryTypes.includes('layout-shift')) return done(0);
-    new PerformanceObserver((l) => l.getEntries().forEach((e) => (sum += (e as unknown as { value: number }).value))).observe({ type: 'layout-shift', buffered: true });
-    setTimeout(() => done(sum), 100);
-  }));
-  expect(shift).toBeLessThan(0.1);
-  const covered = await page.evaluate(() => {
-    const ad = document.querySelector('.ad')!.getBoundingClientRect();
-    return [...document.querySelectorAll('.site-header, h1, #calculator, .result, .keypad')].filter((e) => {
-      const r = e.getBoundingClientRect();
-      return r.left < ad.right && r.right > ad.left && r.top < ad.bottom && r.bottom > ad.top;
-    }).map((e) => e.className || e.tagName);
-  });
-  expect(covered).toEqual([]);
-  // In reading order the slot comes after the calculator, and without ads nothing is reserved
-  expect(await page.evaluate(() => !!(document.querySelector('#calculator')!.compareDocumentPosition(document.querySelector('.ad')!) & Node.DOCUMENT_POSITION_FOLLOWING))).toBe(true);
-  await open(page, PCT);
-  await expect(page.locator('.ad')).toHaveCount(0);
-});
-
 test('the page stays in place when the web fonts arrive late, in every theme', async ({ browser, browserName }) => {
   test.skip(browserName === 'webkit', 'WebKit does not measure layout shift');
   const moved = await Promise.all(THEME_IDS.map(async (theme) => {

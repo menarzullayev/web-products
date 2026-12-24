@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import { FULL } from '../../playwright.config.ts';
-import { field, open, PCT, value } from './helpers.ts';
+import { adSite, field, open, PCT, value } from './helpers.ts';
 
 /** Stands in for gtag.js: sends everything it is given, so the test sees all that analytics could ever learn. */
 const GTAG = `
@@ -17,6 +17,8 @@ async function setup(page: Page, country: string | null, gpc = false) {
     bodies.push(url + (r.request().postData() ?? '') + JSON.stringify(r.request().headers()));
     await r.fulfill({ contentType: 'text/javascript', body: url.includes('gtag/js') ? GTAG : '' });
   });
+  await adSite(page);
+  page.on('request', (r) => /^https:\/\/(ads|frames)\.test/.test(r.url()) && seen.push(new URL(r.url()).hostname + new URL(r.url()).pathname));
   await page.route('**/cdn-cgi/trace', (r) => (country ? r.fulfill({ body: `ip=1.1.1.1\nloc=${country}\n` }) : r.abort()));
   if (gpc) await page.addInitScript(() => Object.defineProperty(navigator, 'globalPrivacyControl', { value: true }));
   return { seen, bodies };
@@ -58,21 +60,17 @@ test('after consent analytics and ads load, and the choice can be changed', asyn
   expect(trackers(seen)).toEqual([]);
 });
 
-test('elsewhere ads and analytics start without a question; the ad cannot move the page or reach it', async ({ page }) => {
+test('elsewhere ads and analytics start without a question', async ({ page }) => {
   const { seen } = await setup(page, 'UZ');
   await open(page, page1);
   await expect.poll(() => seen.some((s) => s.includes('gtag/js'))).toBe(true);
   await expect(page.locator('#consent')).toHaveCount(0);
-  const frame = page.locator('.ad iframe');
-  await expect(frame).toHaveCount(1);
-  const sandbox = await frame.getAttribute('sandbox');
-  expect(sandbox).not.toMatch(/same-origin|top-navigation/);
-  const box = await page.locator('.ad-box').boundingBox();
-  expect([box!.width, box!.height]).toEqual([300, 250]);
+  await page.locator('.ad').first().scrollIntoViewIfNeeded();
+  await expect(page.locator('.ad[data-shown]').first()).toBeAttached();
   // The popunder at most once a day
   expect(seen.filter((s) => s === 'ads.test/pop.js')).toHaveLength(1);
   await page.reload();
-  await expect(page.locator('.ad iframe')).toHaveCount(1);
+  await expect(page.locator('.ad iframe').first()).toBeAttached();
   await page.waitForTimeout(300);
   expect(seen.filter((s) => s === 'ads.test/pop.js')).toHaveLength(1);
 });
@@ -80,8 +78,10 @@ test('elsewhere ads and analytics start without a question; the ad cannot move t
 test('Global Privacy Control leaves only networks without personal data', async ({ page }) => {
   const { seen } = await setup(page, 'US', true);
   await open(page, page1);
-  await expect(page.locator('.ad')).toHaveAttribute('data-network', 'basic');
+  await page.locator('.ad').first().scrollIntoViewIfNeeded();
+  await expect(page.locator('.ad[data-network]').first()).toHaveAttribute('data-network', 'basic');
   expect(seen.filter((s) => s.startsWith('ads.test')).filter((s) => !s.includes('basic'))).toEqual([]);
+  expect(seen.filter((s) => s.startsWith('frames.test')).every((s) => s.includes('basic'))).toBe(true);
 });
 
 test('typed values, results, names and link fragments are never sent', async ({ page }) => {

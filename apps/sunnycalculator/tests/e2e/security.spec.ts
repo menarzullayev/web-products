@@ -1,6 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import { THEME_IDS } from '@wp/themes';
 import { FULL } from '../../playwright.config.ts';
+import { adSite } from './helpers.ts';
 
 const LANGS = ['en', 'es', 'ru', 'pt', 'uz'];
 /** Collects what the browser refuses because of the security policy. */
@@ -51,10 +52,12 @@ test('themes, panels, natural entry, pictures and links work under the policy', 
 
 test('analytics and ads fit the policy; an unknown script does not run', async ({ page }) => {
   const seen = await watch(page);
-  await page.route(/^https:\/\//, (r) => r.fulfill({ contentType: 'text/javascript', body: r.request().url().includes('ads.test/basic') || r.request().url().includes('ads.test/personal') ? 'document.body.append("ad works")' : '' }));
+  await page.route(/^https:\/\//, (r) => r.fulfill({ contentType: 'text/javascript', body: '' }));
+  await adSite(page);
   await page.route('**/cdn-cgi/trace', (r) => r.fulfill({ body: 'loc=UZ\n' }));
   await page.goto(`${FULL}/percentage-calculator`);
-  await expect(page.frameLocator('.ad iframe').locator('body')).toContainText('ad works');
+  await page.locator('.ad').first().scrollIntoViewIfNeeded();
+  await expect(page.frameLocator('.ad iframe').first().frameLocator('iframe').locator('body')).toContainText('ad works');
   await page.waitForTimeout(500);
   expect(seen).toEqual([]);
   await page.evaluate(() => {
@@ -73,5 +76,4 @@ test('headers', async ({ request }) => {
   expect(h['content-security-policy']).toMatch(/default-src 'none'.*frame-ancestors 'none'/);
   expect(h['content-security-policy']).not.toMatch(/script-src[^;]*unsafe/);
   expect((await request.get('/embed/en/percentage')).headers()['content-security-policy']).not.toContain('frame-ancestors');
-  expect((await request.get(`${FULL}/ad/basic-top`)).headers()['content-security-policy']).toBe("frame-ancestors 'self'");
 });

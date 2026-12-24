@@ -332,10 +332,29 @@
   .compare-forms h3 { margin-bottom: 8px; font-size: 0.95rem; }
   @media (min-width: 700px) { .compare-forms { grid-template-columns: 1fr 1fr; } }
 
-  .ad { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 0; color: var(--muted); background: var(--subtle); border: 1px dashed var(--border); border-radius: var(--radius); overflow: hidden; }
+  /* A place for an ad: its space is there from the start, and nothing of it is seen until the ad has been drawn */
+  .ad { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 0; margin-inline: min(0px, (100% - 302px) / 2); color: var(--muted); background: var(--subtle); border: 1px dashed var(--border); border-radius: var(--radius); }
+  .ad:not([data-shown]) { visibility: hidden; }
   .ad-label { font-size: 0.65rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
-  .ad-box { width: 300px; height: 250px; max-width: 100%; }
-  .ad-box iframe { border: 0; display: block; }
+  .ad-box { flex: none; width: 300px; height: 250px; }
+  .ad[data-ad='tall'] .ad-box { width: 160px; height: 600px; }
+  .ad-box iframe { display: block; border: 0; color-scheme: light; }
+  /* Far enough from links and buttons that no finger lands on it by mistake */
+  :is(.column, .cards) .ad, main > .ad { margin-block: 12px; }
+  .cards > .ad-cell { grid-column: 1 / -1; }
+  .cards[data-arranging] > .ad-cell { display: none; }
+  @media (max-width: 999px) { .ad:is([data-on='desktop'], [data-on='left'], [data-on='right']) { display: none; } }
+  @media (min-width: 1000px) {
+    .ad[data-on='phone'] { display: none; }
+    .ad[data-ad-wide] .ad-box { width: 728px; height: 90px; }
+  }
+  @media (max-width: 1599px) { .ad:is([data-on='left'], [data-on='right']) { display: none; } }
+  @media (min-width: 1600px) {
+    main { position: relative; }
+    .ad[data-on='left'], .ad[data-on='right'] { position: absolute; top: 60px; width: 172px; margin: 0; }
+    .ad[data-on='left'] { right: calc(100% + 28px); }
+    .ad[data-on='right'] { left: calc(100% + 28px); }
+  }
 
   .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 158px), 1fr)); gap: var(--gap); padding: 0; margin: 0; list-style: none; }
   :root[data-text='xlarge'] .cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); }

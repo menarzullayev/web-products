@@ -14,9 +14,11 @@ export const TEST_ENV = {
   PUBLIC_GA_ID: 'G-TEST123',
   PUBLIC_CF_BEACON: 'test-token',
   PUBLIC_POPUNDER: 'on',
+  PUBLIC_ADS_URL: 'https://frames.test',
+  ADS_TEST_PARENT: 'http://127.0.0.1:*',
   PUBLIC_ADS: JSON.stringify([
-    { id: 'personal', personalised: true, slots: { top: '<script src="https://ads.test/personal.js"></script>' }, popunder: 'https://ads.test/pop.js', adsTxt: ['ads.test, 1, DIRECT'] },
-    { id: 'basic', personalised: false, slots: { top: '<script src="https://ads.test/basic.js"></script>' } },
+    { id: 'personal', personalised: true, slots: Object.fromEntries(['box', 'wide', 'tall'].map((s) => [s, `<script src="https://ads.test/personal.js?${s}"></script>`])), popunder: 'https://ads.test/pop.js', adsTxt: ['ads.test, 1, DIRECT'] },
+    { id: 'basic', personalised: false, slots: { box: '<script src="https://ads.test/basic.js?box"></script>' } },
   ]),
 };
 if (process.argv[1]?.includes('build-full')) process.exit(spawnSync('pnpm', ['exec', 'astro', 'build'], { stdio: 'inherit', shell: true, env: { ...process.env, ...TEST_ENV } }).status ?? 1);

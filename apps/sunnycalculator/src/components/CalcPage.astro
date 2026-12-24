@@ -11,7 +11,7 @@ import Cards from './Cards.astro';
 import Email from './Email.astro';
 import Island from './Island.astro';
 import { builtOn } from '../build.ts';
-import { renderContent, uiText } from '../content.ts';
+import { defOf, renderContent, uiText } from '../content.ts';
 import Trust from './Trust.astro';
 import Layout from '../layouts/Layout.astro';
 import { CALCULATORS } from '../manifest.ts';
@@ -19,6 +19,9 @@ import { homePath, pathOf, SITE } from '../site.ts';
 interface Props { id: string; lang: Lang }
 const { id, lang } = Astro.props;
 const entry = CALCULATORS.find((c) => c.id === id)!;
+const def = defOf(id);
+// Pages with a keypad are short. On a phone ads may take 30% of the page at most, so these get one place less
+const short = !!def.view || def.fields.some((f) => f.kind === 'expr');
 const c = renderContent(id, lang, builtOn);
 const t = uiText(lang) as Record<string, string>;
 const panels = import.meta.glob<Record<string, string>>('../../../../packages/ui/src/i18n/panel.*.json', { eager: true, import: 'default' });
@@ -46,6 +49,7 @@ const schema = [
       <Island id={id} lang={lang} />
       {entry.category === 'health' && <p class="note disclaimer">{t.healthNote}</p>}
       {entry.category === 'finance' && <p class="note disclaimer">{entry.advice && `${t.financeNote} `}{t.currencyNote}</p>}
+      <AdSlot size="box" on="phone" label={t.advertisement!} />
       {/* On one column the related pages follow the calculator; beside it they stand in the side column */}
       <section class="related-below column">
         <h2>{t.related}</h2>
@@ -63,6 +67,7 @@ const schema = [
           {c.local.text.map((s) => <p>{s}</p>)}
         </section>
       )}
+      <AdSlot size="box" label={t.advertisement!} />
       <section class="card example prose">
         <h2>{t.example}</h2>
         {c.example.map((s) => <p>{s}</p>)}
@@ -71,6 +76,7 @@ const schema = [
         <h2>{t.faq}</h2>
         {c.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
       </section>
+      <AdSlot size="box" label={t.advertisement!} />
       <Trust id={id} lang={lang} t={t} />
       {SITE.trackers.ga && (
         <section class="card helpful" data-helpful={id} hidden>
@@ -84,11 +90,12 @@ const schema = [
       )}
     </div>
     <div class="column side">
-      <AdSlot slot="top" label={t.advertisement!} />
+      <AdSlot size="box" on="desktop" label={t.advertisement!} />
       <section class="related column" data-side>
         <h2>{t.related}</h2>
         <Cards ids={entry.related} lang={lang} />
       </section>
+      <AdSlot size="box" on={short ? 'desktop' : undefined} label={t.advertisement!} />
       {SITE.email && (
         <section class="card mistake prose">
           <h2>{t.mistake}</h2>
@@ -118,4 +125,6 @@ const schema = [
       </details>
     </div>
   </div>
+  <AdSlot size="tall" on="left" label={t.advertisement!} />
+  <AdSlot size="tall" on="right" label={t.advertisement!} />
 </Layout>

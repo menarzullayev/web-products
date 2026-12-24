@@ -56,9 +56,10 @@ jobs:
           PUBLIC_INDEXNOW_KEY: ${{ github.event_name == 'push' && vars.PUBLIC_INDEXNOW_KEY || '' }}
           PUBLIC_CF_BEACON: ${{ github.event_name == 'push' && vars.PUBLIC_CF_BEACON || '' }}
           PUBLIC_ADS: ${{ github.event_name == 'push' && vars.PUBLIC_ADS || '' }}
+          PUBLIC_ADS_URL: ${{ vars.PUBLIC_ADS_URL }}
           PUBLIC_POPUNDER: ${{ github.event_name == 'push' && vars.PUBLIC_POPUNDER || 'off' }}
       - uses: actions/upload-artifact@v7
-        with: { name: site, path: apps/sunnycalculator/dist, include-hidden-files: true }
+        with: { name: site, path: "apps/sunnycalculator/dist\napps/sunnycalculator/dist-ads", include-hidden-files: true }
   e2e:
     needs: changes
     if: needs.changes.outputs.code == 'true'
@@ -132,7 +133,7 @@ jobs:
         with: { node-version: 24, cache: pnpm }
       - run: pnpm install --frozen-lockfile
       - uses: actions/download-artifact@v8
-        with: { name: site, path: apps/sunnycalculator/dist }
+        with: { name: site, path: apps/sunnycalculator }
       # Every branch other than main becomes a preview with an address of its own
       - run: pnpm --filter @wp/sunnycalculator exec node deploy.ts "$BRANCH"
         env:

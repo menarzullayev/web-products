@@ -7,6 +7,7 @@ interface ImportMetaEnv {
   readonly PUBLIC_GA_ID?: string;
   readonly PUBLIC_CF_BEACON?: string;
   readonly PUBLIC_ADS?: string;
+  readonly PUBLIC_ADS_URL?: string;
   readonly PUBLIC_POPUNDER?: string;
   readonly PUBLIC_GOOGLE_VERIFICATION?: string;
   readonly PUBLIC_YANDEX_VERIFICATION?: string;

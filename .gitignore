@@ -11,4 +11,4 @@ test-results/
 .dev.vars*
 *.log
 packages/themes/generated/
-dist-full/
+dist-*/

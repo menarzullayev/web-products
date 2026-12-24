@@ -23,6 +23,7 @@ const marks = (home: string, sitemap: string) => [
   ...(sitemap.includes('<loc>') ? ['open to search engines'] : []),
   ...[...home.matchAll(/<meta name="(google-site-verification|yandex-verification|msvalidate\.01|monetag)"/g)].map((m) => m[1]!),
   ...(/"ga":"G-/.test(home) ? ['Google Analytics'] : []),
+  ...(/"ads":\[\{/.test(home) ? ['ads'] : []),
 ];
 if (branch === 'main' && !process.argv.includes('--allow-removal')) {
   const text = async (p: string) => {
@@ -36,8 +37,13 @@ if (branch === 'main' && !process.argv.includes('--allow-removal')) {
   console.log(`Kept: ${now.join(', ')}`);
 }
 
-const run = spawnSync('pnpm', ['exec', 'wrangler', 'pages', 'deploy', 'dist', '--project-name', 'sunnycalculator', '--branch', branch], { stdio: 'inherit', shell: process.platform === 'win32' });
-if (run.status !== 0) process.exit(run.status ?? 1);
+const send = (folder: string, project: string) => {
+  const run = spawnSync('pnpm', ['exec', 'wrangler', 'pages', 'deploy', folder, '--project-name', project, '--branch', branch], { stdio: 'inherit', shell: process.platform === 'win32' });
+  if (run.status !== 0) process.exit(run.status ?? 1);
+};
+// First the ad pages, on an address of their own, so that the site never points at pages that are not there yet
+if (branch === 'main' && existsSync('dist-ads')) send('dist-ads', 'sunnycalculator-ads');
+send('dist', 'sunnycalculator');
 
 const keyFile = readdirSync('dist').find((f) => /^[a-z0-9-]{8,128}\.txt$/.test(f) && readFileSync(`dist/${f}`, 'utf8') === f.slice(0, -4));
 const changed = Object.keys(built.versions).filter((p) => all || before[p] !== built.versions[p]);

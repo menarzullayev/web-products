@@ -10,6 +10,8 @@ test.skip(process.platform !== 'win32', 'The reference pictures were made with C
 for (const theme of THEME_IDS)
   for (const mode of ['light', 'dark'])
     test(`${theme} ${mode}`, async ({ page }) => {
+      // The light behind the page follows the clock
+      await page.clock.setFixedTime(new Date(2026, 11, 24, 12));
       await page.addInitScript((s) => localStorage.setItem('wp.settings', s), JSON.stringify({ theme, mode, motion: 'on' }));
       for (const [name, url] of Object.entries(PAGES)) {
         await open(page, url);

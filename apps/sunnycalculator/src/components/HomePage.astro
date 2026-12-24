@@ -1,6 +1,7 @@
 ---
 import type { Lang } from '@wp/ui/settings.ts';
 import { HOME_ORDER_SCRIPT, HOME_RECENT_SCRIPT } from '@wp/ui/site/home.ts';
+import AdSlot from './AdSlot.astro';
 import Cards from './Cards.astro';
 import Island from './Island.astro';
 import Icon from './SiteIcon.astro';
@@ -35,8 +36,9 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
         <button type="button" class="btn" data-arrange data-label={t.arrange} data-done={t.arrangeDone} aria-pressed="false"><Icon name="arrange" /><span>{t.arrange}</span></button>
       </div>
       {/* The wide card comes first, so that no column count leaves a hole */}
-      <Cards ids={['loan', ...CALCULATORS.map((x) => x.id).filter((x) => x !== 'loan')]} lang={lang} id="cards" up={t.moveUp} down={t.moveDown} />
+      <Cards ids={['loan', ...CALCULATORS.map((x) => x.id).filter((x) => x !== 'loan')]} lang={lang} id="cards" up={t.moveUp} down={t.moveDown} ad={SITE.trackers.ads.length ? t.advertisement : undefined} />
       <script is:inline set:html={HOME_ORDER_SCRIPT} />
     </div>
   </div>
+  <AdSlot size="box" wide label={t.advertisement!} />
 </Layout>

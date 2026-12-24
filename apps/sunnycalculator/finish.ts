@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { AstroIntegration } from 'astro';
@@ -10,7 +10,7 @@ const fail = (message: string): never => {
 };
 
 /** After the build: the service worker with its file list, and the response headers. */
-export function finish(indexing: boolean, trackers: TrackerConfig): AstroIntegration {
+export function finish(indexing: boolean, trackers: TrackerConfig, adSite: Record<string, string>): AstroIntegration {
   return {
     name: 'finish',
     hooks: {
@@ -18,12 +18,12 @@ export function finish(indexing: boolean, trackers: TrackerConfig): AstroIntegra
         const root = fileURLToPath(dir);
         const files = (readdirSync(root, { recursive: true }) as string[]).filter((f) => statSync(join(root, f)).isFile()).map((f) => `/${f.replaceAll('\\', '/')}`);
         const core = files.filter((f) => (/^\/_astro\/.*\.(js|css)$/.test(f) || /^\/(calculators|manifest)\./.test(f) || /^\/icon/.test(f) || f === '/start.html') && !f.endsWith('.map') && !/mathlive/.test(f));
-        const html = files.filter((f) => f.endsWith('.html') && !/^\/(embed|ad\/|404|start)/.test(f)).map((f) => f.replace(/(index)?\.html$/, ''));
+        const html = files.filter((f) => f.endsWith('.html') && !/^\/(embed|404|start)/.test(f)).map((f) => f.replace(/(index)?\.html$/, ''));
         const pages: Record<string, string[]> = { en: [] };
         for (const p of html) (pages[/^\/([a-z]{2})\//.exec(p)?.[1] ?? 'en'] ??= []).push(p);
         // For the smoke test on the live site
         const first = (lang: string) => (JSON.parse(readFileSync(join(root, `calculators.${lang}.json`), 'utf8')) as { url: string }[])[0]!.url;
-        const every = files.filter((f) => f.endsWith('.html') && f !== '/404.html' && !f.startsWith('/ad/')).map((f) => f.replace(/(index)?\.html$/, ''));
+        const every = files.filter((f) => f.endsWith('.html') && f !== '/404.html').map((f) => f.replace(/(index)?\.html$/, ''));
         // What a reader sees of each open page, so that a deployment can tell search engines what has changed. Dates of the build do not count
         const open = [...readFileSync(join(root, 'sitemap.xml'), 'utf8').matchAll(/<loc>https?:\/\/[^/]+([^<]*)</g)].map((m) => m[1]!);
         const text = (p: string) => {
@@ -60,7 +60,7 @@ export function finish(indexing: boolean, trackers: TrackerConfig): AstroIntegra
 
         // Inline scripts are allowed one by one, by their hash
         const hashes = new Set<string>();
-        for (const f of files.filter((x) => x.endsWith('.html') && !x.startsWith('/ad/')))
+        for (const f of files.filter((x) => x.endsWith('.html')))
           for (const [, code] of readFileSync(join(root, f), 'utf8').matchAll(/<script>([^]*?)<\/script>/g)) hashes.add(`'sha256-${createHash('sha256').update(code!).digest('base64')}'`);
         const { ga, cloudflare, ads } = trackers;
         const popunder = ads.flatMap((n) => (n.popunder ? [new URL(n.popunder).origin, ...(n.hosts ?? [])] : []));
@@ -75,7 +75,7 @@ export function finish(indexing: boolean, trackers: TrackerConfig): AstroIntegra
             ["img-src 'self' data: blob:", ...own.img].join(' '),
             "font-src 'self'",
             ["connect-src 'self'", ...own.connect].join(' '),
-            "frame-src 'self'", "manifest-src 'self'", "worker-src 'self'", "form-action 'self'", "base-uri 'none'",
+            ["frame-src 'self'", ...(!embed && ads.length ? [trackers.adsOrigin] : [])].join(' '), "manifest-src 'self'", "worker-src 'self'", "form-action 'self'", "base-uri 'none'",
             // An embed may stand on any site, so it has no such line
             ...(embed ? [] : ["frame-ancestors 'none'"]),
           ].join('; ');
@@ -92,8 +92,6 @@ export function finish(indexing: boolean, trackers: TrackerConfig): AstroIntegra
           '  ! Content-Security-Policy',
           `  Content-Security-Policy: ${policy(true)}`,
           ...(indexing ? ['  X-Robots-Tag: noindex'] : []),
-          // Snippets of ad networks load from anywhere; the sandbox of their frame keeps them away from the site
-          ...(ads.length ? ['/ad/*', '  ! Content-Security-Policy', "  Content-Security-Policy: frame-ancestors 'self'", ...(indexing ? ['  X-Robots-Tag: noindex'] : [])] : []),
           ...(indexing ? ['/start', '  X-Robots-Tag: noindex'] : []),
           '/_astro/*',
           '  Cache-Control: public, max-age=31536000, immutable',
@@ -105,6 +103,13 @@ export function finish(indexing: boolean, trackers: TrackerConfig): AstroIntegra
         const long = headers.find((l) => l.length > 2000);
         if (long) fail(`_headers: Cloudflare ignores lines over 2000 characters: ${long.slice(0, 60)}`);
         writeFileSync(join(root, '_headers'), `${headers.join('\n')}\n`);
+
+        // The ad pages are a site of their own, deployed beside this one
+        const adRoot = `${root.replace(/[\\/]$/, '')}-ads`;
+        rmSync(adRoot, { recursive: true, force: true });
+        if (!ads.length) return;
+        mkdirSync(adRoot);
+        for (const [name, text] of Object.entries(adSite)) writeFileSync(join(adRoot, name), text);
       },
     },
   };

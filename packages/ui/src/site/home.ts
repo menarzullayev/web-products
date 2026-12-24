@@ -1,8 +1,15 @@
 import { store } from '../store.ts';
 
 /** Home page: category filter and moving cards by mouse, touch and keyboard. The saved order is applied by an inline script. */
+export const HOME_AD_AFTER = 6;
+/** The ad stays after the first rows, whatever the order of the cards. */
+function settleAd(list: HTMLElement) {
+  const ad = list.querySelector('.ad-cell');
+  if (ad) list.insertBefore(ad, [...list.children].filter((c) => c !== ad)[HOME_AD_AFTER] ?? null);
+}
+
 export function startHome(list: HTMLElement) {
-  const cards = () => [...list.children] as HTMLElement[];
+  const cards = () => [...list.querySelectorAll<HTMLElement>(':scope > [data-id]')];
   const filters = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
   for (const b of filters)
     b.addEventListener('click', () => {
@@ -12,9 +19,12 @@ export function startHome(list: HTMLElement) {
 
   const toggle = document.querySelector<HTMLButtonElement>('[data-arrange]');
   if (!toggle) return;
-  const save = () => store.setOrder(cards().map((c) => c.dataset.id!));
+  const save = () => {
+    settleAd(list);
+    store.setOrder(cards().map((c) => c.dataset.id!));
+  };
   const move = (card: HTMLElement, by: -1 | 1) => {
-    const other = by < 0 ? card.previousElementSibling : card.nextElementSibling;
+    const other = cards()[cards().indexOf(card) + by];
     if (!other) return;
     if (by < 0) other.before(card);
     else other.after(card);
@@ -47,7 +57,7 @@ export function startHome(list: HTMLElement) {
   list.addEventListener('pointerdown', (e) => {
     const target = e.target as HTMLElement;
     if (!('arranging' in list.dataset) || target.closest('button')) return;
-    dragged = target.closest<HTMLElement>('li');
+    dragged = target.closest<HTMLElement>('[data-id]');
     if (!dragged) return;
     e.preventDefault();
     dragged.dataset.dragging = '';
@@ -55,7 +65,7 @@ export function startHome(list: HTMLElement) {
   });
   list.addEventListener('pointermove', (e) => {
     if (!dragged) return;
-    const over = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLElement>('li');
+    const over = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLElement>('[data-id]');
     if (!over || over === dragged || over.parentElement !== list) return;
     const all = cards();
     if (all.indexOf(over) < all.indexOf(dragged)) over.before(dragged);
@@ -73,8 +83,8 @@ export function startHome(list: HTMLElement) {
 
 /** Runs inline right after the list, before it is painted: starred cards first, then the visitor's order. */
 export const HOME_ORDER_SCRIPT = `(function(){try{var l=document.getElementById('cards'),g=function(k){var v=JSON.parse(localStorage.getItem(k));return Array.isArray(v)?v:[]},
-f=g('wp.fav'),o=g('wp.order'),a=[].slice.call(l.children),r=function(c){var i=o.indexOf(c.dataset.id);return(f.indexOf(c.dataset.id)<0?1e4:0)+(i<0?1e3:i)};
-a.map(function(c,i){if(f.indexOf(c.dataset.id)>=0)c.dataset.fav='';return[r(c),i,c]}).sort(function(x,y){return x[0]-y[0]||x[1]-y[1]}).forEach(function(x){l.appendChild(x[2])})}catch(_){}})()`.replace(/\n/g, '');
+f=g('wp.fav'),o=g('wp.order'),d=l.querySelector('.ad-cell'),a=[].filter.call(l.children,function(c){return c!==d}),r=function(c){var i=o.indexOf(c.dataset.id);return(f.indexOf(c.dataset.id)<0?1e4:0)+(i<0?1e3:i)};
+a.map(function(c,i){if(f.indexOf(c.dataset.id)>=0)c.dataset.fav='';return[r(c),i,c]}).sort(function(x,y){return x[0]-y[0]||x[1]-y[1]}).forEach(function(x,i){if(i===6&&d)l.appendChild(d);l.appendChild(x[2])})}catch(_){}})()`.replace(/\n/g, '');
 
 /**
  * Runs inline above the calculator: the last three calculators of the history, one tap each. Basic stands right below and is left out. The history is the only

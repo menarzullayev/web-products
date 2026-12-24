@@ -1,12 +1,14 @@
 ---
 import type { Lang } from '@wp/ui/settings.ts';
+import { HOME_AD_AFTER } from '@wp/ui/site/home.ts';
+import AdSlot from './AdSlot.astro';
 import { contentOf } from '../content.ts';
 import { ICONS } from '../icons.ts';
 import { LIVE } from '../live.ts';
 import { CALCULATORS } from '../manifest.ts';
 import { pathOf } from '../site.ts';
-interface Props { ids: string[]; lang: Lang; id?: string; up?: string; down?: string }
-const { ids, lang, id, up, down } = Astro.props;
+interface Props { ids: string[]; lang: Lang; id?: string; up?: string; down?: string; ad?: string }
+const { ids, lang, id, up, down, ad } = Astro.props;
 ---
 <ul class="cards" id={id} data-up={up} data-down={down}>
   {ids.map((c, n) => {
@@ -14,6 +16,8 @@ const { ids, lang, id, up, down } = Astro.props;
     const icon = ICONS[c]!;
     const live = id && LIVE[c];
     return (
+      <>
+      {ad && n === HOME_AD_AFTER && <li class="ad-cell"><AdSlot size="box" label={ad} /></li>}
       <li data-id={c} style={id && n < 12 ? `--i:${n}` : undefined} data-live={live ? (live.stretch ? 'wide' : '') : undefined} data-cat={CALCULATORS.find((x) => x.id === c)!.category}>
         <a class="card calc-card" href={pathOf(c, lang)}>
           <span class="card-icon" aria-hidden="true">{'text' in icon ? icon.text : <svg class="icon" viewBox="0 0 24 24"><path d={icon.path} /></svg>}</span>
@@ -22,6 +26,7 @@ const { ids, lang, id, up, down } = Astro.props;
           <span class="card-tag">{text.tag}</span>
         </a>
       </li>
+      </>
     );
   })}
 </ul>
