@@ -2,6 +2,7 @@
 import type { Lang } from '@wp/ui/settings.ts';
 import { HOME_ORDER_SCRIPT } from '@wp/ui/site/home.ts';
 import Cards from './Cards.astro';
+import Icon from './SiteIcon.astro';
 import { pageContent, uiText } from '../content.ts';
 import Layout from '../layouts/Layout.astro';
 import { CALCULATORS } from '../manifest.ts';
@@ -16,10 +17,10 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
   <p class="lede">{c.lede}</p>
   <div class="home-tools">
     <div class="segmented" role="group" aria-label={t.allCalculators}>
-      <button type="button" class="seg" data-filter="all" aria-pressed="true">{t.allCalculators}</button>
+      <button type="button" class="seg" data-filter="all" aria-pressed="true">{t.all}</button>
       {['math', 'finance', 'health', 'everyday'].map((k) => <button type="button" class="seg" data-filter={k} aria-pressed="false">{t[k]}</button>)}
     </div>
-    <button type="button" class="btn btn-quiet" data-arrange data-label={t.arrange} data-done={t.arrangeDone} aria-pressed="false">{t.arrange}</button>
+    <button type="button" class="btn" data-arrange data-label={t.arrange} data-done={t.arrangeDone} aria-pressed="false"><Icon name="arrange" /><span>{t.arrange}</span></button>
   </div>
   <Cards ids={CALCULATORS.map((x) => x.id)} lang={lang} id="cards" up={t.moveUp} down={t.moveDown} />
   <script is:inline set:html={HOME_ORDER_SCRIPT} />

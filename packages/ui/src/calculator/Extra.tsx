@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { changeUnit, D, Decimal, formatMoney, formatNumber, formatVal, reformat, run, switchUnits, type Chart as ChartData, type Out, type Prefs, type Raw, type Table as TableData, type Val } from '@wp/calc';
 import type { ExtraProps } from './Calculator.tsx';
 import { Fields } from './Fields.tsx';
@@ -11,10 +11,9 @@ export function Extra(p: ExtraProps) {
     <>
       {result.scale && <Scale scale={result.scale} prefs={prefs} t={t} shown={formatVal(result.main, prefs, t)} />}
       {result.parts && <Parts parts={result.parts} prefs={prefs} t={t} />}
-      {def.solve && <Reverse {...p} />}
+      {def.solve && Decimal.isDecimal(result.main.v) && <Reverse {...p} />}
       {result.chart && <Chart data={result.chart} prefs={prefs} t={t} />}
       {result.table && <Table data={result.table} prefs={prefs} t={t} />}
-      {def.compare && <Compare {...p} />}
     </>
   );
 }
@@ -130,20 +129,40 @@ function Chart({ data, prefs, t }: { data: ChartData; prefs: Prefs; t: T }) {
   );
 }
 
+/** Marks the sides where more of a table is hidden; the stylesheet draws a shadow there. */
+function useEdges() {
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = ref.current!;
+    const mark = () => {
+      el.toggleAttribute('data-before', el.scrollLeft > 1);
+      el.toggleAttribute('data-after', el.scrollLeft + el.clientWidth < el.scrollWidth - 1);
+    };
+    const size = new ResizeObserver(mark);
+    size.observe(el);
+    size.observe(el.firstElementChild!);
+    el.addEventListener('scroll', mark, { passive: true });
+    return () => size.disconnect();
+  }, []);
+  return ref;
+}
+
 const FIRST = 12;
 function Table({ data, prefs, t }: { data: TableData; prefs: Prefs; t: T }) {
   const [all, setAll] = useState(false);
+  const edges = useEdges();
+  const wide = data.cols.map((c) => (c.wide ? 'wide-only' : undefined));
   const cell = (v: TableData['rows'][number][number], kind: TableData['cols'][number]['kind']) =>
     kind === 'raw' ? String(v) : formatVal({ kind, v: typeof v === 'number' ? D(v) : v } as Val, prefs, t);
   return (
     <section class="card">
       <h2>{t('table')}</h2>
-      <div class="table-wrap" tabIndex={0} role="region" aria-label={t('table')}>
+      <div class="table-wrap" ref={edges} tabIndex={0} role="region" aria-label={t('table')}>
         <table>
-          <thead><tr>{data.cols.map((c) => <th key={c.key} scope="col">{t(`col.${c.key}`)}</th>)}</tr></thead>
+          <thead><tr>{data.cols.map((c, k) => <th key={c.key} scope="col" class={wide[k]}>{t(`col.${c.key}`)}</th>)}</tr></thead>
           <tbody>
             {data.rows.map((r, i) => (
-              <tr key={i} hidden={!all && i >= FIRST}>{r.map((v, k) => <td key={k}>{cell(v, data.cols[k]!.kind)}</td>)}</tr>
+              <tr key={i} hidden={!all && i >= FIRST}>{r.map((v, k) => <td key={k} class={wide[k]}>{cell(v, data.cols[k]!.kind)}</td>)}</tr>
             ))}
           </tbody>
         </table>
@@ -153,7 +172,7 @@ function Table({ data, prefs, t }: { data: TableData; prefs: Prefs; t: T }) {
   );
 }
 
-function Compare({ def, raw, prefs, t }: ExtraProps) {
+export function Compare({ def, raw, prefs, t }: ExtraProps) {
   const [saved, setOther] = useState<{ raw: Raw; prefs: Prefs } | null>(null);
   // Follows the mode of the first scenario, and later changes of units or number format
   const other = saved && {

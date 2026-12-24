@@ -44,7 +44,12 @@
     "ser.interest": "Juros",
     "err.months": "O prazo deve ser um número inteiro de meses.",
     "err.reached": "Você já guardou esse valor. Informe uma meta maior.",
-    "err.never": "Com esse valor, a meta não é atingida em 100 anos. Guarde mais por mês."
+    "err.never": "Com esse valor, a meta não é atingida em 100 anos. Guarde mais por mês.",
+    "txt.reached": "Meta já atingida",
+    "cap.reached": "Você tem {saved} e a meta é {goal}: não é preciso guardar nada por mês",
+    "out.surplus": "Acima da meta",
+    "step.surplus": "Subtraia a meta do que você já guardou.",
+    "step.grown": "Veja quanto o dinheiro guardado rende até o fim do prazo."
   },
   "how": {
     "text": [

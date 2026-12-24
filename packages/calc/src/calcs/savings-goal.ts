@@ -69,6 +69,18 @@ export default defineCalc<SavingsInput>({
     const already = i.mode === 'monthly' && deposit.isZero();
     const forward = m.isZero() ? '{start} + {monthly} × {months} = {balance}' : '{start} × (1 + {m})^{months} + {monthly} × ((1 + {m})^{months} − 1) ÷ {m} = {balance}';
     const backward = m.isZero() ? '({goal} − {start}) ÷ {months} = {monthly}' : '({goal} − {start} × (1 + {m})^{months}) × {m} ÷ ((1 + {m})^{months} − 1) = {monthly}';
+    const surplus = start.minus(i.goal);
+    if (i.mode === 'monthly' && surplus.gte(0))
+      return {
+        main: { key: 'monthly', kind: 'text', v: 'reached' },
+        caption: 'reached',
+        more: [
+          { key: 'surplus', kind: 'money', v: surplus },
+          { key: 'balance', kind: 'money', v: balance },
+        ],
+        steps: [{ key: 'surplus', expr: '{start} − {goal} = {surplus}', vars }, ...(m.isZero() ? [] : [{ key: 'rate', expr: '{rate} ÷ 12 = {m}', vars }]), { key: 'grown', expr: m.isZero() ? '{start} = {balance}' : '{start} × (1 + {m})^{months} = {balance}', vars }],
+        ...growth(start, deposit, m, months),
+      };
     return {
       main: i.mode === 'monthly' ? { key: 'monthly', kind: 'money', v: deposit } : { key: 'time', kind: 'span', v: span },
       caption: i.mode,

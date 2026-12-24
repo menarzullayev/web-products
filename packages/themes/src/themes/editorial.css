@@ -113,3 +113,4 @@ main, .calc, .calc-main, .column, .extra { gap: var(--gap); }
   .column.side { padding-left: calc(var(--gap) * 1.8); border-left: var(--rule); }
   .calc-grid { align-items: stretch; }
 }
+@media (max-width: 699px) { .home-tools .seg { padding-inline: 2px; } }

@@ -6,8 +6,10 @@ export interface Entry {
   id: string;
   category: Category;
   related: string[];
+  /** Decisions about large sums: the page says that it gives no financial advice. */
+  advice?: boolean;
 }
-const e = (id: string, category: Category, related: string): Entry => ({ id, category, related: related.split(' ') });
+const e = (id: string, category: Category, related: string): Entry => ({ id, category, related: related.split(' '), advice: ['loan', 'mortgage', 'compound-interest', 'savings-goal'].includes(id) });
 
 /** The only place where a calculator is registered. Addresses come from `slug` in the text files. */
 export const CALCULATORS: Entry[] = [

@@ -30,7 +30,7 @@ main, .calc-grid, .column, .calc, .calc-main, .extra, .fields, .rows, .cards, .k
 .lede { max-width: none; padding: 0 var(--pad) 14px; border-bottom: var(--rule); }
 .title-row:has(+ .card) { border-bottom: var(--rule); }
 
-.tabs, .home-tools .segmented { display: flex; gap: 0; padding: 0; background: none; border: 0; border-bottom: var(--rule); overflow: hidden; }
+.tabs, .home-tools .segmented { gap: 0; padding: 0; background: none; border: 0; border-bottom: var(--rule); overflow: hidden; }
 .tab, .home-tools .seg { flex: 1 1 auto; margin-bottom: -1px; padding: 10px; border-right: var(--rule); border-bottom: var(--rule); text-align: left; color: var(--text); }
 .tab:last-child, .home-tools .seg:last-child { border-right: 0; }
 .tab[aria-pressed='true'], .home-tools .seg[aria-pressed='true'] { color: var(--tab-text); box-shadow: inset 0 -4px var(--accent); }
@@ -81,13 +81,13 @@ main, .calc-grid, .column, .calc, .calc-main, .extra, .fields, .rows, .cards, .k
 .note { padding: 12px var(--pad); border-bottom: var(--rule); }
 .ad { border: 0; border-bottom: var(--rule); padding: 20px 0; }
 
-.related > h2 { padding: 18px var(--pad) 12px; border-bottom: var(--rule); }
+:is(.related, .related-below) > h2 { padding: 18px var(--pad) 12px; border-bottom: var(--rule); }
 .card-icon { display: none; }
 .calc-card { min-height: 76px; padding: 14px var(--pad); border: solid var(--hair); border-width: 0 1px 1px 0; }
 .calc-card:hover { background: var(--subtle); }
 .card-name { letter-spacing: -0.02em; }
 .card-name::after { content: '\00a0→'; color: var(--link); }
-.related .cards { border-bottom: var(--rule); }
+:is(.related, .related-below) .cards { border-bottom: var(--rule); }
 .home-tools { gap: 0; border-bottom: var(--rule); }
 .home-tools .segmented { flex: 1 1 100%; }
 .home-tools .btn { margin-left: auto; }
@@ -110,3 +110,4 @@ main, .calc-grid, .column, .calc, .calc-main, .extra, .fields, .rows, .cards, .k
   .calc-grid { gap: 0; align-items: stretch; border-bottom: var(--rule); }
   .column.side { border-left: var(--rule); }
 }
+@media (max-width: 699px) { .home-tools .seg { padding-inline: 5px; } }

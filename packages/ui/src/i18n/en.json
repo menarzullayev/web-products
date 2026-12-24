@@ -139,5 +139,8 @@
   "key.∛(": "Cube root",
   "key.abs(": "Absolute value",
   "key.!": "Factorial",
-  "key.ans": "Result of the line above"
+  "key.ans": "Result of the line above",
+  "all": "All",
+  "swap": "Swap the units",
+  "functions": "Functions"
 }

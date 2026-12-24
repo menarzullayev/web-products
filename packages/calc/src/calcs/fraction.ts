@@ -31,7 +31,7 @@ function finish(n: bigint, d: bigint): Result & { steps: Step[] } {
   return {
     main: { key: 'result', kind: 'raw', v: text },
     more,
-    steps: [{ key: abs(g) === 1n ? 'lowest' : 'gcd', expr: '{unreduced} = {result}', vars: { unreduced: raw(frac(n, d)), gcd: raw(int(abs(g))) } }],
+    steps: [{ key: abs(g) === 1n ? 'lowest' : 'gcd', expr: frac(n, d) === text ? undefined : '{unreduced} = {result}', vars: { unreduced: raw(frac(n, d)), num: raw(int(abs(n))), den: raw(int(abs(d))), gcd: raw(int(abs(g))) } }],
   };
 }
 

@@ -42,7 +42,12 @@
     "ser.interest": "Interest",
     "err.months": "The time must be a whole number of months.",
     "err.reached": "You have already saved this much. Enter a higher goal.",
-    "err.never": "At this amount the goal is not reached within 100 years. Save more each month."
+    "err.never": "At this amount the goal is not reached within 100 years. Save more each month.",
+    "txt.reached": "Goal already reached",
+    "cap.reached": "You have {saved} and the goal is {goal}, so no monthly deposit is needed",
+    "out.surplus": "Above the goal",
+    "step.surplus": "Subtract the goal from what you have saved.",
+    "step.grown": "See how much the savings grow to by the end of the period."
   },
   "how": {
     "tex": [

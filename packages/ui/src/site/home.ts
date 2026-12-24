@@ -22,7 +22,7 @@ export function startHome(list: HTMLElement) {
   };
   toggle.addEventListener('click', () => {
     const on = !('arranging' in list.dataset);
-    toggle.textContent = on ? toggle.dataset.done! : toggle.dataset.label!;
+    toggle.querySelector('span')!.textContent = on ? toggle.dataset.done! : toggle.dataset.label!;
     toggle.setAttribute('aria-pressed', String(on));
     if (on) list.dataset.arranging = '';
     else delete list.dataset.arranging;

@@ -86,9 +86,13 @@ test('loan: schedule, chart, CSV and comparison agree', async ({ page }) => {
   await expect(rows).toHaveCount(360);
   await expect(rows.filter({ visible: true })).toHaveCount(12);
   await expect(rows.last().locator('td').last()).toHaveText('$0.00');
+  // The payment is the same every month: a phone leaves it out, the file keeps it
+  await expect(page.locator('.extra th.wide-only')).toBeHidden();
+  expect(await page.locator('.extra .table-wrap').first().evaluate((e) => e.scrollWidth - e.clientWidth)).toBeLessThanOrEqual(0);
   const [file] = await Promise.all([page.waitForEvent('download'), page.locator('[data-act=csv]').click()]);
   const lines = readFileSync(await file.path(), 'utf8').replace(/^\ufeff/, '').trim().split('\r\n').map((l) => l.split(','));
   expect(lines).toHaveLength(361);
+  expect(lines[0]).toHaveLength(5);
   const at = lines[0]!.findIndex((h) => /principal/i.test(h));
   expect(lines.slice(1).reduce((n, l) => n + Math.round(Number(l[at]) * 100), 0)).toBe(10_000_000);
   await page.locator('[data-act=compare]').click();

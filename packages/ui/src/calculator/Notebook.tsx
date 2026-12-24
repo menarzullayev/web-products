@@ -214,7 +214,7 @@ function LineView({ n, row, line, prefs, t, only, onRemove, onCopy, ...input }: 
       </div>
       {line?.ok && (
         <button type="button" class="line-result" title={t('allDigits')} onClick={() => (setOpen(!open && !!full), onCopy(full ?? short))}>
-          <span aria-hidden="true">= </span><output>{shown}</output>
+          <span aria-hidden="true">{full && !open ? '≈' : '='} </span><output>{shown}</output>
         </button>
       )}
       {error && <p class={error === 'incomplete' ? 'field-hint' : 'field-error'} id={`${id}-err`}>{t(`err.${error}`)}</p>}

@@ -60,7 +60,7 @@ test('number format, decimals and currency change what is shown, not the result'
   await expect(field(page, 'num')).toHaveValue('12345,678');
   await expect(value(page)).toHaveText('1.851,8517');
   await setting(page, 'decimals', '2');
-  await expect(value(page)).toHaveText('1.851,85');
+  await expect(value(page)).toHaveText('≈1.851,85');
   await setting(page, 'decimals', '4');
   await expect(value(page)).toHaveText('1.851,8517');
   await closePanel(page);
@@ -75,15 +75,15 @@ test('number format, decimals and currency change what is shown, not the result'
 
 test('switching units converts typed values and comes back unchanged', async ({ page }) => {
   await open(page, '/bmi-calculator');
-  await page.locator('.calc-tools [data-units=metric]').click();
+  await page.locator('.units [data-units=metric]').click();
   await field(page, 'weight').fill('82.5');
   await field(page, 'height').fill('181');
   const before = await value(page).innerText();
-  await page.locator('.calc-tools [data-units=imperial]').click();
+  await page.locator('.units [data-units=imperial]').click();
   await expect(field(page, 'weight')).toHaveValue('181.881');
   await expect(field(page, 'height')).toHaveValue('5');
   await expect(field(page, 'height_in')).toHaveValue('11.26');
-  await page.locator('.calc-tools [data-units=metric]').click();
+  await page.locator('.units [data-units=metric]').click();
   await expect(field(page, 'weight')).toHaveValue('82.5');
   await expect(value(page)).toHaveText(before);
 });

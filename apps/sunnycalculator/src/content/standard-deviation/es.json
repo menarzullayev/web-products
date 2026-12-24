@@ -21,7 +21,7 @@
     "out.sd": "Desviación estándar",
     "out.variance": "Varianza",
     "out.mean": "Media",
-    "out.ss": "Suma de cuadrados",
+    "out.ss": "Suma de los cuadrados de las desviaciones",
     "out.count": "Cantidad",
     "out.se": "Error estándar de la media",
     "cap.sample": "Muestra (cantidad de datos: {count}): media {mean}, desviación estándar {sd}",

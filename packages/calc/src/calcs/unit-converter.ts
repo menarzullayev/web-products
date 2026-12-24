@@ -39,6 +39,8 @@ type ConverterInput = { type: string; value: Decimal } & Record<string, string>;
 export default defineCalc<ConverterInput>({
   id: 'unit-converter',
   category: 'math',
+  // Only the units change places; the number stays as typed
+  swap: ({ type, ...raw }) => ({ [`${type}From`]: raw[`${type}To`]!, [`${type}To`]: raw[`${type}From`]! }),
   fields: [
     { id: 'type', kind: 'select', options: UNIT_TYPES, default: 'length', wide: true },
     { id: 'value', kind: 'number', default: '100', wide: true },

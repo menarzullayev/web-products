@@ -38,7 +38,7 @@ export function amortize(principal: Decimal, yearlyRatePercent: Decimal, months:
 export const scheduleTable = (s: Schedule): Table => ({
   cols: [
     { key: 'n', kind: 'integer' },
-    { key: 'payment', kind: 'money' },
+    { key: 'payment', kind: 'money', wide: true },
     { key: 'principal', kind: 'money' },
     { key: 'interest', kind: 'money' },
     { key: 'balance', kind: 'money' },

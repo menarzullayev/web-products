@@ -24,8 +24,8 @@ export function slimDecimal() {
         out = next;
       }
       for (const name of UNUSED_STATIC) out = out.replace(new RegExp(`^ +Decimal\\.${name} = ${name};.*\\n`, 'm'), '');
-      // The random generator is never used, so its setting is not either
-      const slim = out.replace(/^  if \(p = 'crypto', useDefaults\)[^]*?^  }\n(?=\n  return this;)/m, '');
+      // The settings are written once, in decimal.ts, so they need no checks here
+      const slim = out.replace(/^function config\(obj\) \{[^]*?^}\n/m, 'function config(obj) {\n  return Object.assign(this, obj);\n}\n');
       if (slim === out) throw new Error('slim-decimal: config() has changed');
       out = slim;
       // 1025 digits of each constant do not compress. ln 10 is needed to 40 digits plus guard digits; pi only by the removed methods

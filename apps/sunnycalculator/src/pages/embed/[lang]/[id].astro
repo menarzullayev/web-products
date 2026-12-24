@@ -5,9 +5,9 @@ import { contentOf, uiText } from '../../../content.ts';
 import Layout from '../../../layouts/Layout.astro';
 import { CALCULATORS } from '../../../manifest.ts';
 import { pathOf, SITE } from '../../../site.ts';
-export const getStaticPaths = () => LANGS.flatMap((lang) => CALCULATORS.map(({ id, category }) => ({ params: { lang, id }, props: { category } })));
+export const getStaticPaths = () => LANGS.flatMap((lang) => CALCULATORS.map(({ id, category, advice }) => ({ params: { lang, id }, props: { category, advice } })));
 const { lang, id } = Astro.params;
-const { category } = Astro.props;
+const { category, advice } = Astro.props;
 const c = contentOf(id, lang);
 const t = uiText(lang);
 ---
@@ -15,6 +15,6 @@ const t = uiText(lang);
   <h1>{c.h1}</h1>
   <Island id={id} lang={lang} embed />
   {category === 'health' && <p class="note">{t.healthNote}</p>}
-  {category === 'finance' && <p class="note">{t.financeNote}</p>}
+  {category === 'finance' && <p class="note">{advice ? t.financeNote : t.currencyNote}</p>}
   <p class="embed-credit"><a href={SITE.url + pathOf(id, lang)} target="_blank" rel="nofollow noopener">{SITE.name}</a></p>
 </Layout>

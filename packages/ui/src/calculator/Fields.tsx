@@ -61,7 +61,7 @@ export function Fields(props: FieldProps) {
   );
 }
 
-export function FieldBox({ f, name, label, Keypad, raw, errors, prefs, t, prefix = 'f', onInput, onEnter, onUnit }: FieldProps & { f: Exclude<Field, RowsField>; name: string; label: string }) {
+export function FieldBox({ def, f, name, label, Keypad, raw, errors, prefs, t, prefix = 'f', onInput, onEnter, onUnit }: FieldProps & { f: Exclude<Field, RowsField>; name: string; label: string }) {
   const id = `${prefix}-${name}`;
   const error = errors[name];
   const errorId = `${id}-err`;
@@ -83,6 +83,7 @@ export function FieldBox({ f, name, label, Keypad, raw, errors, prefs, t, prefix
   };
   let box;
   let unit;
+  if (def.swap && f.label === 'from') unit = <button type="button" class="unit swap" data-act="swap" aria-label={t('swap')} title={t('swap')} onClick={() => onInput(def.swap!(raw))}>⇄</button>;
   if (f.kind === 'expr') box = Keypad && <Keypad common={common} value={value} prefs={prefs} t={t} onInput={(v) => onInput({ [name]: v })} onEnter={onEnter} />;
   else if (f.kind === 'select')
     box = (

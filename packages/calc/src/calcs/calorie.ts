@@ -33,7 +33,7 @@ export default defineCalc<CalorieInput>({
     // Whole units: the equation is nowhere near precise enough for decimals
     const whole = (v: Decimal) => v.toDecimalPlaces(0);
     return {
-      main: { key: 'maintenance', kind: 'integer', v: whole(daily) },
+      main: { key: 'maintenance', kind: 'number', v: daily, digits: 0 },
       caption: 'maintenance',
       // Each band ends halfway to the next activity level, for this visitor's own resting energy
       scale: {

@@ -21,7 +21,7 @@
     "out.sd": "Standart ogʻish",
     "out.variance": "Dispersiya",
     "out.mean": "Oʻrtacha arifmetik",
-    "out.ss": "Kvadratlar yigʻindisi",
+    "out.ss": "Ogʻishlar kvadratlari yigʻindisi",
     "out.count": "Qiymatlar soni",
     "out.se": "Oʻrtachaning standart xatosi",
     "cap.sample": "Tanlanmadagi qiymatlar soni: {count}, oʻrtacha: {mean}, standart ogʻish: {sd}",

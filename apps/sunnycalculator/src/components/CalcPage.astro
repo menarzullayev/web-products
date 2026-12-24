@@ -45,10 +45,16 @@ const schema = [
     <div class="column">
       <Island id={id} lang={lang} />
       {entry.category === 'health' && <p class="note disclaimer">{t.healthNote}</p>}
-      {entry.category === 'finance' && <p class="note disclaimer">{t.financeNote} {t.currencyNote}</p>}
+      {entry.category === 'finance' && <p class="note disclaimer">{entry.advice && `${t.financeNote} `}{t.currencyNote}</p>}
+      {/* On one column the related pages follow the calculator; beside it they stand in the side column */}
+      <section class="related-below column">
+        <h2>{t.related}</h2>
+        <Cards ids={entry.related.slice(0, 4)} lang={lang} />
+      </section>
       <section class="card how prose">
         <h2>{t.howItWorks}</h2>
-        {formulas.map((f) => <div class="formula" tabindex="0" role="group" aria-label={t.howItWorks} set:html={f} />)}
+        {c.how.words?.map((f) => <p class="formula formula-words">{f}</p>)}
+        {!c.how.words && formulas.map((f) => <div class="formula" tabindex="0" role="group" aria-label={t.howItWorks} set:html={f} />)}
         {c.how.text.map((s) => <p>{s}</p>)}
       </section>
       {c.local && (
@@ -79,7 +85,7 @@ const schema = [
     </div>
     <div class="column side">
       <AdSlot slot="top" label={t.advertisement!} />
-      <section class="related column">
+      <section class="related column" data-side>
         <h2>{t.related}</h2>
         <Cards ids={entry.related} lang={lang} />
       </section>

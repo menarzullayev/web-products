@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import def from '../src/calcs/savings-goal.ts';
-import { calc, errors, val } from './helpers.ts';
+import { calc, errors, near, val } from './helpers.ts';
 
 const plain = { saved: '', rate: '6' };
 
@@ -24,8 +24,16 @@ describe('savings-goal', () => {
     expect(val(calc(def, { goal: '1200', saved: '', rate: '0', years: '1' }), 'monthly').toString()).toBe('100');
     expect(val(calc(def, { goal: '1000', saved: '', rate: '0', years: '1' }), 'monthly').toString()).toBe('83.34');
   });
-  it('needs no deposit when the savings are enough', () => {
-    const r = calc(def, { goal: '1000', saved: '1000' });
+  it('a goal that is already reached is said in words, with the surplus and the final amount', () => {
+    // 2000 at 0% stays 2000; at 6% monthly for one year 2000 × 1.005^12 = 2123.36
+    const r = calc(def, { goal: '1000', saved: '2000', rate: '0', years: '1' });
+    expect(r.main).toMatchObject({ kind: 'text', v: 'reached' });
+    expect([val(r, 'surplus'), val(r, 'balance')].map(String)).toEqual(['1000', '2000']);
+    near(val(calc(def, { goal: '1000', saved: '2000', rate: '6', years: '1' }), 'balance'), '2123.36', 2);
+    expect(val(calc(def, { goal: '1000', saved: '1000' }), 'surplus').toString()).toBe('0');
+  });
+  it('savings that grow to the goal by themselves need no deposit', () => {
+    const r = calc(def, { goal: '1000', saved: '990', rate: '6', years: '1' });
     expect(val(r, 'monthly').toString()).toBe('0');
     expect(r.notes).toEqual(['already']);
   });

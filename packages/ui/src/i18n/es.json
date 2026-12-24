@@ -139,5 +139,8 @@
   "key.∛(": "Raíz cúbica",
   "key.abs(": "Valor absoluto",
   "key.!": "Factorial",
-  "key.ans": "Resultado de la línea anterior"
+  "key.ans": "Resultado de la línea anterior",
+  "all": "Todas",
+  "swap": "Intercambiar las unidades",
+  "functions": "Funciones"
 }

@@ -139,5 +139,8 @@
   "key.∛(": "Kub ildiz",
   "key.abs(": "Modul",
   "key.!": "Faktorial",
-  "key.ans": "Yuqoridagi qator natijasi"
+  "key.ans": "Yuqoridagi qator natijasi",
+  "all": "Hammasi",
+  "swap": "Birliklarni almashtirish",
+  "functions": "Funksiyalar"
 }

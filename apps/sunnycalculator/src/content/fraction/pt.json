@@ -46,7 +46,7 @@
     "step.mul": "Multiplique numerador por numerador e denominador por denominador.",
     "step.places": "Escreva os algarismos sobre uma potência de dez, com um zero para cada casa decimal.",
     "step.gcd": "Divida o numerador e o denominador pelo máximo divisor comum, {gcd}.",
-    "step.lowest": "O numerador e o denominador não têm divisor comum maior que 1, então só se ajustam o sinal e um denominador igual a 1.",
+    "step.lowest": "{num} e {den} não têm divisor comum maior que 1, então a fração já é irredutível.",
     "err.places": "Use no máximo 15 casas decimais."
   },
   "how": {

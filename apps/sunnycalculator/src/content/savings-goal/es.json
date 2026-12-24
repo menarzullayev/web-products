@@ -44,7 +44,12 @@
     "ser.interest": "Intereses",
     "err.months": "El plazo debe ser un número entero de meses.",
     "err.reached": "Esta cantidad ya está ahorrada. Se necesita una meta más alta.",
-    "err.never": "Con esta cantidad no se alcanza la meta en 100 años. Habría que ahorrar más cada mes."
+    "err.never": "Con esta cantidad no se alcanza la meta en 100 años. Habría que ahorrar más cada mes.",
+    "txt.reached": "Meta ya alcanzada",
+    "cap.reached": "Hay {saved} ahorrados y la meta es {goal}: no hace falta ninguna aportación mensual",
+    "out.surplus": "Por encima de la meta",
+    "step.surplus": "Restar la meta de lo ya ahorrado.",
+    "step.grown": "Calcular hasta cuánto crece el ahorro al final del plazo."
   },
   "how": {
     "text": [

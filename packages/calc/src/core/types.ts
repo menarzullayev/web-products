@@ -89,7 +89,8 @@ export interface Step {
 }
 export interface Table {
   /** Header label key `col.<key>`. */
-  cols: { key: string; kind: 'integer' | 'number' | 'money' | 'percent' | 'date' | 'raw' }[];
+  /** `wide`: left out on phones, still there on wide screens, in print and in the CSV file. */
+  cols: { key: string; kind: 'integer' | 'number' | 'money' | 'percent' | 'date' | 'raw'; wide?: boolean }[];
   rows: (Decimal | number | PlainDate | string)[][];
 }
 export interface Chart {
@@ -139,6 +140,8 @@ export interface CalcDef<I = any> {
   sentences?: readonly string[];
   /** Has an interface of its own instead of fields and one result. */
   view?: 'notebook' | 'graph';
+  /** Values after the visitor swaps the two sides (a button beside the field labelled `from`). */
+  swap?: (raw: Record<string, string>) => Record<string, string>;
   /** Solution steps start closed. */
   stepsClosed?: boolean;
 }

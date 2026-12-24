@@ -45,7 +45,7 @@
     "step.mul": "Suratni suratga, maxrajni maxrajga koʻpaytiring.",
     "step.places": "Raqamlarni suratga yozing, maxrajga esa verguldan keyingi xonalar soncha nolli 10 ning darajasini qoʻying.",
     "step.gcd": "Surat va maxrajni ularning eng katta umumiy boʻluvchisiga boʻling: {gcd}.",
-    "step.lowest": "Surat va maxrajning 1 dan katta umumiy boʻluvchisi yoʻq, shuning uchun faqat ishora va 1 ga teng maxraj tartibga keltiriladi.",
+    "step.lowest": "{num} va {den} sonlarining 1 dan katta umumiy boʻluvchisi yoʻq, demak, kasr boshqa qisqarmaydi.",
     "err.places": "Verguldan keyin koʻpi bilan 15 ta raqam kiriting."
   },
   "how": {

@@ -45,7 +45,7 @@
     "step.mul": "Multiply the numerators together and the denominators together.",
     "step.places": "Write the digits over a power of ten, one zero for each decimal place.",
     "step.gcd": "Divide the numerator and denominator by their greatest common divisor, {gcd}.",
-    "step.lowest": "The numerator and denominator share no divisor above 1, so only the sign and a denominator of 1 are tidied.",
+    "step.lowest": "{num} and {den} have no common factor greater than 1, so the fraction is in its lowest terms.",
     "err.places": "Use at most 15 decimal places."
   },
   "how": {

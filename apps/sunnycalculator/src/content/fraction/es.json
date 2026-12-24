@@ -46,7 +46,7 @@
     "step.mul": "Multiplicar los numeradores entre sí y los denominadores entre sí.",
     "step.places": "Escribir las cifras sobre una potencia de diez, con un cero por cada decimal.",
     "step.gcd": "Dividir el numerador y el denominador entre su máximo común divisor, {gcd}.",
-    "step.lowest": "El numerador y el denominador no tienen ningún divisor común mayor que 1, así que solo se ajustan el signo y el denominador 1.",
+    "step.lowest": "{num} y {den} no tienen ningún divisor común mayor que 1, así que la fracción ya es irreducible.",
     "err.places": "Usar como máximo 15 decimales."
   },
   "how": {

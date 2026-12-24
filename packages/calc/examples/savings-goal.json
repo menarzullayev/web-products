@@ -66,8 +66,9 @@
         "years": "2"
       },
       "expect": {
-        "monthly": "0.00",
-        "deposited": "2000.00"
+        "monthly": "reached",
+        "surplus": "1000.00",
+        "balance": "2209.88"
       }
     },
     {

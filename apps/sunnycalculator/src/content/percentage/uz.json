@@ -51,10 +51,16 @@
     "note.negativeBase": "Eski qiymat manfiy, shuning uchun farq uning moduliga boʻlinadi. Shunda plyus belgisi doim oʻsishni bildiradi."
   },
   "how": {
+    "words": [
+      "Natija = Foiz ÷ 100 × Son",
+      "Foiz = Qism ÷ Butun × 100",
+      "Butun = Qism ÷ Foiz × 100",
+      "% oʻzgarish = (Yangi qiymat − Eski qiymat) ÷ |Eski qiymat| × 100"
+    ],
     "text": [
-      "Foiz sonning yuzdan bir ulushini bildiradi. Ulushni topish uchun foizni 100 ga boʻlib, butun songa koʻpaytiramiz. Bu birinchi formula: X foiz, Y esa son.",
-      "Ikkinchi formula teskari yoʻldan boradi: X qismi butun Y ning yuzdan nechta ulushi ekanini koʻrsatadi. Uchinchisi X qismi butunning p foizi ekani maʼlum boʻlganda butun Y ni topadi.",
-      "Toʻrtinchi formula yangi B qiymatni eski A qiymat bilan solishtiradi. Asos doim eski qiymat boʻladi. A manfiy boʻlsa, uning moduli olinadi, shunda oʻsish musbat boʻlib qoladi."
+      "Foiz sonning yuzdan bir ulushini bildiradi. Ulushni topish uchun birinchi formula foizni 100 ga boʻlib, songa koʻpaytiradi.",
+      "Ikkinchi formula teskari yoʻldan boradi: qism butunning yuzdan nechta ulushi ekanini koʻrsatadi. Uchinchisi qism va uning foizi maʼlum boʻlganda butunni topadi.",
+      "Toʻrtinchi formula yangi qiymatni eskisi bilan solishtiradi. Asos doim “Eski qiymat” boʻladi. Tik chiziqlar modulni bildiradi: son manfiy boʻlsa, minus olib tashlanadi, shunda oʻsish musbat boʻlib qoladi."
     ]
   },
   "example": {

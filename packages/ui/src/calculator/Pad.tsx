@@ -34,7 +34,7 @@ export function Pad({ own, enter, comma, t, onPress }: { own: Key[]; enter: stri
       <div class="keys pad-functions">{keys([...FUNCTIONS, ...own])}</div>
       <div class="keys pad-numbers">{keys(NUMBERS)}</div>
       <div class="pad-foot">
-        <button type="button" class="key pad-side" data-kind="fn" onPointerDown={(e) => e.preventDefault()} aria-pressed={side === 'functions'} onClick={() => setSide(side === 'numbers' ? 'functions' : 'numbers')}>{side === 'numbers' ? 'ƒ(x)' : '123'}</button>
+        <button type="button" class="key pad-side" data-kind="fn" onPointerDown={(e) => e.preventDefault()} aria-pressed={side === 'functions'} onClick={() => setSide(side === 'numbers' ? 'functions' : 'numbers')}>{side === 'numbers' ? <>ƒ(x) <small>{t('functions')}</small></> : '123'}</button>
         <button type="button" class="key" data-kind="eq" data-key="enter" onPointerDown={(e) => e.preventDefault()} onClick={() => (feedback(), onPress('enter'))}>{enter}</button>
       </div>
     </div>

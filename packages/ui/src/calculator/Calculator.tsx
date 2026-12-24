@@ -42,7 +42,7 @@ export function Calculator(props: CalculatorProps) {
   const [state, setState] = useState(() => ({ prefs: prefsFor(lang, DEFAULTS), raw: defaultRaw(def, { ...start(), todayIso: props.builtOn }) }));
   const { raw, prefs } = state;
   const [message, setMessage] = useState('');
-  const [Extra, setExtra] = useState<{ View: ComponentType<ExtraProps> } | null>(null);
+  const [Extra, setExtra] = useState<Record<'View' | 'Compare', ComponentType<ExtraProps>> | null>(null);
   const [canFloat, setCanFloat] = useState(false);
   const root = useRef<HTMLDivElement>(null);
   const touched = useRef(false);
@@ -96,6 +96,9 @@ export function Calculator(props: CalculatorProps) {
   const short = out.ok ? formatVal(out.result.main, prefs, t) : '';
   const full = out.ok ? fullText(out.result.main, prefs, t) : null;
   const shown = allDigits && full ? full : short;
+  // 28 digits is where even the full text is cut
+  const rounded = full && (!allDigits || full.replace(/\D/g, '').length > 27);
+  const drawn = rounded ? `≈${shown}` : shown;
 
   const save = () => {
     if (!out.ok || embed || !touched.current) return;
@@ -141,9 +144,10 @@ export function Calculator(props: CalculatorProps) {
     } else root.current!.querySelector<HTMLElement>('.result')?.focus();
   };
 
-  const needsExtra = out.ok && !!(out.result.table || out.result.chart || out.result.scale || out.result.parts || def.compare || def.solve) && !embed;
+  const cards = !!def.solve || (out.ok && !!(out.result.table || out.result.chart || out.result.scale || out.result.parts));
+  const needsExtra = out.ok && (cards || !!def.compare) && !embed;
   useEffect(() => {
-    if (needsExtra && !Extra) import('./Extra.tsx').then((m) => setExtra({ View: m.Extra }), () => setMessage(t('offlineError')));
+    if (needsExtra && !Extra) import('./Extra.tsx').then((m) => setExtra({ View: m.Extra, Compare: m.Compare }), () => setMessage(t('offlineError')));
   }, [needsExtra]);
 
   const act = async (name: 'copy' | 'share' | 'image' | 'print' | 'csv' | 'float') => {
@@ -172,13 +176,20 @@ export function Calculator(props: CalculatorProps) {
             ))}
           </div>
         )}
+        {def.usesUnits && (
+          <div class="segmented units" role="group" aria-label={t('units')}>
+            {(['metric', 'imperial'] as const).map((u) => (
+              <button key={u} type="button" class="seg" aria-pressed={prefs.units === u} data-units={u} onClick={() => setSettings({ units: u })}>{t(u)}</button>
+            ))}
+          </div>
+        )}
         <Fields Keypad={props.Keypad} Rows={props.Rows} def={def} raw={raw} errors={out.ok ? {} : out.errors} prefs={prefs} t={t} onInput={change} onEnter={enter} onUnit={unit} />
         <section class="result" aria-label={t('result')} tabIndex={-1} data-state={out.ok ? 'ok' : 'none'}>
           <div class="result-live" role="status">
             {out.ok ? (
               <>
                 <p class="result-label">{labels[`out.${out.result.main.key}`] ?? t('result')}</p>
-                <output class="result-value" data-long={shown.length > 14 && shown.includes(' ') ? '' : undefined} style={{ '--n': Math.max(...shown.split(' ').map((w) => w.length)) }}>{shown}</output>
+                <output class="result-value" data-long={drawn.length > 14 && drawn.includes(' ') ? '' : undefined} style={{ '--n': Math.max(...drawn.split(' ').map((w) => w.length)) }}>{drawn}</output>
                 {full && (
                   <button type="button" class="digits" data-act="digits" aria-pressed={allDigits} onClick={() => { setAllDigits(!allDigits); if (!allDigits) navigator.clipboard?.writeText(full).then(() => setMessage(t('copied')), () => {}); }}>
                     {t(allDigits ? 'fewerDigits' : 'allDigits')}
@@ -210,13 +221,6 @@ export function Calculator(props: CalculatorProps) {
         </section>
         {out.ok && out.result.notes?.map((n) => (typeof n === 'string' ? <p key={n} class="note">{t(`note.${n}`)}</p> : <p key={n.key} class="note">{fill(t(`note.${n.key}`), Object.fromEntries(Object.entries(n.vars).map(([k, v]) => [k, formatVal(v, prefs, t)])))}</p>))}
         <div class="calc-tools">
-          {def.usesUnits && (
-            <div class="segmented" role="group" aria-label={t('units')}>
-              {(['metric', 'imperial'] as const).map((u) => (
-                <button key={u} type="button" class="seg" aria-pressed={prefs.units === u} data-units={u} onClick={() => setSettings({ units: u })}>{t(u)}</button>
-              ))}
-            </div>
-          )}
           {numeric && (
             <label class="tool-select">
               <span>{t('decimals')}</span>
@@ -236,9 +240,10 @@ export function Calculator(props: CalculatorProps) {
           )}
         </div>
       </div>
+      {def.compare && !embed && <div class="compare-slot">{extra && Extra && <Extra.Compare {...extra} />}</div>}
       {props.Sentences && out.ok && <props.Sentences def={def} raw={raw} prefs={prefs} t={t} onInput={change} />}
       {out.ok && !!out.result.steps?.length && <Steps def={def} raw={raw} out={out} prefs={prefs} t={t} />}
-      {(needsExtra || def.compare || def.solve) && !embed && <div class="extra">{extra && Extra && <Extra.View {...extra} />}</div>}
+      {cards && !embed && <div class="extra">{extra && Extra && <Extra.View {...extra} />}</div>}
     </div>
   );
 }

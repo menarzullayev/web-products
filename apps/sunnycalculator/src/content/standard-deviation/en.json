@@ -20,7 +20,7 @@
     "out.sd": "Standard deviation",
     "out.variance": "Variance",
     "out.mean": "Mean",
-    "out.ss": "Sum of squares",
+    "out.ss": "Sum of squared deviations",
     "out.count": "Count",
     "out.se": "Standard error of the mean",
     "cap.sample": "Sample of {count} values: mean {mean}, standard deviation {sd}",

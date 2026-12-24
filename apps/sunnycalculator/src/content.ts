@@ -16,7 +16,7 @@ export interface CalcContent {
   h1: string;
   lede: string;
   labels: Record<string, string>;
-  how: { text: string[]; /** English file only: formulas have no language. */ tex?: string[] };
+  how: { text: string[]; /** English file only: formulas have no language. */ tex?: string[]; /** Formulas in the words of the field names, in every language, instead of `tex`. */ words?: string[] };
   /** Extra section for one language: how the subject comes up there. */
   local?: { h: string; text: string[] };
   example: { text: string[]; /** English file only: canonical inputs that differ from the defaults. */ values?: Record<string, string> };
@@ -87,7 +87,7 @@ export function renderContent(id: string, lang: Lang, builtOn: string) {
     ...c,
     lede: nums(c.lede),
     description: nums(c.description),
-    how: { text: c.how.text.map(nums), tex: en.how.tex ?? [] },
+    how: { text: c.how.text.map(nums), words: c.how.words, tex: en.how.tex ?? [] },
     local: c.local && { h: c.local.h, text: c.local.text.map(nums) },
     example,
     faq: c.faq.map(({ q, a }) => ({ q: nums(q), a: nums(a) })),

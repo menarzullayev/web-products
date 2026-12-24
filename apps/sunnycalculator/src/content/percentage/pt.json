@@ -51,10 +51,16 @@
     "note.negativeBase": "O valor inicial é negativo, então a diferença é dividida pelo valor absoluto dele. Assim, o sinal de mais sempre indica aumento."
   },
   "how": {
+    "words": [
+      "Resultado = Porcentagem ÷ 100 × Número",
+      "Porcentagem = Parte ÷ Total × 100",
+      "Total = Parte ÷ Porcentagem × 100",
+      "Variação % = (Para − De) ÷ |De| × 100"
+    ],
     "text": [
-      "Porcentagem é uma quantidade de centésimos. Para calcular uma parte, transforme a porcentagem em uma fração de 100 e multiplique pelo total: essa é a primeira fórmula, em que X é a porcentagem e Y é o número.",
-      "A segunda fórmula faz o caminho inverso. Ela mostra quantos centésimos do total Y a parte X representa. A terceira encontra o total Y quando se sabe que a parte X é p por cento dele.",
-      "A quarta fórmula compara um novo valor B com um valor antigo A. A base é sempre o valor antigo. Quando A é negativo, usa-se o valor absoluto, para que um aumento continue positivo."
+      "Porcentagem é uma quantidade de centésimos. Para calcular uma parte, a primeira fórmula divide a porcentagem por 100 e multiplica pelo número.",
+      "A segunda fórmula faz o caminho inverso: mostra quantos centésimos do total a parte representa. A terceira encontra o total quando se conhecem a parte e a sua porcentagem.",
+      "A quarta fórmula compara um valor novo com um antigo. A base é sempre o valor antigo, “De”. As barras indicam o valor absoluto: se ele for negativo, o sinal de menos é retirado, para que um aumento continue positivo."
     ]
   },
   "example": {

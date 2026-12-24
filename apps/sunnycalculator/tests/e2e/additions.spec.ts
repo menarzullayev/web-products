@@ -31,7 +31,7 @@ test.describe('common mistakes', () => {
     await open(page, '/basic-calculator');
     await field(page, 'expr').fill('2÷3');
     await page.locator('[data-act=digits]').click();
-    await expect(value(page)).toHaveText(/^0\.6{20,}7?$/);
+    await expect(value(page)).toHaveText(/^≈0\.6{20,}7?$/);
     if (browserName === 'chromium') expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(/^0\.6{20,}/);
   });
   test('a change from 0 gives a message and nothing else', async ({ page }) => {
@@ -48,11 +48,11 @@ test.describe('common mistakes', () => {
     await field(page, 'rate').fill('0');
     await expect(value(page)).toHaveText('$375.00');
   });
-  for (const width of [360, 390])
+  for (const [width, langs] of [[320, ['uz']], [360, ['en', 'ru', 'uz']], [390, ['en', 'ru', 'uz']], [768, ['ru']], [1366, ['en']]] as const)
     test(`nothing is wider than a ${width} px screen`, async ({ page, request }) => {
       test.setTimeout(120_000);
       await page.setViewportSize({ width, height: 800 });
-      for (const lang of ['en', 'ru', 'uz'])
+      for (const lang of langs)
         for (const c of (await (await request.get(`/calculators.${lang}.json`)).json()) as { url: string }[]) {
           await page.goto(c.url);
           await page.locator('.calc[data-ready]').waitFor();
@@ -85,7 +85,7 @@ test.describe('units', () => {
     await field(page, 'weight_u').selectOption('lb');
     await expect(field(page, 'weight')).toHaveValue('154,324');
     await expect(field(page, 'height')).toHaveValue('175');
-    await expect(value(page)).toHaveText('22,86');
+    await expect(value(page)).toHaveText('≈22,86');
     await field(page, 'weight_u').selectOption('kg');
     await expect(field(page, 'weight')).toHaveValue('70');
   });
@@ -509,4 +509,113 @@ test('settings still reach every new part', async ({ page }) => {
   await page.keyboard.press('Escape');
   await expect(line(page, 1)).toHaveText('0,125');
   expect(await stored(page, 'wp.notebook')).toMatchObject({ lines: ['1÷8', 'ans÷2'] });
+});
+
+test.describe('layout on a phone', () => {
+  const box = async (page: Page, s: string) => (await page.locator(s).first().boundingBox())!;
+  for (const [lang, width] of [['en', 390], ['es', 390], ['ru', 390], ['pt', 390], ['uz', 390], ['en', 360]] as const)
+    test(`mode buttons are equal cells and the home filter is one row: ${lang} ${width}`, async ({ page, request }) => {
+      await page.setViewportSize({ width, height: 800 });
+      const list = (await (await request.get(`/calculators.${lang}.json`)).json()) as { id: string; url: string }[];
+      for (const [id, rows] of [['percentage', [3, 2]], ['triangle', [2, 2]], ['time-duration', [3]], ['discount', [3]]] as const) {
+        await page.goto(list.find((c) => c.id === id)!.url);
+        const cells = await page.locator('.tabs .tab').evaluateAll((all) => all.map((e) => ((r) => [Math.round(r.top), Math.round(r.width)])(e.getBoundingClientRect())));
+        const tops = [...new Set(cells.map((c) => c[0]))];
+        expect(tops.map((t) => cells.filter((c) => c[0] === t).length), id).toEqual(rows);
+        for (const t of tops) expect(Math.max(...cells.filter((c) => c[0] === t).map((c) => c[1]!)) - Math.min(...cells.filter((c) => c[0] === t).map((c) => c[1]!)), id).toBeLessThanOrEqual(2);
+      }
+      await page.goto(lang === 'en' ? '/' : `/${lang}/`);
+      expect(new Set(await page.locator('[data-filter]').evaluateAll((all) => all.map((e) => Math.round(e.getBoundingClientRect().top)))).size, 'home').toBe(1);
+    });
+  test('the home filter is one row in every theme and language', async ({ browser }) => {
+    test.setTimeout(60_000);
+    const wrapped = (await Promise.all(THEME_IDS.map(async (theme) => {
+      const page = await browser.newPage({ viewport: { width: 390, height: 800 }, serviceWorkers: 'block' });
+      await page.addInitScript((s) => localStorage.setItem('wp.settings', s), JSON.stringify({ theme }));
+      const out: string[] = [];
+      for (const url of ['/', '/es/', '/pt/', '/ru/', '/uz/']) {
+        await page.goto(url);
+        await page.evaluate(() => document.fonts.ready);
+        const rows = await page.locator('[data-filter]').evaluateAll((all) => new Set(all.map((e) => Math.round(e.getBoundingClientRect().top))).size);
+        const cut = await page.locator('[data-filter]').evaluateAll((all) => all.some((e) => e.scrollWidth > e.clientWidth + 1));
+        if (rows > 1 || cut) out.push(`${theme} ${url} ${rows}${cut ? ' cut' : ''}`);
+      }
+      await page.close();
+      return out;
+    }))).flat();
+    expect(wrapped).toEqual([]);
+  });
+  test('order: units, fields, result, comparison, solution, related pages, explanation', async ({ page }) => {
+    await open(page, '/loan-calculator');
+    await expect(page.locator('[data-act=compare]')).toBeVisible();
+    const y = [];
+    for (const s of ['.fields', '.result', '[data-act=compare]', '.steps', '.related-below', '.how']) y.push((await box(page, s)).y);
+    expect(y).toEqual([...y].sort((a, b) => a - b));
+    await open(page, '/bmi-calculator');
+    expect((await box(page, '.units')).y).toBeLessThan((await box(page, '.fields')).y);
+    const cards = page.locator('.related-below li');
+    await expect(cards).toHaveCount(4);
+    for (const c of await cards.all()) await expect(c.locator('.card-tag')).toBeVisible();
+    const sizes = await cards.evaluateAll((all) => all.map((e) => Math.round(e.getBoundingClientRect().width)));
+    expect(new Set(sizes).size).toBe(1);
+    await expect(page.locator('.related[data-side]')).toBeHidden();
+    await page.setViewportSize({ width: 1366, height: 800 });
+    await expect(page.locator('.related-below')).toBeHidden();
+    await expect(page.locator('.related[data-side]')).toBeVisible();
+  });
+  test('a table that is still too wide shows where it goes on', async ({ page }) => {
+    await open(page, '/loan-calculator');
+    await field(page, 'amount').fill('98765432100');
+    const table = page.locator('.extra .table-wrap').first();
+    await expect(table).toHaveAttribute('data-after');
+    await expect(table).not.toHaveAttribute('data-before');
+    expect(await table.evaluate((e) => getComputedStyle(e).boxShadow)).toContain('inset');
+    await table.evaluate((e) => (e.scrollLeft = 9999));
+    await expect(table).toHaveAttribute('data-before');
+    await expect(table).not.toHaveAttribute('data-after');
+  });
+});
+
+test('financial advice is mentioned where large sums are decided, the currency note everywhere', async ({ page }) => {
+  for (const [url, full] of [['/loan-calculator', true], ['/mortgage-calculator', true], ['/compound-interest-calculator', true], ['/savings-goal-calculator', true], ['/discount-calculator', false], ['/tip-calculator', false], ['/sales-tax-calculator', false], ['/margin-calculator', false], ['/salary-calculator', false]] as const) {
+    await page.goto(url);
+    const note = page.locator('.disclaimer');
+    await expect(note, url).toContainText('Amounts are not converted.');
+    if (full) await expect(note, url).toContainText('not financial advice');
+    else await expect(note, url).toHaveText('The currency symbol is only a label. Amounts are not converted.');
+  }
+});
+
+test('the unit converter swaps the units and keeps the number', async ({ page }) => {
+  await open(page, '/unit-converter');
+  await field(page, 'value').fill('12.5');
+  const [from, to] = [await field(page, 'lengthFrom').inputValue(), await field(page, 'lengthTo').inputValue()];
+  await page.locator('[data-act=swap]').click();
+  await expect(field(page, 'lengthFrom')).toHaveValue(to);
+  await expect(field(page, 'lengthTo')).toHaveValue(from);
+  await expect(field(page, 'value')).toHaveValue('12.5');
+  await expect(value(page)).toHaveText('3.81');
+});
+
+test('a reached savings goal is said in words', async ({ page }) => {
+  await open(page, '/savings-goal-calculator');
+  await field(page, 'goal').fill('1000');
+  await field(page, 'saved').fill('2000');
+  await expect(value(page)).toHaveText('Goal already reached');
+  await expect(page.locator('[data-out=surplus]')).toContainText('$1,000.00');
+  await expect(page.locator('[data-out=balance]')).toBeVisible();
+  await expect(page.locator('.reverse')).toHaveCount(0);
+});
+
+test('≈ stands before a rounded result only, and is not copied', async ({ page, context, browserName }) => {
+  if (browserName === 'chromium') await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await open(page, '/basic-calculator');
+  await field(page, 'expr').fill('2÷3');
+  await expect(value(page)).toHaveText('≈0.666666667');
+  if (browserName === 'chromium') {
+    await page.locator('[data-act=copy]').click();
+    await expect.poll(() => page.evaluate(() => navigator.clipboard.readText())).toBe('0.666666667');
+  }
+  await field(page, 'expr').fill('1÷8');
+  await expect(value(page)).toHaveText('0.125');
 });

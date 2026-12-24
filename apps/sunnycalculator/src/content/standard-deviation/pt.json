@@ -21,7 +21,7 @@
     "out.sd": "Desvio padrão",
     "out.variance": "Variância",
     "out.mean": "Média",
-    "out.ss": "Soma dos quadrados",
+    "out.ss": "Soma dos quadrados dos desvios",
     "out.count": "Quantidade",
     "out.se": "Erro padrão da média",
     "cap.sample": "Amostra (quantidade de valores: {count}): média {mean}, desvio padrão {sd}",

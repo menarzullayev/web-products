@@ -36,6 +36,14 @@ function labelKeys(def: CalcDef, raw: Raw, r: Result | null): string[] {
   keys.push(...(r.table?.cols ?? []).map((c) => `col.${c.key}`), ...(r.chart ? [`axis.${r.chart.xKey}`, ...r.chart.series.map((s) => `ser.${s.key}`)] : []));
   return keys;
 }
+it('formulas in words use the names of the fields', () => {
+  for (const lang of LANGS) {
+    const { how, labels } = contentOf('percentage', lang);
+    const name = (id: string) => labels[`field.${id}`]!.replace(/ \([XY]\)$/, '');
+    const uses = [['pct', 'num'], ['pct', 'part', 'whole'], ['whole', 'part', 'pct'], ['to', 'from']];
+    how.words!.forEach((f, i) => uses[i]!.forEach((id) => expect(f, lang).toContain(name(id))));
+  }
+});
 const texts = (c: CalcContent) => [...(c.local?.text ?? []), c.lede, c.description, ...c.how.text, ...c.example.text, ...c.faq.flatMap((f) => [f.q, f.a])];
 const names = (s: string) => (s.match(/\{[\w.]+\}/g) ?? []).sort();
 const numbers = (c: CalcContent) => texts({ ...c, local: undefined }).flatMap((s) => s.match(/\[\[[^\]]*\]\]/g) ?? []).sort();
@@ -96,6 +104,10 @@ for (const { id } of CALCULATORS)
           expect([c.how.text.length, c.faq.length]).toEqual([en.how.text.length, en.faq.length]);
           expect(numbers(c)).toEqual(numbers(en));
           expect(c.how.tex, 'formulas belong to the English file').toBeUndefined();
+          expect(c.how.words?.length).toBe(en.how.words?.length);
+          // Signs and numbers of a formula in words are the same in every language
+          const signs = (s: string) => s.replace(/^[^=]*=/, '').match(/[=÷×−|()]|\d+/g);
+          expect(c.how.words?.map(signs)).toEqual(en.how.words?.map(signs));
           for (const s of texts(c)) if (s.length > 30) expect(texts(en)).not.toContain(s);
         });
       });

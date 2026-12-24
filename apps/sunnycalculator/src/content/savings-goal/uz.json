@@ -44,7 +44,12 @@
     "ser.interest": "Foiz",
     "err.months": "Muddat butun oylarga teng boʻlishi kerak.",
     "err.reached": "Siz allaqachon shuncha yigʻgansiz. Kattaroq maqsad kiriting.",
-    "err.never": "Bu summa bilan maqsadga 100 yil ichida ham yetib boʻlmaydi. Har oy koʻproq yigʻing."
+    "err.never": "Bu summa bilan maqsadga 100 yil ichida ham yetib boʻlmaydi. Har oy koʻproq yigʻing.",
+    "txt.reached": "Maqsadga allaqachon yetilgan",
+    "cap.reached": "Yigʻilgani {saved}, maqsad {goal}: har oy pul qoʻshish shart emas",
+    "out.surplus": "Maqsaddan ortigʻi",
+    "step.surplus": "Yigʻilgan puldan maqsad summasini ayiring.",
+    "step.grown": "Jamgʻarma muddat oxirigacha qanchaga oʻsishini hisoblang."
   },
   "how": {
     "text": [
