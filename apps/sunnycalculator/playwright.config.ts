@@ -6,7 +6,7 @@ const port = Number(process.env.PORT ?? 4321);
 export default defineConfig({
   testDir: 'tests/e2e',
   fullyParallel: true,
-  workers: process.env.CI ? 2 : 10,
+  workers: Number(process.env.WORKERS ?? (process.env.CI ? 2 : 10)),
   forbidOnly: true,
   reporter: [['line']],
   snapshotPathTemplate: '{testDir}/pictures/{arg}{ext}',
