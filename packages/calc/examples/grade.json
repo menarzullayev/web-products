@@ -1,0 +1,66 @@
+{
+  "source": {
+    "name": "Wikipedia: Weighted arithmetic mean",
+    "url": "https://en.wikipedia.org/wiki/Weighted_arithmetic_mean",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "weighted",
+        "items.n": "3",
+        "items.0.name": "",
+        "items.0.score": "88",
+        "items.0.weight": "30",
+        "items.1.name": "",
+        "items.1.score": "76",
+        "items.1.weight": "30",
+        "items.2.name": "",
+        "items.2.score": "92",
+        "items.2.weight": "40"
+      },
+      "expect": {
+        "average": "86",
+        "totalWeight": "100"
+      }
+    },
+    {
+      "raw": {
+        "mode": "weighted",
+        "items.n": "2",
+        "items.0.name": "",
+        "items.0.score": "80",
+        "items.0.weight": "20",
+        "items.1.name": "",
+        "items.1.score": "90",
+        "items.1.weight": "30"
+      },
+      "expect": {
+        "average": "86",
+        "totalWeight": "50"
+      }
+    },
+    {
+      "raw": {
+        "mode": "final",
+        "current": "82",
+        "wanted": "85",
+        "finalWeight": "30"
+      },
+      "expect": {
+        "needed": "92"
+      }
+    },
+    {
+      "raw": {
+        "mode": "final",
+        "current": "95",
+        "wanted": "50",
+        "finalWeight": "30"
+      },
+      "expect": {
+        "needed": "-55"
+      }
+    }
+  ]
+}

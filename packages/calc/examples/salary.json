@@ -1,0 +1,93 @@
+{
+  "source": {
+    "name": "29 CFR 778.113, Salaried employees: general (Cornell Legal Information Institute)",
+    "url": "https://www.law.cornell.edu/cfr/text/29/778.113",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "amount": "1560",
+        "per": "month",
+        "hours": "40",
+        "days": "5",
+        "weeks": "52"
+      },
+      "expect": {
+        "year": "18720.00",
+        "month": "1560.00",
+        "hour": "9.00"
+      }
+    },
+    {
+      "raw": {
+        "amount": "25",
+        "per": "hour",
+        "hours": "40",
+        "days": "5",
+        "weeks": "52"
+      },
+      "expect": {
+        "year": "52000.00",
+        "month": "4333.33",
+        "hour": "25.00"
+      }
+    },
+    {
+      "raw": {
+        "amount": "200",
+        "per": "day",
+        "hours": "40",
+        "days": "5",
+        "weeks": "50"
+      },
+      "expect": {
+        "year": "50000.00",
+        "month": "4166.67",
+        "hour": "25.00"
+      }
+    },
+    {
+      "raw": {
+        "amount": "1000",
+        "per": "week",
+        "hours": "37.5",
+        "days": "5",
+        "weeks": "52"
+      },
+      "expect": {
+        "year": "52000.00",
+        "month": "4333.33",
+        "hour": "26.67"
+      }
+    },
+    {
+      "raw": {
+        "amount": "52000",
+        "per": "year",
+        "hours": "40",
+        "days": "5",
+        "weeks": "52"
+      },
+      "expect": {
+        "year": "52000.00",
+        "month": "4333.33",
+        "hour": "25.00"
+      }
+    },
+    {
+      "raw": {
+        "amount": "0",
+        "per": "hour",
+        "hours": "40",
+        "days": "5",
+        "weeks": "52"
+      },
+      "expect": {
+        "year": "0.00",
+        "month": "0.00",
+        "hour": "0.00"
+      }
+    }
+  ]
+}

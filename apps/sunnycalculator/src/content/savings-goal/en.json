@@ -1,0 +1,83 @@
+{
+  "slug": "savings-goal-calculator",
+  "name": "Savings goal",
+  "tag": "Monthly amount or time to a target",
+  "search": [
+    "save money",
+    "saving plan",
+    "monthly saving",
+    "target"
+  ],
+  "title": "Savings Goal Calculator: Monthly Amount or Time",
+  "description": "Work out how much to save each month to reach a target on time, or how long a fixed monthly deposit will take, with interest and a yearly table.",
+  "h1": "Savings Goal Calculator",
+  "lede": "Set your target and find either the monthly amount it needs or the time it will take at the amount you can spare.",
+  "labels": {
+    "mode.monthly": "Monthly amount",
+    "mode.time": "Time needed",
+    "field.goal": "Savings goal",
+    "field.saved": "Already saved",
+    "field.rate": "Interest rate per year",
+    "field.years": "Time until you need it",
+    "field.deposit": "You can save each month",
+    "out.monthly": "Save each month",
+    "out.time": "Time to reach the goal",
+    "out.deposited": "Total of your own money",
+    "out.interest": "Interest earned",
+    "out.balance": "Final balance",
+    "out.months": "Number of months",
+    "cap.monthly": "Monthly deposit that reaches {goal} (years: {years})",
+    "cap.time": "Time to reach {goal} when you save {deposit} a month",
+    "step.rate": "Divide the yearly rate by 12 to get the rate for one month.",
+    "step.monthly": "Take the growth of your current savings off the goal and spread the rest over the months, rounding up to the next cent.",
+    "step.time": "Add one month at a time until the balance reaches the goal. This is the balance in that month.",
+    "step.already": "Your current savings alone grow to at least the goal.",
+    "note.already": "What you have already saved is enough to reach the goal in this time, so no monthly deposit is needed.",
+    "col.year": "Year",
+    "col.deposited": "Own money",
+    "col.interest": "Interest",
+    "col.balance": "Balance",
+    "axis.year": "Year",
+    "ser.deposited": "Own money",
+    "ser.interest": "Interest",
+    "err.months": "The time must be a whole number of months.",
+    "err.reached": "You have already saved this much. Enter a higher goal.",
+    "err.never": "At this amount the goal is not reached within 100 years. Save more each month."
+  },
+  "how": {
+    "tex": [
+      "i = \\frac{r}{12}",
+      "d = \\frac{\\left(G - S(1 + i)^{m}\\right) i}{(1 + i)^{m} - 1}",
+      "B_{k} = B_{k-1}(1 + i) + d"
+    ],
+    "text": [
+      "The interest is compounded monthly, so the yearly rate r is divided by twelve to give the monthly rate i. Deposits arrive at the end of each month.",
+      "The second formula gives the monthly deposit d. G is the goal, S is what you have now and m is the number of months. Without interest it becomes the missing amount divided by m. The answer is rounded up so that the goal is not missed by a few cents.",
+      "To find the time, the balance is built month by month with the third formula, starting from S. The first month k in which the balance is at least G is the answer."
+    ]
+  },
+  "example": {
+    "text": [
+      "You want {goal} in {years} years, you already have {saved} and your account pays {rate} a year.",
+      "You need to set aside {monthly} a month. Your own money then adds up to {deposited} and interest supplies {interest}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "How much should I save each month without interest?",
+      "a": "Subtract what you have from the goal and divide by the number of months. A goal of [[$12000]] in [[4]] years, starting from nothing, needs [[$250]] a month."
+    },
+    {
+      "q": "What interest rate should I enter?",
+      "a": "Use the rate your savings account or deposit actually pays. If you are not sure it will last, enter a lower rate or zero and treat any extra interest as a safety margin."
+    },
+    {
+      "q": "Why is the final balance a little above the goal?",
+      "a": "A deposit is a whole number of cents, and in the time calculation the last month is a full deposit. Both can carry the balance slightly past the target."
+    },
+    {
+      "q": "Should I allow for rising prices?",
+      "a": "For a goal several years away, yes. If what you are saving for costs [[$10000]] today and prices rise [[3]]% a year, in [[5]] years it will cost about [[$11593]]."
+    }
+  ]
+}

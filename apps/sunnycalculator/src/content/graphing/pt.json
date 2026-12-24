@@ -1,0 +1,96 @@
+{
+  "slug": "calculadora-grafica",
+  "name": "Calculadora gráfica",
+  "tag": "Trace funções e encontre raízes",
+  "search": [
+    "plotar gráfico",
+    "gráfico de função",
+    "gerador de gráficos",
+    "plano cartesiano",
+    "raízes",
+    "interseção",
+    "parábola",
+    "função quadrática",
+    "tabela de valores",
+    "senoide"
+  ],
+  "title": "Calculadora gráfica: trace funções e encontre raízes",
+  "description": "Desenhe até dez funções de uma vez, amplie e arraste o gráfico e veja raízes, interseções, máximos, mínimos e uma tabela de valores.",
+  "h1": "Calculadora gráfica",
+  "lede": "Digite uma função de x e veja a curva na hora. Arraste para mover; role ou faça o gesto de pinça para dar zoom.",
+  "labels": {
+    "mode.rad": "RAD",
+    "mode.deg": "DEG",
+    "field.expr": "Função de x",
+    "out.roots": "Raízes",
+    "out.atZero": "Valor em x = 0",
+    "out.turnX": "Ponto extremo, x",
+    "out.turnY": "Ponto extremo, y",
+    "err.syntax": "Não foi possível ler esta função. Use x como variável e confira os sinais e os parênteses.",
+    "err.incomplete": "Continue digitando: a função ainda não está completa.",
+    "err.factorial": "O fatorial precisa de um número inteiro de 0 a 170.",
+    "key.x": "Variável x",
+    "key.enter": "Próxima função",
+    "graph.canvas": "Gráfico das funções listadas abaixo.",
+    "graph.keys": "As setas movem o gráfico, mais e menos controlam o zoom, 0 volta ao início e Shift com esquerda ou direita lê valores ao longo da curva. As tabelas abaixo trazem as mesmas informações em texto.",
+    "graph.view": "Zoom",
+    "graph.in": "Aumentar o zoom",
+    "graph.out": "Diminuir o zoom",
+    "graph.home": "Voltar à visão inicial",
+    "graph.fit": "Ajustar a altura",
+    "graph.hint": "Aponte para o gráfico ou toque nele para ler um valor.",
+    "graph.none": "indefinido",
+    "graph.functions": "Funções",
+    "graph.function": "Função {n}",
+    "graph.show": "Mostrar função {n}",
+    "graph.remove": "Remover função {n}",
+    "graph.add": "Adicionar função",
+    "graph.clear": "Limpar todas as funções",
+    "graph.points": "Pontos de interesse",
+    "graph.range": "Na parte visível, x de {from} a {to}.",
+    "graph.roots": "Raízes (y = 0)",
+    "graph.turns": "Mínimos e máximos",
+    "graph.cross": "Interseções",
+    "graph.min": "mínimo",
+    "graph.max": "máximo",
+    "graph.nothing": "Nenhum na parte visível.",
+    "graph.table": "Tabela de valores",
+    "graph.from": "Primeiro x",
+    "graph.step": "Passo"
+  },
+  "how": {
+    "text": [
+      "Cada função f dá um único valor y para cada x. A página calcula y em mais de mil pontos ao longo da imagem e liga os pontos vizinhos. Onde a função não tem valor ou dá um salto, como 1/x em zero, a linha é interrompida em vez de atravessar o vazio.",
+      "Uma raiz é um ponto em que a curva encontra o eixo x, ou seja, em que f(x) é zero. Uma interseção é um ponto em que duas funções f e g têm o mesmo valor. As duas são encontradas procurando uma mudança de sinal e estreitando o intervalo. Os pontos mais baixos e mais altos são encontrados de forma parecida, comparando valores vizinhos.",
+      "A última fórmula permite conferir à mão: uma parábola com coeficientes a e b, escrita como ax^2 + bx + c, muda de direção nesse x. Os resultados são aproximações muito próximas, não demonstrações exatas."
+    ]
+  },
+  "example": {
+    "text": [
+      "Digite {expr}. A curva é uma parábola com a concavidade voltada para cima.",
+      "Ela encontra o eixo x em {roots}. Cruza o eixo y em y = {atZero}, e seu ponto mais baixo fica em x = {turnX}, y = {turnY}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Como digitar uma função?",
+      "a": "Use x como variável, por exemplo x^2 − 3x + 1, 2sin(x) ou √(x + 4). Você pode começar com y = ou deixar de fora. O sinal de multiplicação pode ser omitido antes de x, de um parêntese ou de uma função."
+    },
+    {
+      "q": "Por que a curva do seno parece uma linha reta?",
+      "a": "A unidade de ângulo provavelmente está em DEG. Em graus, uma onda completa tem 360 unidades de largura, então só uma pequena parte cabe no gráfico. Escolha RAD ou diminua o zoom."
+    },
+    {
+      "q": "Como encontrar onde dois gráficos se cruzam?",
+      "a": "Digite as duas funções. As interseções são marcadas no gráfico e listadas nos pontos de interesse. A busca é feita só na parte visível, então mova o gráfico ou diminua o zoom se esperar mais."
+    },
+    {
+      "q": "Dá para desenhar círculos ou outras equações?",
+      "a": "Não diretamente, porque um círculo tem dois valores de y para um mesmo x. Desenhe-o em duas metades: √(9 − x^2) e −√(9 − x^2) juntas formam um círculo de raio 3."
+    },
+    {
+      "q": "Funciona sem internet?",
+      "a": "Sim, depois que você abrir a página uma vez. As funções digitadas ficam salvas neste navegador e não são enviadas a lugar nenhum."
+    }
+  ]
+}

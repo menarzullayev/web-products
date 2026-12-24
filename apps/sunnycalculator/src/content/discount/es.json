@@ -1,0 +1,77 @@
+{
+  "slug": "calculadora-de-descuentos",
+  "name": "Descuento",
+  "tag": "Precio rebajado, porcentaje y precio original",
+  "search": [
+    "rebajas",
+    "oferta",
+    "precio con descuento",
+    "cupón",
+    "compras",
+    "liquidación",
+    "cuánto ahorro"
+  ],
+  "title": "Calculadora de descuentos: precio final y porcentaje",
+  "description": "Calcular el precio con descuento, el porcentaje de rebaja entre dos precios o el precio antes del descuento. Admite un segundo descuento sobre el primero.",
+  "h1": "Calculadora de descuentos",
+  "lede": "Para saber cuánto cuesta de verdad un artículo rebajado y cuánto dinero se ahorra.",
+  "labels": {
+    "mode.price": "Precio final",
+    "mode.percent": "% de rebaja",
+    "mode.original": "Precio original",
+    "field.price": "Precio original",
+    "field.sale": "Precio rebajado",
+    "field.percent": "Descuento",
+    "field.extra": "Descuento extra",
+    "hint.extra": "Opcional. Se aplica sobre el precio ya rebajado.",
+    "out.final": "Precio final",
+    "out.save": "Ahorro",
+    "out.total": "Descuento total",
+    "out.off": "Descuento",
+    "out.original": "Precio sin descuento",
+    "cap.price": "{price} con un descuento del {percent} queda en {final}",
+    "cap.extra": "{price} con un descuento del {percent} y otro del {extra} queda en {final}",
+    "cap.percent": "Pasar de {price} a {sale} es un descuento del {off}",
+    "cap.original": "Si tras un descuento del {percent} se paga {sale}, el precio era {original}",
+    "step.price": "Restar al precio la parte del descuento.",
+    "step.first": "Aplicar el primer descuento.",
+    "step.second": "Aplicar el descuento extra al precio rebajado.",
+    "step.save": "Restar el precio rebajado al precio original.",
+    "step.off": "Dividir el ahorro entre el precio original y multiplicar por 100.",
+    "step.original": "Dividir el precio rebajado entre la proporción del precio que queda.",
+    "step.saved": "Restar el precio rebajado para obtener el ahorro.",
+    "err.higher": "El precio rebajado es mayor que el precio original.",
+    "err.full": "Con un 100% de descuento no se puede calcular el precio original."
+  },
+  "how": {
+    "text": [
+      "P es el precio antes de la rebaja, S es el precio que se paga, d es el descuento y e es un descuento extra. Si solo hay una rebaja, e se deja en cero.",
+      "Para leer una etiqueta al revés, se divide el ahorro P − S entre el precio anterior P. La base del porcentaje es siempre el precio anterior.",
+      "La tercera fórmula reconstruye el precio anterior a partir del precio rebajado. Sumar a S el mismo porcentaje de descuento da una cifra demasiado baja, porque ese porcentaje se calculó sobre P y no sobre S."
+    ]
+  },
+  "example": {
+    "text": [
+      "Unos zapatos cuestan {price} y tienen un descuento del {percent}.",
+      "El precio a pagar es {final}, con un ahorro de {save}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Un [[20]]% de descuento más un [[10]]% extra es lo mismo que un [[30]]%?",
+      "a": "No. El [[10]]% extra se calcula sobre el precio ya rebajado. Sobre [[100]], el primer descuento deja [[80]] y el segundo deja [[72]], es decir, un [[28]]% de descuento en total."
+    },
+    {
+      "q": "¿Importa el orden de dos descuentos en porcentaje?",
+      "a": "No, porque los dos factores se multiplican. Es distinto combinar una cantidad fija con un porcentaje: en ese caso el orden cambia el resultado."
+    },
+    {
+      "q": "¿Cómo se calcula el precio antes del descuento?",
+      "a": "Se divide el precio rebajado entre uno menos el descuento expresado en tanto por uno. Un precio de [[60]] tras un [[25]]% de descuento es [[60]] dividido entre [[0.75]], o sea, [[80]]."
+    },
+    {
+      "q": "¿El resultado incluye el impuesto sobre las ventas?",
+      "a": "No. El resultado es el precio con descuento tal como se ha introducido. Si los precios se muestran sin impuestos, hay que añadir el impuesto al precio rebajado."
+    }
+  ]
+}

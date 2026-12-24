@@ -1,0 +1,12 @@
+---
+import { SITE } from '../site.ts';
+/** The size is reserved in the HTML, so a late, missing or refused ad never moves the page. */
+const { slot, label } = Astro.props as { slot: string; label: string };
+const used = SITE.trackers.ads.some((n) => n.slots[slot]);
+---
+{used && (
+  <aside class="ad" data-ad-slot={slot} data-ad-label={label} aria-label={label}>
+    <span class="ad-label" aria-hidden="true">{label}</span>
+    <div class="ad-box"></div>
+  </aside>
+)}

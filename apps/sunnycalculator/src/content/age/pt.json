@@ -1,0 +1,61 @@
+{
+  "slug": "calculadora-de-idade",
+  "name": "Idade",
+  "tag": "Anos, meses, dias e próximo aniversário",
+  "search": [
+    "quantos anos tenho",
+    "aniversário",
+    "data de nascimento",
+    "anos completos",
+    "calcular anos",
+    "quantos dias vivi"
+  ],
+  "title": "Calculadora de idade: idade exata em anos, meses e dias",
+  "description": "Calcule a idade exata pela data de nascimento, hoje ou em qualquer outra data, com o total de meses, semanas e dias e quanto falta para o próximo aniversário.",
+  "h1": "Calculadora de idade",
+  "lede": "Digite uma data de nascimento para ver a idade hoje, ou mude a segunda data para ver a idade em outro dia.",
+  "labels": {
+    "field.birth": "Data de nascimento",
+    "field.on": "Idade nesta data",
+    "out.months": "Total de meses",
+    "out.weeks": "Total de semanas",
+    "out.days": "Total de dias",
+    "out.next": "Próximo aniversário",
+    "out.until": "Dias até o próximo aniversário",
+    "out.born": "Nasceu em",
+    "cap.age": "Em {on}, a idade de quem nasceu em {birth} é {result}",
+    "note.leapBirthday": "Este aniversário é 29 de fevereiro. Nos anos sem essa data, ele é contado em 1º de março.",
+    "err.order": "Esta data é anterior à data de nascimento."
+  },
+  "how": {
+    "text": [
+      "Na primeira fórmula, D₂ é a data em que a idade é medida e A(k) é a data k meses completos após o nascimento. A idade é de y anos, m meses e d dias. Contam-se os meses completos que couberem, sempre a partir do dia do mês em que você nasceu, e os dias que sobram formam d.",
+      "Quando um mês é curto demais para ter esse dia, usa-se o último dia dele. Quem nasceu em 31 de janeiro completa um mês no último dia de fevereiro. O aniversário de 29 de fevereiro é a exceção nas datas anuais: nos outros anos, cai em 1º de março.",
+      "Na segunda fórmula, n é o número total de dias entre as duas datas e w é o número de semanas completas neles. As datas são datas do calendário, então a hora do nascimento e o fuso horário não interferem."
+    ]
+  },
+  "example": {
+    "text": [
+      "Considere uma pessoa nascida em {birth} e calcule a idade em {on}.",
+      "A resposta é {result}. São {months} meses completos ou {days} dias, e o número de dias até o próximo aniversário ({next}) é {until}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Qual é a idade de quem nasceu em 29 de fevereiro num ano comum?",
+      "a": "Esta calculadora soma o ano em 1º de março. As leis variam entre os países, e alguns consideram 28 de fevereiro como a data legal, então consulte a regra local quando isso importar."
+    },
+    {
+      "q": "O dia do nascimento conta como um dia de vida?",
+      "a": "Não. O total é o número de noites entre as duas datas, portanto é 0 no dia do nascimento e 1 no dia seguinte."
+    },
+    {
+      "q": "Por que duas idades com o mesmo número de meses podem ter dias diferentes?",
+      "a": "Os meses têm de [[28]] a [[31]] dias. O total de dias é exato, enquanto anos e meses descrevem posições no calendário."
+    },
+    {
+      "q": "Posso calcular a idade em uma data passada ou futura?",
+      "a": "Sim. Mude a segunda data. Pode ser o dia de uma prova, de uma viagem ou da aposentadoria, desde que não seja anterior à data de nascimento."
+    }
+  ]
+}

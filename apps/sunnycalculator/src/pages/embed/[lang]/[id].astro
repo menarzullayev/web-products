@@ -1,0 +1,20 @@
+---
+import { LANGS } from '@wp/ui/settings.ts';
+import Island from '../../../components/Island.astro';
+import { contentOf, uiText } from '../../../content.ts';
+import Layout from '../../../layouts/Layout.astro';
+import { CALCULATORS } from '../../../manifest.ts';
+import { pathOf, SITE } from '../../../site.ts';
+export const getStaticPaths = () => LANGS.flatMap((lang) => CALCULATORS.map(({ id, category }) => ({ params: { lang, id }, props: { category } })));
+const { lang, id } = Astro.params;
+const { category } = Astro.props;
+const c = contentOf(id, lang);
+const t = uiText(lang);
+---
+<Layout lang={lang} page={id} title={c.title} description={c.h1} embed>
+  <h1>{c.h1}</h1>
+  <Island id={id} lang={lang} embed />
+  {category === 'health' && <p class="note">{t.healthNote}</p>}
+  {category === 'finance' && <p class="note">{t.financeNote}</p>}
+  <p class="embed-credit"><a href={SITE.url + pathOf(id, lang)} target="_blank" rel="nofollow noopener">{SITE.name}</a></p>
+</Layout>

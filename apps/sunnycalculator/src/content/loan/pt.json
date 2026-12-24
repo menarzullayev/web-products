@@ -1,0 +1,76 @@
+{
+  "slug": "calculadora-de-emprestimo",
+  "name": "Empréstimo",
+  "tag": "Parcela mensal e tabela de pagamentos",
+  "search": [
+    "empréstimo pessoal",
+    "crédito",
+    "financiar carro",
+    "parcela mensal",
+    "prestação",
+    "amortização",
+    "tabela price"
+  ],
+  "title": "Calculadora de empréstimo: parcela mensal e juros totais",
+  "description": "Calcule a parcela mensal de um empréstimo com taxa fixa, o total de juros e a tabela completa de amortização, mês a mês.",
+  "h1": "Calculadora de empréstimo",
+  "lede": "Informe o valor emprestado, a taxa anual e o prazo para ver quanto você paga por mês e quanto o empréstimo custa no final.",
+  "labels": {
+    "field.amount": "Valor do empréstimo",
+    "field.rate": "Taxa de juros anual",
+    "field.years": "Prazo",
+    "out.payment": "Parcela mensal",
+    "out.totalInterest": "Total de juros",
+    "out.totalPaid": "Total pago",
+    "out.lastPayment": "Última parcela",
+    "out.count": "Número de parcelas",
+    "cap.payment": "Valor emprestado: {amount}; taxa: {rate}; parcelas mensais: {count}",
+    "step.rate": "Transforme a porcentagem anual em uma taxa mensal.",
+    "step.payment": "Coloque o valor, a taxa mensal e o número de meses na fórmula da parcela.",
+    "step.zero": "Sem juros, o valor é dividido igualmente pelos meses.",
+    "col.n": "Mês",
+    "col.payment": "Parcela",
+    "col.principal": "Amortização",
+    "col.interest": "Juros",
+    "col.balance": "Saldo",
+    "axis.year": "Ano",
+    "ser.balance": "Saldo devedor",
+    "ser.interest": "Juros pagos até o momento",
+    "err.term": "O prazo deve ser um número inteiro de meses, de 1 a 600."
+  },
+  "how": {
+    "text": [
+      "Um empréstimo com taxa fixa é pago em parcelas mensais iguais (a chamada Tabela Price). R é a taxa anual em porcentagem e r é a taxa de um mês. P é o valor emprestado, n é o número de meses e M é a parcela mensal.",
+      "Todo mês, os juros I são cobrados sobre o saldo devedor B, e o restante da parcela reduz esse saldo. Por isso, as primeiras parcelas são formadas principalmente por juros, e as últimas, principalmente por amortização. Com taxa zero, a parcela é P dividido por n.",
+      "A tabela é calculada em centésimos da moeda, por isso a última parcela pode variar um pouco para que o saldo termine exatamente em zero. Aqui os juros são capitalizados mensalmente. Algumas instituições e alguns países, como o Canadá no financiamento imobiliário, usam outras regras."
+    ]
+  },
+  "example": {
+    "text": [
+      "Você pega {amount} emprestado a uma taxa de {rate} ao ano. Prazo em anos: {years}.",
+      "A parcela mensal é de {payment}. Número de parcelas: {count}. No fim, o total pago é de {totalPaid}, dos quais {totalInterest} são juros."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Quanto custa um prazo mais longo?",
+      "a": "Ele reduz a parcela mensal e aumenta o total de juros. Em um empréstimo de [[$20000]] a [[7.5]]%, o prazo de três anos dá cerca de [[$622]] por mês e [[$2397]] de juros; o de cinco anos, cerca de [[$401]] por mês e [[$4046]] de juros."
+    },
+    {
+      "q": "A taxa anual informada aqui é o mesmo que o CET?",
+      "a": "Nem sempre. O CET (Custo Efetivo Total) geralmente inclui tarifas além dos juros, por isso costuma ser maior que a taxa de juros pura. Informe a taxa de juros pura para chegar à parcela da instituição e compare as propostas pelo CET."
+    },
+    {
+      "q": "Por que o saldo devedor cai tão devagar no começo?",
+      "a": "Os juros são cobrados sobre o que você ainda deve, e esse valor é maior no início. À medida que o saldo diminui, uma parte maior de cada parcela vai para a amortização."
+    },
+    {
+      "q": "Fazer pagamentos extras economiza dinheiro?",
+      "a": "Geralmente sim, porque os juros seguintes são cobrados sobre um saldo menor. Antes, verifique se a instituição cobra alguma tarifa por pagamento antecipado. Esta tabela considera apenas as parcelas regulares."
+    },
+    {
+      "q": "Por que o valor do meu banco pode ser um pouco diferente?",
+      "a": "As instituições podem contar os juros por dia, arredondar de outra forma ou incluir tarifas e seguros na parcela. O contrato que você assina informa os valores que valem."
+    }
+  ]
+}

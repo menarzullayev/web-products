@@ -1,0 +1,95 @@
+{
+  "slug": "foiz-kalkulyatori",
+  "name": "Foiz",
+  "tag": "Ulush, oʻzgarish, qoʻshish va ayirish",
+  "search": [
+    "protsent",
+    "foiz hisoblash",
+    "foizni topish",
+    "foiz qoʻshish",
+    "foiz ayirish",
+    "oʻsish foizi",
+    "proporsiya"
+  ],
+  "title": "Foiz kalkulyatori: sonning foizini topish",
+  "description": "Sonning foizini, bir son boshqasining necha foizi ekanini, qismdan butunni yoki foiz oʻzgarishini hisoblang. Har bir javobning yechimi koʻrsatiladi.",
+  "h1": "Foiz kalkulyatori",
+  "lede": "Kerakli savolni tanlang, ikkita son kiriting: javob yozishingiz bilan chiqadi.",
+  "labels": {
+    "mode.of": "Y ning X% i",
+    "mode.is": "X soni Y ning necha % i",
+    "mode.whole": "X nimaning Y% i",
+    "mode.change": "% oʻzgarish",
+    "mode.adjust": "Y ± X%",
+    "say.of": "{num} sonining {pct} % i qancha?",
+    "say.is": "{part} soni {whole} ning necha % i?",
+    "say.whole": "{part} qaysi sonning {pct} % i?",
+    "say.change": "{from} dan {to} ga oʻzgarish necha %?",
+    "field.pct": "Foiz",
+    "field.num": "Son",
+    "field.part": "Qism (X)",
+    "field.whole": "Butun (Y)",
+    "field.from": "Eski qiymat",
+    "field.to": "Yangi qiymat",
+    "out.diff": "Farq",
+    "out.up": "Oshirilganda",
+    "out.down": "Kamaytirilganda",
+    "out.part": "Foizning oʻzi",
+    "cap.of": "{num} sonining {pct} i: {result}",
+    "cap.is": "{part} soni {whole} ning {result} i",
+    "cap.whole": "{part} soni {result} ning {pct} i",
+    "cap.change": "{from} dan {to} ga oʻzgarish: {result}",
+    "cap.adjust": "{num} ga {pct} qoʻshilsa {up}, {pct} ayirilsa {down}",
+    "step.of": "Sonni foizga koʻpaytirib, 100 ga boʻling.",
+    "step.is": "Qismni butunga boʻlib, 100 ga koʻpaytiring.",
+    "step.whole": "Qismni foizga boʻlib, 100 ga koʻpaytiring.",
+    "step.diff": "Yangi qiymatdan eskisini ayiring.",
+    "step.change": "Farqni eski qiymatga boʻlib, 100 ga koʻpaytiring.",
+    "step.up": "Natijani songa qoʻshing.",
+    "step.down": "Yoki sondan ayiring.",
+    "err.fromZero": "0 dan oʻzgarish aniqlanmagan: 0 ga boʻlib boʻlmaydi.",
+    "note.negativeBase": "Eski qiymat manfiy, shuning uchun farq uning moduliga boʻlinadi. Shunda plyus belgisi doim oʻsishni bildiradi."
+  },
+  "how": {
+    "text": [
+      "Foiz sonning yuzdan bir ulushini bildiradi. Ulushni topish uchun foizni 100 ga boʻlib, butun songa koʻpaytiramiz. Bu birinchi formula: X foiz, Y esa son.",
+      "Ikkinchi formula teskari yoʻldan boradi: X qismi butun Y ning yuzdan nechta ulushi ekanini koʻrsatadi. Uchinchisi X qismi butunning p foizi ekani maʼlum boʻlganda butun Y ni topadi.",
+      "Toʻrtinchi formula yangi B qiymatni eski A qiymat bilan solishtiradi. Asos doim eski qiymat boʻladi. A manfiy boʻlsa, uning moduli olinadi, shunda oʻsish musbat boʻlib qoladi."
+    ]
+  },
+  "example": {
+    "text": [
+      "Kurtka {num} turadi, doʻkon {pct} chegirma beradi. Qancha tejaysiz?",
+      "{num} ni {pct} ga koʻpaytirib, [[100]] ga boʻlamiz. Tejalgan summa: {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Nega [[50]]% pasayish [[50]]% oʻsish bilan qoplanmaydi?",
+      "a": "Chunki asos oʻzgaradi. [[200]] soni [[50]]% kamaysa [[100]] boʻladi, [[100]] esa [[50]]% oshsa atigi [[150]] boʻladi. [[200]] ga qaytish uchun [[100]]% oʻsish kerak."
+    },
+    {
+      "q": "Foiz va foiz punkti nimasi bilan farq qiladi?",
+      "a": "Foiz punkti ikki foizning oddiy ayirmasidir. Stavka [[4]]% dan [[5]]% ga chiqsa, u [[1]] foiz punktiga, lekin avvalgi qiymatiga nisbatan [[25]]% ga oshadi."
+    },
+    {
+      "q": "Foiz [[100]] dan katta boʻlishi mumkinmi?",
+      "a": "Ha, qism butundan katta boʻlsa. [[150]] soni [[50]] ning [[300]]% i. Ammo noldan yuqori qoladigan qiymat [[100]]% dan koʻp kamaya olmaydi."
+    },
+    {
+      "q": "Foizni xayolda qanday hisoblash mumkin?",
+      "a": "[[10]]% dan boshlang: vergulni bir xona chapga suring. Uning yarmi [[5]]%, oʻndan biri esa [[1]]%. Boʻlaklarni qoʻshing: [[80]] ning [[15]]% i [[8]] va [[4]], yaʼni [[12]]."
+    }
+  ],
+  "local": {
+    "h": "Foiz kundalik hayotda",
+    "text": [
+      "Foiz yuzdan bir ulush degani. [[1]]% ni topish uchun sonni [[100]] ga boʻling, keyin kerakli foizga koʻpaytiring. Shu bitta amal bozordagi chegirmani ham, oylikdan ushlanadigan soliqni ham, bankdagi omonatni ham hisoblaydi.",
+      "Chegirma. Dilnoza Chorsudagi doʻkonda [[480000]] soʻmlik palto koʻrdi, unga [[15]]% chegirma bor. [[480000]] ning [[1]]% i [[4800]] soʻm, [[15]]% i esa [[72000]] soʻm. Palto [[408000]] soʻmga tushadi.",
+      "Oylik. Jasurning hisoblangan oyligi [[6000000]] soʻm va undan [[12]]% ushlab qolinadi. Ushlanma [[720000]] soʻm, qoʻliga [[5280000]] soʻm tegadi. Teskarisini ham topish mumkin: qoʻlga tekkan [[5280000]] soʻm oylikning [[88]]% i, demak hisoblangan oylik [[5280000]] ÷ [[88]] × [[100]] = [[6000000]] soʻm.",
+      "Narx oshishi. Bir kilogramm goʻsht [[90000]] soʻmdan [[108000]] soʻmga chiqdi. Farq [[18000]] soʻm, uni eski narxga boʻlamiz: [[18000]] ÷ [[90000]] × [[100]] = [[20]]%. Farq har doim eski narxga boʻlinadi, yangisiga emas.",
+      "Ulush. Maktabdagi [[25]] oʻquvchidan [[9]] nafari olimpiadada qatnashdi. [[9]] ÷ [[25]] × [[100]] = [[36]]%.",
+      "Koʻp uchraydigan xato: ketma-ket ikki foizni qoʻshib yuborish. Narx avval [[10]]%, keyin yana [[10]]% oshsa, jami oʻsish [[20]]% emas, [[21]]% boʻladi, chunki ikkinchi foiz oshgan narxdan olinadi."
+    ]
+  }
+}

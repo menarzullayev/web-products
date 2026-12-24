@@ -1,0 +1,84 @@
+{
+  "slug": "calculadora-de-porcentajes",
+  "name": "Porcentaje",
+  "tag": "Proporción, variación, sumar o restar",
+  "search": [
+    "por ciento",
+    "variación porcentual",
+    "aumento",
+    "disminución",
+    "% de un número",
+    "proporción",
+    "sacar porcentaje"
+  ],
+  "title": "Calculadora de porcentajes: cuánto es el X% de un número",
+  "description": "Calcular el porcentaje de un número, qué porcentaje es un número de otro, el total a partir de una parte o la variación porcentual, con el procedimiento.",
+  "h1": "Calculadora de porcentajes",
+  "lede": "Basta con elegir la pregunta y escribir dos números: la respuesta aparece al momento.",
+  "labels": {
+    "mode.of": "X% de Y",
+    "mode.is": "X como % de Y",
+    "mode.whole": "X es Y% de qué",
+    "mode.change": "Variación %",
+    "mode.adjust": "Y ± X%",
+    "say.of": "¿Cuánto es el {pct} % de {num}?",
+    "say.is": "¿Qué % de {whole} es {part}?",
+    "say.whole": "¿De qué número es {part} el {pct} %?",
+    "say.change": "¿Cuál es la variación en % de {from} a {to}?",
+    "field.pct": "Porcentaje",
+    "field.num": "Número",
+    "field.part": "Parte (X)",
+    "field.whole": "Total (Y)",
+    "field.from": "Inicial",
+    "field.to": "Final",
+    "out.diff": "Diferencia",
+    "out.up": "Con aumento",
+    "out.down": "Con descuento",
+    "out.part": "El porcentaje en sí",
+    "cap.of": "El {pct} de {num} es {result}",
+    "cap.is": "{part} es el {result} de {whole}",
+    "cap.whole": "{part} es el {pct} de {result}",
+    "cap.change": "La variación de {from} a {to} es {result}",
+    "cap.adjust": "{num} más el {pct} es {up}; menos el {pct} es {down}",
+    "step.of": "Multiplicar el número por el porcentaje y dividir entre 100.",
+    "step.is": "Dividir la parte entre el total y multiplicar por 100.",
+    "step.whole": "Dividir la parte entre el porcentaje y multiplicar por 100.",
+    "step.diff": "Restar el valor inicial del valor final.",
+    "step.change": "Dividir la diferencia entre el valor inicial y multiplicar por 100.",
+    "step.up": "Sumar el resultado al número.",
+    "step.down": "O restarlo del número.",
+    "err.fromZero": "La variación desde 0 no está definida: no se puede dividir entre 0.",
+    "note.negativeBase": "El valor inicial es negativo, por lo que la diferencia se divide entre su valor absoluto. Así, el signo más siempre indica un aumento."
+  },
+  "how": {
+    "text": [
+      "Un porcentaje es una cantidad de centésimas. Para calcular una parte, se convierte el porcentaje en una fracción de 100 y se multiplica por el total: esa es la primera fórmula, donde X es el porcentaje e Y es el número.",
+      "La segunda fórmula hace el camino inverso. Indica cuántas centésimas del total Y representa la parte X. La tercera halla el total Y cuando se sabe que la parte X es el p por ciento de él.",
+      "La cuarta fórmula compara un valor nuevo B con un valor anterior A. La base es siempre el valor anterior. Cuando A es negativo, se usa su valor absoluto, de modo que un aumento sigue siendo positivo."
+    ]
+  },
+  "example": {
+    "text": [
+      "Una chaqueta cuesta {num} y la tienda ofrece un descuento del {pct}. ¿Cuánto se ahorra?",
+      "Se multiplica {num} por {pct} y se divide entre [[100]]. El ahorro es de {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Por qué una bajada del [[50]]% no se compensa con una subida del [[50]]%?",
+      "a": "Porque la base cambia. Si [[200]] baja un [[50]]%, queda en [[100]], y si [[100]] sube un [[50]]%, llega solo a [[150]]. Para volver a [[200]] hace falta una subida del [[100]]%."
+    },
+    {
+      "q": "¿Qué diferencia hay entre porcentaje y puntos porcentuales?",
+      "a": "Los puntos porcentuales son la resta simple de dos porcentajes. Si una tasa pasa del [[4]]% al [[5]]%, sube [[1]] punto porcentual, pero un [[25]]% respecto a su valor anterior."
+    },
+    {
+      "q": "¿Puede un porcentaje ser mayor que [[100]]?",
+      "a": "Sí, cuando la parte es mayor que el total. [[150]] es el [[300]]% de [[50]]. En cambio, una bajada no puede superar el [[100]]% en un valor que se mantiene por encima de cero."
+    },
+    {
+      "q": "¿Cómo se calcula un porcentaje mentalmente?",
+      "a": "Se empieza por el [[10]]%: se mueve la coma decimal un lugar a la izquierda. La mitad de eso es el [[5]]%, y la décima parte es el [[1]]%. Luego se suman las partes: el [[15]]% de [[80]] es [[8]] más [[4]], es decir, [[12]]."
+    }
+  ]
+}

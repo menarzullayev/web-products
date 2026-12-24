@@ -1,0 +1,65 @@
+{
+  "source": {
+    "name": "OpenStax: Contemporary Mathematics, 6.2 Discounts, Markups, and Sales Tax",
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "price",
+        "price": "80",
+        "percent": "25"
+      },
+      "expect": {
+        "final": "60.00",
+        "save": "20.00"
+      }
+    },
+    {
+      "raw": {
+        "mode": "price",
+        "price": "200",
+        "percent": "30",
+        "extra": "10"
+      },
+      "expect": {
+        "final": "126.00",
+        "total": "37.00"
+      }
+    },
+    {
+      "raw": {
+        "mode": "price",
+        "price": "49.99",
+        "percent": "100"
+      },
+      "expect": {
+        "final": "0.00",
+        "save": "49.99"
+      }
+    },
+    {
+      "raw": {
+        "mode": "percent",
+        "price": "80",
+        "sale": "60"
+      },
+      "expect": {
+        "off": "25.00",
+        "save": "20.00"
+      }
+    },
+    {
+      "raw": {
+        "mode": "original",
+        "sale": "45",
+        "percent": "25"
+      },
+      "expect": {
+        "original": "60.00",
+        "save": "15.00"
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "grade-calculator",
+  "name": "Grade",
+  "tag": "Course average and final exam score",
+  "search": [
+    "marks",
+    "final exam",
+    "school",
+    "weighted average",
+    "test score"
+  ],
+  "title": "Grade Calculator: Weighted Average and Final Exam Score",
+  "description": "Find your course grade from weighted scores, or the score you need on the final exam to reach the grade you want. The working is shown.",
+  "h1": "Grade Calculator",
+  "lede": "Average your marked work by weight, or find out what the final exam has to bring.",
+  "labels": {
+    "mode.weighted": "Weighted grade",
+    "mode.final": "Final exam",
+    "field.name": "Task (optional)",
+    "field.score": "Score",
+    "field.weight": "Weight",
+    "field.current": "Current grade",
+    "field.wanted": "Grade you want",
+    "field.finalWeight": "Weight of the final exam",
+    "out.average": "Weighted average",
+    "out.totalWeight": "Total weight",
+    "out.needed": "Score needed on the final",
+    "band.below50": "Less than half",
+    "band.from50": "Half or more",
+    "band.from70": "Strong",
+    "band.from85": "Very strong",
+    "cap.weighted": "Your weighted average is {average} from a total weight of {totalWeight}",
+    "cap.final": "To finish with {wanted} you need {needed} on the final",
+    "step.products": "Multiply each score by its weight and add the products.",
+    "step.divide": "Divide that sum by the total weight.",
+    "step.final": "Take the part your current grade already provides away from the goal, then divide by the weight of the exam.",
+    "err.divzero": "The weights add up to 0, so there is nothing to average.",
+    "note.weightsNot100": "The weights do not add up to 100%. The average is over the work listed only.",
+    "note.over100": "The score needed is above 100%. Without extra credit this goal cannot be reached.",
+    "note.alreadySafe": "You reach this goal even with 0 on the final exam.",
+    "note.scale": "A general guide in percent. Pass marks and letter grades differ between schools."
+  },
+  "how": {
+    "tex": [
+      "A = \\frac{\\sum s_i w_i}{\\sum w_i}",
+      "x = \\frac{T - C (1 - w)}{w}"
+    ],
+    "text": [
+      "In the first formula each score s is multiplied by its weight w, and A is the sum of those products divided by the sum of the weights. Dividing by the total means the weights can be percentages, points or any other measure.",
+      "In the second formula C is the grade you have now, T is the grade you want, w is the share of the final exam written as a fraction, and x is the score the exam has to give."
+    ]
+  },
+  "example": {
+    "text": [
+      "Homework scored [[88]]% and counts [[30]]%, the midterm scored [[76]]% and counts [[30]]%, and a project scored [[92]]% and counts [[40]]%.",
+      "The products of score and weight are added and divided by the total weight of {totalWeight}. The course grade is {average}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "What do I need on the final to get [[90]]% if I have [[88]]% and it counts [[20]]%?",
+      "a": "The work already done gives [[88]] × [[0.8]] = [[70.4]] points. The goal is [[90]], so the exam must add [[19.6]] points, and [[19.6]] ÷ [[0.2]] = [[98]]%."
+    },
+    {
+      "q": "How is a weighted average different from a plain average?",
+      "a": "A plain average treats every score the same. A weighted average lets an exam count more than a quiz. With equal weights the two give the same number."
+    },
+    {
+      "q": "What if part of the course has not been marked yet?",
+      "a": "List only the marked work. The result is then your grade so far, which you can use as the current grade in the final exam mode."
+    },
+    {
+      "q": "Can I enter points instead of percentages?",
+      "a": "Turn each score into a percentage first by dividing the points earned by the points possible. The points possible can then serve as the weight."
+    }
+  ]
+}

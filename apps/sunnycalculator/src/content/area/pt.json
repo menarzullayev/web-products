@@ -1,0 +1,95 @@
+{
+  "slug": "calculadora-de-area",
+  "name": "Área",
+  "tag": "Retângulo, círculo e outras figuras",
+  "search": [
+    "metros quadrados",
+    "m2",
+    "metragem",
+    "área do círculo",
+    "tamanho do cômodo",
+    "superfície",
+    "pés quadrados"
+  ],
+  "title": "Calculadora de área: retângulo, círculo, triângulo e mais",
+  "description": "Calcule a área de retângulo, quadrado, triângulo, círculo, elipse, trapézio, paralelogramo ou setor, em unidades métricas ou imperiais, com a fórmula usada.",
+  "h1": "Calculadora de área",
+  "lede": "Selecione uma figura, digite as medidas e veja a área em metros quadrados ou pés quadrados.",
+  "labels": {
+    "field.shape": "Figura",
+    "opt.shape.rectangle": "Retângulo",
+    "opt.shape.square": "Quadrado",
+    "opt.shape.triangle": "Triângulo",
+    "opt.shape.circle": "Círculo",
+    "opt.shape.ellipse": "Elipse",
+    "opt.shape.trapezoid": "Trapézio",
+    "opt.shape.parallelogram": "Paralelogramo",
+    "opt.shape.sector": "Setor circular",
+    "field.length": "Comprimento",
+    "field.width": "Largura",
+    "field.side": "Lado",
+    "field.base": "Base",
+    "field.baseA": "Primeiro lado paralelo",
+    "field.baseB": "Segundo lado paralelo",
+    "field.height": "Altura",
+    "field.radius": "Raio",
+    "field.angle": "Ângulo central",
+    "field.axisA": "Semieixo maior",
+    "field.axisB": "Semieixo menor",
+    "out.area": "Área",
+    "out.perimeter": "Perímetro",
+    "out.circumference": "Circunferência",
+    "out.arc": "Comprimento do arco",
+    "cap.rectangle": "Um retângulo de {length} por {width} tem área de {area}",
+    "cap.square": "Um quadrado de lado {side} tem área de {area}",
+    "cap.triangle": "Um triângulo de base {base} e altura {height} tem área de {area}",
+    "cap.circle": "Um círculo de raio {radius} tem área de {area}",
+    "cap.ellipse": "Uma elipse de semieixos {axisA} e {axisB} tem área de {area}",
+    "cap.trapezoid": "O trapézio tem área de {area}",
+    "cap.parallelogram": "Um paralelogramo de base {base} e altura {height} tem área de {area}",
+    "cap.sector": "Um setor de {angle} e raio {radius} tem área de {area}",
+    "step.rectangle": "Multiplique o comprimento pela largura.",
+    "step.rectanglePerimeter": "Para o perímetro, dobre a soma do comprimento com a largura.",
+    "step.square": "Multiplique o lado por ele mesmo.",
+    "step.squarePerimeter": "Um quadrado tem quatro lados iguais.",
+    "step.triangle": "Calcule a metade da base vezes a altura.",
+    "step.circle": "Multiplique π pelo raio ao quadrado.",
+    "step.circumference": "A circunferência é duas vezes π vezes o raio.",
+    "step.ellipse": "Multiplique π pelos dois semieixos.",
+    "step.trapezoid": "Faça a média dos dois lados paralelos e multiplique pela altura.",
+    "step.parallelogram": "Multiplique a base pela altura perpendicular.",
+    "step.sector": "Calcule a fração do círculo completo que o ângulo representa.",
+    "step.arc": "A mesma fração da circunferência é o comprimento do arco."
+  },
+  "how": {
+    "text": [
+      "A é a área. Um retângulo tem comprimento l e largura w, e um quadrado tem lado a.",
+      "Para o triângulo e o paralelogramo, b é a base e h é a altura medida em ângulo reto com ela. O trapézio tem lados paralelos a e c.",
+      "O círculo tem raio r. A elipse tem semieixos p e q, que são a metade da sua maior e da sua menor largura. O setor é uma fatia de círculo com ângulo central θ em graus."
+    ]
+  },
+  "example": {
+    "text": [
+      "Um cômodo mede {length} de comprimento e {width} de largura. Quanto piso é necessário?",
+      "Multiplique {length} por {width} para obter {area}. O rodapé nas quatro paredes, sem descontar a porta, mede {perimeter}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Quantos pés quadrados há em um metro quadrado?",
+      "a": "Um metro quadrado tem cerca de [[10.764]] pés quadrados. Um pé mede exatamente [[0.3048]] metro, e o fator para áreas é esse número ao quadrado."
+    },
+    {
+      "q": "Como medir um cômodo em formato de L?",
+      "a": "Divida-o em dois retângulos, calcule cada um e some os resultados. Confira se as duas partes não se sobrepõem."
+    },
+    {
+      "q": "Dobrar os lados dobra a área?",
+      "a": "Não, a área fica quatro vezes maior, porque as duas dimensões crescem. O mesmo vale para o raio de um círculo."
+    },
+    {
+      "q": "Só sei o diâmetro do círculo. O que eu digito?",
+      "a": "Divida o diâmetro por dois e digite o resultado como raio. Uma mesa com [[1.2]] metro de diâmetro tem raio de [[0.6]] metro."
+    }
+  ]
+}

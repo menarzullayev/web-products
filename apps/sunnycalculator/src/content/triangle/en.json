@@ -1,0 +1,93 @@
+{
+  "slug": "triangle-calculator",
+  "name": "Triangle",
+  "tag": "Area, sides and angles",
+  "search": [
+    "hypotenuse",
+    "pythagoras",
+    "sides",
+    "angles",
+    "right triangle"
+  ],
+  "title": "Triangle Calculator: Area, Sides and Angles",
+  "description": "Solve a triangle from three sides, two sides and an angle, two angles and a side, or two legs. Get the area, the missing sides, all angles and the perimeter.",
+  "h1": "Triangle Calculator",
+  "lede": "Choose what you already know about the triangle. The rest of its sides and angles follows from that.",
+  "labels": {
+    "mode.sss": "3 sides",
+    "mode.sas": "2 sides + angle",
+    "mode.asa": "2 angles + side",
+    "mode.right": "Right triangle",
+    "field.a": "Side a",
+    "field.b": "Side b",
+    "field.c": "Side c",
+    "field.angleC": "Angle C, between a and b",
+    "field.angleA": "Angle A, at one end of c",
+    "field.angleB": "Angle B, at the other end of c",
+    "field.legA": "Leg a",
+    "field.legB": "Leg b",
+    "out.area": "Area",
+    "out.sideA": "Side a",
+    "out.sideB": "Side b",
+    "out.sideC": "Side c",
+    "out.alpha": "Angle A (degrees)",
+    "out.beta": "Angle B (degrees)",
+    "out.gamma": "Angle C (degrees)",
+    "out.perimeter": "Perimeter",
+    "cap.area": "The triangle covers {area} square units and its perimeter is {perimeter}",
+    "step.semi": "Add the three sides and halve the sum to get the semi-perimeter.",
+    "step.heron": "Put the semi-perimeter and the sides into Heron's formula.",
+    "step.cosA": "Use the law of cosines to find angle A.",
+    "step.cosB": "Use the law of cosines again for angle B.",
+    "step.rest": "The angles of a triangle add up to 180°, which gives the remaining one.",
+    "step.thirdSide": "The law of cosines gives the side opposite the known angle.",
+    "step.sasArea": "Take half the product of two sides and the sine of the angle between them.",
+    "step.sineA": "The law of sines gives side a.",
+    "step.sineB": "The law of sines also gives side b.",
+    "step.hypotenuse": "Find the hypotenuse with the Pythagorean theorem.",
+    "step.legs": "The legs are base and height, so the area is half their product.",
+    "step.tanA": "Angle A is the inverse tangent of the opposite leg over the adjacent leg.",
+    "step.acute": "The two acute angles of a right triangle add up to 90°.",
+    "err.triangle": "These sides cannot form a triangle: the longest one must be shorter than the other two together.",
+    "err.angles": "Angles must be greater than 0 and the triangle's angles must total exactly 180°, so the ones you enter must stay below that.",
+    "note.rightTriangle": "One angle is 90°, so this is a right triangle."
+  },
+  "how": {
+    "tex": [
+      "s = \\frac{a+b+c}{2}, \\quad K = \\sqrt{s(s-a)(s-b)(s-c)}",
+      "K = \\tfrac{1}{2} a b \\sin C",
+      "c^2 = a^2 + b^2 - 2ab\\cos C",
+      "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}"
+    ],
+    "text": [
+      "The sides are a, b and c, and each angle A, B or C sits opposite the side with the same letter. K is the area and s is half the perimeter.",
+      "With three sides, Heron's formula gives the area without any angle. With two sides and the angle C between them, the sine formula is shorter.",
+      "The law of cosines links three sides to one angle, so it can find either a side or an angle. The law of sines is used when two angles and a side are known.",
+      "Lengths carry no unit here. If the sides are in metres, the area is in square metres."
+    ]
+  },
+  "example": {
+    "text": [
+      "A triangular garden bed has sides of {a}, {b} and {c}.",
+      "Half the perimeter is [[12]], so the area is the square root of [[12]] × [[5]] × [[4]] × [[3]], which is {area} square units. The angles are {alpha}°, {beta}° and {gamma}°."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Which three lengths can make a triangle?",
+      "a": "Each side must be shorter than the other two added together. Lengths [[2]], [[3]] and [[4]] work, while [[2]], [[3]] and [[5]] only lie flat on one line."
+    },
+    {
+      "q": "How do I find the area if I know the base and the height?",
+      "a": "Multiply the base by the height and halve the result. The height is measured at a right angle to the base, not along a slanted side."
+    },
+    {
+      "q": "Why are three angles not enough to solve a triangle?",
+      "a": "Angles fix the shape but not the size. A small and a large triangle can have the same three angles, so at least one side is needed."
+    },
+    {
+      "q": "What makes a 3-4-5 triangle useful?",
+      "a": "Because [[9]] plus [[16]] equals [[25]], its angle opposite the side of [[5]] is exactly [[90]]°. Builders measure 3, 4 and 5 units to check that a corner is square."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "calculadora-de-proporciones",
+  "name": "Proporciones",
+  "tag": "Regla de tres, simplificar y repartir",
+  "search": [
+    "proporción",
+    "regla de tres",
+    "escala",
+    "simplificar razón",
+    "relación entre números",
+    "proporcionalidad"
+  ],
+  "title": "Calculadora de proporciones y regla de tres",
+  "description": "Hallar el número que falta en una proporción, simplificar una razón a los menores números enteros o repartir una cantidad en dos partes según una razón dada.",
+  "h1": "Calculadora de proporciones",
+  "lede": "Se puede elegir entre completar una proporción, simplificar una razón o repartir una cantidad.",
+  "labels": {
+    "mode.solve": "Hallar x",
+    "mode.simplify": "Simplificar",
+    "mode.split": "Repartir",
+    "field.a": "A",
+    "field.b": "B",
+    "field.c": "C",
+    "field.amount": "Cantidad a repartir",
+    "out.x": "x",
+    "out.quotient": "A dividido entre B",
+    "out.first": "Parte de A",
+    "out.second": "Parte de B",
+    "cap.solve": "{a} : {b} = {c} : {x}",
+    "cap.simplify": "{a} : {b} simplificado es {result}",
+    "cap.split": "Reparto de {amount} en razón {a} : {b}: {first} y {second}",
+    "step.solve": "Multiplicar B por C y dividir entre A.",
+    "step.scale": "Multiplicar ambos lados por la misma potencia de diez para eliminar los decimales.",
+    "step.gcd": "Dividir ambos lados entre su máximo común divisor, {gcd}.",
+    "step.lowest": "Los dos números no tienen ningún divisor común mayor que 1, así que la razón ya es irreducible.",
+    "step.first": "De cada A + B partes de la cantidad, tomar A.",
+    "step.second": "El resto corresponde a B.",
+    "err.zeroFirst": "A no puede ser 0 para calcular x.",
+    "err.bothZero": "A y B no pueden ser 0 a la vez.",
+    "err.places": "Usar como máximo 15 decimales."
+  },
+  "how": {
+    "text": [
+      "A y B son los dos términos de la razón. En una proporción, C corresponde a A, y x es el número que corresponde a B.",
+      "Para simplificar una razón, se dividen ambos términos entre g, su máximo común divisor. Los términos decimales se multiplican antes por una potencia de diez.",
+      "Para repartir un total T, se cuentan A + B partes iguales. La primera porción P, con índice A, recibe A de ellas y la segunda recibe el resto."
+    ]
+  },
+  "example": {
+    "text": [
+      "Una mezcla de pintura lleva azul y blanco en la razón {a} : {b}. Cantidad disponible de azul, en litros: {c}. ¿Cuánto blanco hay que añadir?",
+      "Se multiplica {b} por {c} y se divide entre {a}. Litros de blanco necesarios: {x}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre una razón y una fracción?",
+      "a": "Una razón de 1 : 3 compara una parte con otras tres. Respecto al total, la primera parte es entonces 1/4, no 1/3."
+    },
+    {
+      "q": "¿Importa el orden en una razón?",
+      "a": "Sí. Una razón de 2 : 5 entre harina y agua describe una mezcla distinta de 5 : 2."
+    },
+    {
+      "q": "¿Los términos de una razón pueden ser decimales?",
+      "a": "Sí. Una razón no cambia cuando ambos términos se multiplican por el mismo número, así que [[1.5]] : 2 es lo mismo que 3 : 4."
+    },
+    {
+      "q": "¿Cómo se comprueba que dos razones son iguales?",
+      "a": "Multiplicando en cruz. Las razones 4 : 6 y 10 : 15 son iguales porque 4 por 15 y 6 por 10 dan 60."
+    }
+  ]
+}

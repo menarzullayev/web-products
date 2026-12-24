@@ -1,0 +1,70 @@
+{
+  "slug": "sales-tax-calculator",
+  "name": "Sales Tax",
+  "tag": "Add or remove sales tax, VAT, GST",
+  "search": [
+    "vat",
+    "gst",
+    "tax",
+    "net price",
+    "gross price"
+  ],
+  "title": "Sales Tax Calculator: Add or Remove Tax (VAT, GST)",
+  "description": "Add sales tax, VAT or GST to a net price, or take it out of a total that already includes it. Enter your own rate and see the tax amount separately.",
+  "h1": "Sales Tax Calculator",
+  "lede": "Type the rate that applies to you, then add tax to a price or split it out of a total.",
+  "labels": {
+    "mode.add": "Add tax",
+    "mode.remove": "Remove tax",
+    "field.net": "Price before tax",
+    "field.gross": "Total including tax",
+    "field.rate": "Tax rate",
+    "hint.rate": "Check the current rate where you buy or sell.",
+    "out.total": "Total with tax",
+    "out.net": "Price before tax",
+    "out.tax": "Tax amount",
+    "cap.add": "{net} plus {rate} tax is {total}",
+    "cap.remove": "{gross} including {rate} tax is {net} before tax",
+    "step.tax": "Multiply the price by the rate and divide by 100.",
+    "step.total": "Add the tax to the price.",
+    "step.net": "Divide the total by one plus the rate as a fraction.",
+    "step.included": "The rest of the total is tax."
+  },
+  "how": {
+    "tex": [
+      "G = N \\left(1 + \\frac{r}{100}\\right)",
+      "N = \\frac{G}{1 + r / 100}",
+      "T = G - N"
+    ],
+    "text": [
+      "N is the price before tax, G is the total with tax, r is the rate in percent and T is the tax itself.",
+      "Sales tax, value added tax (VAT) and goods and services tax (GST) are collected in different ways, but on a single price the arithmetic is the same.",
+      "Removing tax is a division, not a subtraction of the rate from the total. The rate was applied to N, so taking the same percentage of the larger number G would remove too much.",
+      "Rates depend on the place, the kind of goods and the date. Check the current local rate before you rely on a figure. Real receipts may also round the tax per line or per bill."
+    ]
+  },
+  "example": {
+    "text": [
+      "A desk is priced at {net} before tax and the rate is {rate}.",
+      "The tax is {tax}, so the amount to pay is {total}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "How do I take tax out of a total?",
+      "a": "Divide the total by one plus the rate as a fraction. With a [[20]]% rate, a total of [[120]] divided by [[1.2]] gives [[100]] before tax."
+    },
+    {
+      "q": "Why is removing [[20]]% tax not the same as subtracting [[20]]%?",
+      "a": "The tax was calculated on the lower price. Subtracting [[20]]% from [[120]] leaves [[96]], while the price before tax was [[100]]."
+    },
+    {
+      "q": "Which tax rate should I enter?",
+      "a": "Use the rate currently in force for your location and type of goods, as published by the tax authority. Where several taxes apply to the same price, enter their combined rate only if each is charged on the net price."
+    },
+    {
+      "q": "Is VAT different from sales tax?",
+      "a": "Sales tax is usually charged once, at the final sale. VAT and GST are collected at each stage of supply, with businesses claiming back what they paid. Shoppers see one rate either way."
+    }
+  ]
+}

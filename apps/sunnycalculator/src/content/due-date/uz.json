@@ -1,0 +1,71 @@
+{
+  "slug": "tugruq-sanasi-kalkulyatori",
+  "name": "Tugʻruq sanasi",
+  "tag": "Tugʻruq sanasi va muhim sanalar",
+  "search": [
+    "homiladorlik",
+    "homiladorlik haftasi",
+    "tugʻish muddati",
+    "bola tugʻilishi",
+    "urugʻlanish sanasi",
+    "pdr"
+  ],
+  "title": "Tugʻruq sanasi kalkulyatori: hayz, urugʻlanish, EKU",
+  "description": "Oxirgi hayz, urugʻlanish sanasi yoki EKU embrion koʻchirish kunidan taxminiy tugʻruq sanasini, trimestrlar va 37-hafta sanasini hisoblang.",
+  "h1": "Tugʻruq sanasi kalkulyatori",
+  "lede": "Qaysi sanani bilsangiz, shuni tanlab kiriting: taxminiy tugʻruq sanasi va homiladorlikning asosiy sanalarini koʻrasiz.",
+  "labels": {
+    "mode.lmp": "Oxirgi hayz",
+    "mode.conception": "Urugʻlanish",
+    "mode.ivf": "EKU",
+    "field.lmp": "Oxirgi hayzning 1-kuni",
+    "field.cycle": "Sikl uzunligi (kun)",
+    "field.conception": "Urugʻlanish sanasi",
+    "field.transfer": "Embrion koʻchirilgan sana",
+    "field.embryo": "Koʻchirilgan embrion yoshi",
+    "opt.embryo.3": "3-kunlik",
+    "opt.embryo.5": "5-kunlik",
+    "out.due": "Taxminiy tugʻruq sanasi",
+    "out.conceived": "Taxminiy urugʻlanish",
+    "out.trimester1": "1-trimestr tugaydi",
+    "out.trimester2": "2-trimestr tugaydi",
+    "out.term": "37 hafta toʻladi",
+    "cap.lmp": "Hisob hayz boshlangan sanadan: {lmp}",
+    "cap.conception": "Hisob urugʻlanish sanasidan: {conception}",
+    "cap.ivf": "Hisob embrion koʻchirilgan sanadan: {transfer}",
+    "step.lmp": "Hayzning birinchi kuniga 280 kun qoʻshing, soʻng sikl uzunligiga qarab tuzating.",
+    "step.conception": "Urugʻlanish sanasiga 266 kun, yaʼni 38 hafta qoʻshing.",
+    "step.ivf": "Koʻchirish sanasiga 266 kun qoʻshib, embrion yoshini ayiring."
+  },
+  "how": {
+    "text": [
+      "D tugʻruq sanasi, L oxirgi hayzning birinchi kuni, c esa sikl uzunligi (kunda). Sikl 28 kun boʻlsa, bu Negele qoidasi deb ataladi: hayzdan boshlab 40 hafta.",
+      "C urugʻlanish sanasi. Urugʻlanishdan boshlab homiladorlik 38 hafta, yaʼni 266 kun deb olinadi.",
+      "T embrion koʻchirilgan sana, e embrionning kunlardagi yoshi: 3 yoki 5. Trimestr va 37-hafta sanalari tugʻruq sanasidan 280 kun oldingi kundan boshlab sanaladi."
+    ]
+  },
+  "example": {
+    "text": [
+      "Oxirgi hayz boshlangan sana: {lmp}. Odatdagi sikl (kun): {cycle}.",
+      "Taxminiy tugʻruq sanasi: {due}. Birinchi trimestr tugaydigan sana: {trimester1}. 37 hafta toʻladigan sana: {term}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Bola aynan shu sanada tugʻiladimi?",
+      "a": "Aynan shu kuni boʻlishi ehtimoli kam: taxminan har 20 boladan 1 tasi shunday tugʻiladi. Sanadan bir necha hafta oldin yoki keyin tugʻilish odatiy hol, shuning uchun bu sana kutiladigan davrning oʻrtasini bildiradi."
+    },
+    {
+      "q": "Nega UZI boshqa sanani koʻrsatishi mumkin?",
+      "a": "Hayzdan sanash ovulyatsiya qachon boʻlgani haqidagi taxminga tayanadi, u esa har xil boʻladi. Homiladorlikning boshida mutaxassis qilgan UZI oʻlchovi aniqroq, shundan keyin sana oʻzgartirilishi mumkin."
+    },
+    {
+      "q": "Nega homiladorlik haftalari oxirgi hayzdan sanaladi?",
+      "a": "Hayzning birinchi kuni odatda maʼlum boʻladi, urugʻlanish kuni esa koʻpincha nomaʼlum. Shuning uchun 1-hafta urugʻlanishdan taxminan ikki hafta oldin boshlanadi."
+    },
+    {
+      "q": "Siklim notekis boʻlsa yoki sanani eslay olmasam-chi?",
+      "a": "Unda hayz boʻyicha hisob ishonchli boʻlmaydi. Shifokor yoki akusherka homiladorlik muddatini UZI orqali aniqlay oladi."
+    }
+  ]
+}

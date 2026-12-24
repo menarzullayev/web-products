@@ -1,0 +1,91 @@
+{
+  "slug": "calculadora-de-financiamento-imobiliario",
+  "name": "Financiamento imobiliário",
+  "tag": "Parcela e custo do financiamento da casa",
+  "search": [
+    "crédito imobiliário",
+    "hipoteca",
+    "comprar casa",
+    "parcela da casa",
+    "financiar apartamento",
+    "entrada",
+    "piti",
+    "amortização"
+  ],
+  "title": "Calculadora de financiamento imobiliário: parcela mensal",
+  "description": "Estime a parcela do financiamento pelo preço do imóvel e pela entrada e some IPTU, seguro e taxas para ver o custo mensal completo.",
+  "h1": "Calculadora de financiamento imobiliário",
+  "lede": "Parta do preço do imóvel e da sua entrada para ver a parcela mensal e os juros de todo o prazo.",
+  "labels": {
+    "field.price": "Preço do imóvel",
+    "field.down": "Entrada",
+    "field.rate": "Taxa de juros anual",
+    "field.years": "Prazo",
+    "field.tax": "IPTU por ano",
+    "field.insurance": "Seguro residencial por ano",
+    "field.pmi": "Seguro do financiamento por ano",
+    "field.other": "Outros custos por ano",
+    "field.fee": "Condomínio ou serviços por mês",
+    "hint.tax": "As taxas variam por país e cidade. Informe a sua.",
+    "out.payment": "Parcela do financiamento",
+    "out.loan": "Valor financiado",
+    "out.downPct": "Percentual de entrada",
+    "out.totalInterest": "Total de juros",
+    "out.totalPaid": "Total pago ao banco",
+    "out.monthly": "Custo mensal total",
+    "out.firstPrincipal": "Amortização no 1º mês",
+    "out.firstInterest": "Juros no 1º mês",
+    "out.tax": "IPTU",
+    "out.insurance": "Seguro residencial",
+    "out.pmi": "Seguro do financiamento",
+    "out.other": "Outros custos",
+    "out.fee": "Condomínio ou serviços",
+    "cap.payment": "Valor financiado: {loan}; taxa: {rate}; prazo em anos: {years}",
+    "step.loan": "Subtraia a entrada do preço.",
+    "step.rate": "Divida a taxa anual para obter a taxa de um mês.",
+    "step.payment": "Aplique a fórmula de parcelas mensais iguais.",
+    "step.zero": "Sem juros, divida o valor financiado pelo número de meses.",
+    "step.monthly": "Some um doze avos dos custos anuais e a cobrança mensal.",
+    "col.n": "Mês",
+    "col.payment": "Parcela",
+    "col.principal": "Amortização",
+    "col.interest": "Juros",
+    "col.balance": "Saldo",
+    "axis.year": "Ano",
+    "ser.balance": "Saldo devedor",
+    "ser.interest": "Juros acumulados",
+    "err.down": "A entrada deve ser menor que o preço do imóvel.",
+    "err.months": "O prazo deve ser um número inteiro de meses."
+  },
+  "how": {
+    "text": [
+      "O valor financiado L é o preço do imóvel H menos a entrada D. A taxa mensal r vem da taxa anual R em porcentagem, e o prazo de t anos resulta em n parcelas mensais.",
+      "M é a parcela que quita o financiamento com juros. C é o custo mensal completo. Ele soma o IPTU anual T, o seguro residencial S, o seguro do financiamento I e outros custos anuais O, divididos por doze meses, e a taxa mensal de condomínio F. Cada custo só entra na conta quando você o informa, em valor ou em porcentagem do preço.",
+      "Os juros são capitalizados mensalmente. Em alguns países é diferente: no Canadá, por exemplo, os financiamentos com taxa fixa são capitalizados duas vezes por ano, então a parcela lá é um pouco diferente. A última parcela absorve os arredondamentos e encerra a dívida exatamente em zero."
+    ]
+  },
+  "example": {
+    "text": [
+      "Um imóvel custa {price} e você dá {down} de entrada, ou seja, financia {loan} a uma taxa de {rate}. Prazo em anos: {years}.",
+      "A parcela do financiamento é de {payment} por mês. Em todo o prazo, os juros somam {totalInterest}, e o total pago é de {totalPaid}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Um financiamento de [[15]] anos sai mais barato que um de [[30]]?",
+      "a": "Ele custa mais por mês e bem menos no total. Em um valor financiado de [[$240000]] a [[6.5]]%, a parcela é de cerca de [[$2091]] em [[15]] anos e de [[$1517]] em [[30]] anos, enquanto o total de juros fica em torno de [[$136318]] contra [[$306109]]. Prazos mais curtos muitas vezes também têm taxa menor."
+    },
+    {
+      "q": "O que muda com uma entrada maior?",
+      "a": "Você financia menos, então a parcela e os juros caem. Muitas instituições também oferecem condições melhores, ou dispensam o seguro do financiamento, quando a entrada passa de certo percentual do preço. Esse limite depende do país e da instituição."
+    },
+    {
+      "q": "O resultado inclui todos os custos de ter um imóvel?",
+      "a": "Ele pode cobrir os custos regulares: abra a seção com mais custos e informe o IPTU, o seguro, o condomínio e outros custos anuais. Taxas pagas uma única vez na compra, reparos e contas de consumo não entram."
+    },
+    {
+      "q": "E se a taxa mudar depois de alguns anos?",
+      "a": "Este cálculo mantém a mesma taxa durante todo o prazo. Em um financiamento com taxa variável ou renegociada periodicamente, o valor só vale para o primeiro período fixo. Teste uma taxa maior para ver se você ainda conseguiria pagar a parcela."
+    }
+  ]
+}

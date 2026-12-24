@@ -1,0 +1,75 @@
+{
+  "slug": "bmi-calculator",
+  "name": "BMI",
+  "tag": "Body mass index from height and weight",
+  "search": [
+    "body mass index",
+    "weight",
+    "overweight",
+    "ideal weight",
+    "obesity"
+  ],
+  "title": "BMI Calculator: Body Mass Index for Adults",
+  "description": "Work out body mass index from height and weight in metric or imperial units, with the WHO adult category and the matching weight range.",
+  "h1": "BMI Calculator",
+  "lede": "Enter height, weight and age to see body mass index and, for adults, where it falls in the WHO classification.",
+  "labels": {
+    "field.height": "Height",
+    "field.weight": "Weight",
+    "field.age": "Age (years)",
+    "out.bmi": "BMI",
+    "out.category": "WHO adult category",
+    "out.rangeLow": "Weight at BMI 18.5",
+    "out.rangeHigh": "Weight at BMI 25",
+    "txt.underweight": "Underweight",
+    "txt.normal": "Normal range",
+    "txt.overweight": "Overweight",
+    "txt.obesity1": "Obesity class I",
+    "txt.obesity2": "Obesity class II",
+    "txt.obesity3": "Obesity class III",
+    "band.underweight": "Underweight",
+    "band.normal": "Normal range",
+    "band.overweight": "Overweight",
+    "band.obesity1": "Obesity class I",
+    "band.obesity2": "Obesity class II",
+    "band.obesity3": "Obesity class III",
+    "cap.bmi": "Height {height}, weight {weight}: BMI {bmi}",
+    "step.bmi": "Divide the weight in kilograms by the square of the height in metres.",
+    "note.under20": "Adult categories start at age 20, so only the number is shown. For a child or teenager, ask a doctor what this BMI means: it depends on age and sex.",
+    "note.scale": "WHO categories for adults. BMI does not measure body fat or health on its own."
+  },
+  "how": {
+    "tex": [
+      "B = \\frac{w}{h^2}"
+    ],
+    "text": [
+      "Body mass index B is the weight w in kilograms divided by the height h in metres, squared. Imperial entries are converted to these units first.",
+      "For adults the World Health Organization reads it as: below [[18.5]] underweight, from [[18.5]] to under 25 normal range, from 25 to under 30 overweight, and 30 or more obesity, in three classes that begin at 30, 35 and 40. The category is chosen from the unrounded value.",
+      "The weight range shown is the weight that gives a BMI between [[18.5]] and 25 at the height entered."
+    ]
+  },
+  "example": {
+    "text": [
+      "Take a height of {height} and a weight of {weight}.",
+      "Dividing the weight by the height squared gives a BMI of {bmi}, in the category: {category}. At this height, a BMI from [[18.5]] to 25 corresponds to weights from {rangeLow} to {rangeHigh}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does BMI measure body fat?",
+      "a": "No. It uses only height and weight, so it cannot tell muscle from fat or show where fat is stored. A muscular person can have a high BMI with little body fat."
+    },
+    {
+      "q": "Why is there no category for someone under 20?",
+      "a": "Body proportions change during growth. Health services compare a child's or teenager's BMI with growth charts for the same age and sex instead of using fixed adult limits."
+    },
+    {
+      "q": "Are the limits the same for every population?",
+      "a": "The figures here are the general WHO adult limits. Health risk at a given BMI differs between populations, and some countries use lower limits, for example for people of Asian background."
+    },
+    {
+      "q": "Is BMI useful during pregnancy?",
+      "a": "Weight gain in pregnancy makes the current BMI hard to interpret. Clinicians usually work from the weight before pregnancy or at the first antenatal visit."
+    }
+  ]
+}

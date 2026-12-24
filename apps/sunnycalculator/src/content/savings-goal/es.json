@@ -1,0 +1,80 @@
+{
+  "slug": "calculadora-de-ahorro",
+  "name": "Meta de ahorro",
+  "tag": "Cuota mensual o tiempo para un objetivo",
+  "search": [
+    "ahorrar dinero",
+    "plan de ahorro",
+    "ahorro mensual",
+    "meta",
+    "cuánto ahorrar al mes",
+    "objetivo"
+  ],
+  "title": "Calculadora de ahorro: cuánto ahorrar al mes o en cuánto tiempo",
+  "description": "Calcular cuánto ahorrar cada mes para alcanzar una meta a tiempo, o cuánto se tarda con una cantidad fija, con intereses y tabla anual.",
+  "h1": "Calculadora de meta de ahorro",
+  "lede": "Con el objetivo fijado, se puede hallar la cantidad mensual necesaria o el tiempo que se tardará con lo que se pueda apartar.",
+  "labels": {
+    "mode.monthly": "Cuota mensual",
+    "mode.time": "Plazo",
+    "field.goal": "Meta de ahorro",
+    "field.saved": "Ya ahorrado",
+    "field.rate": "Interés anual",
+    "field.years": "Plazo hasta necesitarlo",
+    "field.deposit": "Ahorro posible al mes",
+    "out.monthly": "Ahorrar cada mes",
+    "out.time": "Tiempo hasta la meta",
+    "out.deposited": "Total de dinero propio",
+    "out.interest": "Intereses ganados",
+    "out.balance": "Saldo final",
+    "out.months": "Número de meses",
+    "cap.monthly": "Aportación mensual para llegar a {goal} (años: {years})",
+    "cap.time": "Tiempo para llegar a {goal} ahorrando {deposit} al mes",
+    "step.rate": "Dividir el interés anual entre 12 para obtener el de un mes.",
+    "step.monthly": "Restar a la meta lo que crecerá el ahorro actual y repartir el resto entre los meses, redondeando al céntimo superior.",
+    "step.time": "Avanzar mes a mes hasta que el saldo alcance la meta. Este es el saldo en ese mes.",
+    "step.already": "El ahorro actual, por sí solo, crece al menos hasta la meta.",
+    "note.already": "Lo ya ahorrado basta para alcanzar la meta en este plazo, así que no hace falta ninguna aportación mensual.",
+    "col.year": "Año",
+    "col.deposited": "Dinero propio",
+    "col.interest": "Intereses",
+    "col.balance": "Saldo",
+    "axis.year": "Año",
+    "ser.deposited": "Dinero propio",
+    "ser.interest": "Intereses",
+    "err.months": "El plazo debe ser un número entero de meses.",
+    "err.reached": "Esta cantidad ya está ahorrada. Se necesita una meta más alta.",
+    "err.never": "Con esta cantidad no se alcanza la meta en 100 años. Habría que ahorrar más cada mes."
+  },
+  "how": {
+    "text": [
+      "El interés se capitaliza cada mes, así que el interés anual r se divide entre doce para obtener el tipo mensual i. Las aportaciones se hacen al final de cada mes.",
+      "La segunda fórmula da la aportación mensual d. G es la meta, S es lo que se tiene ahora y m es el número de meses. Sin intereses, se reduce a la cantidad que falta dividida entre m. El resultado se redondea hacia arriba para no quedarse a unos céntimos de la meta.",
+      "Para hallar el tiempo, el saldo se construye mes a mes con la tercera fórmula, partiendo de S. La respuesta es el primer mes k en el que el saldo es al menos G."
+    ]
+  },
+  "example": {
+    "text": [
+      "Se quiere reunir {goal}, ya se tienen {saved} y la cuenta paga un {rate} anual. Plazo en años: {years}.",
+      "Hay que apartar {monthly} al mes. El dinero propio suma entonces {deposited} y los intereses aportan {interest}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Cuánto hay que ahorrar al mes sin intereses?",
+      "a": "Se resta a la meta lo que ya se tiene y se divide entre el número de meses. Una meta de [[$12000]] en [[4]] años, partiendo de cero, requiere [[$250]] al mes."
+    },
+    {
+      "q": "¿Qué tipo de interés conviene introducir?",
+      "a": "El que paga realmente la cuenta de ahorro o el depósito. Si no es seguro que se mantenga, conviene introducir un tipo más bajo o cero y tratar cualquier interés extra como margen de seguridad."
+    },
+    {
+      "q": "¿Por qué el saldo final supera un poco la meta?",
+      "a": "Cada aportación es un número entero de céntimos y, en el cálculo del tiempo, el último mes se aporta la cuota completa. Ambas cosas pueden dejar el saldo algo por encima del objetivo."
+    },
+    {
+      "q": "¿Hay que tener en cuenta la subida de precios?",
+      "a": "Para una meta a varios años vista, sí. Si aquello para lo que se ahorra cuesta hoy [[$10000]] y los precios suben un [[3]]% al año, dentro de [[5]] años costará unos [[$11593]]."
+    }
+  ]
+}

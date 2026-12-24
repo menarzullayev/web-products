@@ -1,0 +1,81 @@
+{
+  "slug": "loan-calculator",
+  "name": "Loan",
+  "tag": "Monthly payment and schedule",
+  "search": [
+    "credit",
+    "borrow",
+    "car loan",
+    "personal loan",
+    "instalment",
+    "repayment",
+    "amortization"
+  ],
+  "title": "Loan Calculator: Monthly Payment and Total Interest",
+  "description": "Work out the monthly payment on a fixed-rate loan, the total interest and the full repayment schedule, month by month.",
+  "h1": "Loan Calculator",
+  "lede": "Enter what you borrow, the yearly rate and the term to see what you pay each month and what the loan costs in the end.",
+  "labels": {
+    "field.amount": "Loan amount",
+    "field.rate": "Yearly interest rate",
+    "field.years": "Term",
+    "out.payment": "Monthly payment",
+    "out.totalInterest": "Total interest",
+    "out.totalPaid": "Total repaid",
+    "out.lastPayment": "Last payment",
+    "out.count": "Number of payments",
+    "cap.payment": "Borrowing {amount} at {rate} takes {count} monthly payments",
+    "step.rate": "Turn the yearly percentage into a monthly rate.",
+    "step.payment": "Put the amount, the monthly rate and the number of months into the payment formula.",
+    "step.zero": "Without interest, the amount is split evenly over the months.",
+    "col.n": "Month",
+    "col.payment": "Payment",
+    "col.principal": "Principal",
+    "col.interest": "Interest",
+    "col.balance": "Balance",
+    "axis.year": "Year",
+    "ser.balance": "Balance left",
+    "ser.interest": "Interest paid so far",
+    "err.term": "The term must be a whole number of months, from 1 to 600."
+  },
+  "how": {
+    "tex": [
+      "r = \\frac{R}{12 \\cdot 100}",
+      "M = P \\cdot \\frac{r}{1 - (1 + r)^{-n}}",
+      "I_k = r \\cdot B_{k-1}, \\quad B_k = B_{k-1} - (M - I_k)"
+    ],
+    "text": [
+      "A fixed-rate loan is repaid with equal monthly payments. R is the yearly rate in percent and r the rate for one month. P is the amount borrowed, n the number of months and M the monthly payment.",
+      "Each month, interest I is charged on the balance B that is still owed, and the rest of the payment reduces that balance. Early payments are therefore mostly interest, later ones mostly principal. At a rate of zero the payment is P divided by n.",
+      "The schedule is kept in hundredths of the currency, so the last payment can differ slightly to bring the balance to exactly zero. Interest is compounded monthly here. Some lenders and some countries, such as Canada for mortgages, use other rules."
+    ]
+  },
+  "example": {
+    "text": [
+      "You borrow {amount} at {rate} a year and repay it over {years} years.",
+      "The monthly payment is {payment}. After {count} payments you have repaid {totalPaid}, of which {totalInterest} is interest."
+    ]
+  },
+  "faq": [
+    {
+      "q": "How much does a longer term cost?",
+      "a": "It lowers the monthly payment and raises the total interest. On [[$20000]] at [[7.5]]%, three years cost about [[$622]] a month and [[$2397]] in interest; five years cost about [[$401]] a month and [[$4046]] in interest."
+    },
+    {
+      "q": "Is the yearly rate here the same as the APR?",
+      "a": "Not always. An APR usually includes fees as well as interest, so it is often higher than the plain rate. Enter the plain rate to match the lender's payment, and compare offers by their APR."
+    },
+    {
+      "q": "Why is the balance falling so slowly at the start?",
+      "a": "Interest is charged on what you still owe, and that is largest at the beginning. A bigger share of each payment goes to principal as the balance shrinks."
+    },
+    {
+      "q": "Do extra payments save money?",
+      "a": "Usually they do, because later interest is charged on a smaller balance. Check first whether your lender charges a fee for early repayment. This schedule assumes that only the regular payments are made."
+    },
+    {
+      "q": "Why might my lender's figure differ slightly?",
+      "a": "Lenders may count interest by days, round in another way or add fees and insurance to the payment. The agreement you sign states the amounts that apply."
+    }
+  ]
+}

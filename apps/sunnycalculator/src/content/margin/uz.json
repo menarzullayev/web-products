@@ -1,0 +1,73 @@
+{
+  "slug": "marja-kalkulyatori",
+  "name": "Marja",
+  "tag": "Foyda marjasi, ustama, narx",
+  "search": [
+    "ustama",
+    "foyda",
+    "sotish narxi",
+    "tannarx",
+    "yalpi marja",
+    "natsenka"
+  ],
+  "title": "Marja kalkulyatori: foyda marjasi va ustama",
+  "description": "Tannarx va sotuv narxidan foyda marjasi va ustamani hisoblang yoki kerakli marja yoxud ustama beradigan narxni toping. Har bir qadam koʻrsatiladi.",
+  "h1": "Foyda marjasi kalkulyatori",
+  "lede": "Savdo qancha foyda keltirishini tekshiring yoki kerakli marja yoxud ustama boʻyicha narx belgilang.",
+  "labels": {
+    "mode.margin": "Marja",
+    "mode.price": "Marjadan narx",
+    "mode.markup": "Ustamadan narx",
+    "field.cost": "Tannarx",
+    "field.price": "Sotuv narxi",
+    "field.margin": "Kerakli marja",
+    "field.markup": "Ustama",
+    "out.margin": "Marja",
+    "out.price": "Sotuv narxi",
+    "out.profit": "Foyda",
+    "out.markup": "Ustama",
+    "cap.margin": "Tannarx {cost}, narx {price}: marja {margin}",
+    "cap.price": "Marja {margin}, tannarx {cost}: sotuv narxi {price}",
+    "cap.markup": "Ustama {markup}, tannarx {cost}: narx {price}",
+    "step.profit": "Narxdan tannarxni ayiring.",
+    "step.margin": "Foydani sotuv narxiga boʻlib, 100 ga koʻpaytiring.",
+    "step.markup": "Foydani tannarxga boʻlib, 100 ga koʻpaytiring.",
+    "step.fromMargin": "Tannarxni narxning foyda boʻlmagan ulushiga boʻling.",
+    "step.fromMarkup": "Tannarxga ustama ulushini qoʻshing.",
+    "err.marginMax": "Marja 100% dan kam boʻlishi kerak.",
+    "note.loss": "Narx tannarxdan past, shuning uchun bu savdo zarar keltiradi.",
+    "note.noMarkup": "Ustama tannarxga nisbatan oʻlchanadi, shuning uchun tannarx 0 boʻlsa, u aniqlanmaydi.",
+    "note.noMargin": "Marja sotuv narxiga nisbatan oʻlchanadi, shuning uchun narx 0 boʻlsa, u aniqlanmaydi."
+  },
+  "how": {
+    "text": [
+      "C tannarx, P sotuv narxi, m marja, k ustama. P − C foyda ikkala koʻrsatkichda ham bir xil.",
+      "Farqi nimaga nisbatan hisoblanishida. Marja sotuv narxining foydaga toʻgʻri keladigan qismi. Ustama esa foydaning tannarxga nisbati. Foyda bor boʻlsa, ikki sondan ustama kattaroq boʻladi.",
+      "Marja boʻyicha narx belgilash uchun tannarxni uning narxdagi ulushiga boʻling. Ustama boʻyicha narx belgilash uchun tannarxning ustiga oʻsha foizni qoʻshing."
+    ]
+  },
+  "example": {
+    "text": [
+      "Mahsulot {cost} ga olinib, {price} ga sotiladi.",
+      "Foyda {profit} boʻladi. Bu {margin} marja va {markup} ustama demakdir."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Marja va ustama nimasi bilan farq qiladi?",
+      "a": "Ikkalasida ham foyda bir xil. Marjada u sotuv narxiga, ustamada esa tannarxga boʻlinadi. [[60]] ga olib [[100]] ga sotilsa, marja [[40]]%, ustama esa taxminan [[66.7]]% boʻladi."
+    },
+    {
+      "q": "Ustamani marjaga qanday oʻtkazaman?",
+      "a": "Ustamani [[100]] bilan ustama yigʻindisiga boʻlib, [[100]] ga koʻpaytiring. [[50]]% ustama uchun [[50]] ni [[150]] ga boʻlasiz: marja taxminan [[33.3]]% chiqadi."
+    },
+    {
+      "q": "Nega marja [[100]]% ga yeta olmaydi?",
+      "a": "[[100]]% marja butun narx foyda degani, bu faqat mahsulot tekinga tushganda mumkin. Tannarx noldan katta boʻlsa, marja [[100]]% dan past qoladi."
+    },
+    {
+      "q": "Bu yalpi marjami yoki sof marjami?",
+      "a": "Tannarxga nimani kiritishingizga bogʻliq. Faqat xarid yoki ishlab chiqarish xarajati kiritilsa, bu yalpi marja. Sof marjaga yaqinlashish uchun ijara, ish haqi, komissiyalar va boshqa xarajatlarni ham qoʻshing."
+    }
+  ]
+}

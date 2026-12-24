@@ -1,0 +1,77 @@
+{
+  "slug": "kredit-kalkulyatori",
+  "name": "Kredit",
+  "tag": "Oylik toʻlov va toʻlov jadvali",
+  "search": [
+    "kredit kalkulyatori",
+    "avtokredit",
+    "isteʼmol krediti",
+    "qarz",
+    "boʻlib toʻlash",
+    "rassrochka",
+    "oylik toʻlov",
+    "mikroqarz"
+  ],
+  "title": "Kredit kalkulyatori: oylik toʻlov va jami foiz",
+  "description": "Qatʼiy stavkali kreditning oylik toʻlovini, jami foizni va oyma-oy toʻliq toʻlov jadvalini hisoblang.",
+  "h1": "Kredit kalkulyatori",
+  "lede": "Kredit summasi, yillik stavka va muddatni kiriting: har oy qancha toʻlashingiz va kredit oxir-oqibat qanchaga tushishini koʻrasiz.",
+  "labels": {
+    "field.amount": "Kredit summasi",
+    "field.rate": "Yillik foiz stavkasi",
+    "field.years": "Muddat",
+    "out.payment": "Oylik toʻlov",
+    "out.totalInterest": "Jami foiz",
+    "out.totalPaid": "Jami qaytariladi",
+    "out.lastPayment": "Oxirgi toʻlov",
+    "out.count": "Toʻlovlar soni",
+    "cap.payment": "{amount} kredit, stavka {rate}: oylik toʻlovlar soni {count}",
+    "step.rate": "Yillik foizni oylik stavkaga aylantiring.",
+    "step.payment": "Kredit summasi, oylik stavka va oylar sonini toʻlov formulasiga qoʻying.",
+    "step.zero": "Foiz boʻlmasa, summa oylarga teng boʻlinadi.",
+    "col.n": "Oy",
+    "col.payment": "Toʻlov",
+    "col.principal": "Asosiy qarz",
+    "col.interest": "Foiz",
+    "col.balance": "Qoldiq",
+    "axis.year": "Yil",
+    "ser.balance": "Qarz qoldigʻi",
+    "ser.interest": "Toʻlangan foiz",
+    "err.term": "Muddat 1 dan 600 oygacha boʻlgan butun oylardan iborat boʻlishi kerak."
+  },
+  "how": {
+    "text": [
+      "Qatʼiy stavkali kredit har oy teng toʻlovlar bilan qaytariladi. R foizda berilgan yillik stavka, r esa bir oylik stavka. P olingan summa, n oylar soni, M oylik toʻlov.",
+      "Har oy hali qaytarilmagan B qoldiqqa I foiz hisoblanadi, toʻlovning qolgan qismi esa shu qoldiqni kamaytiradi. Shuning uchun dastlabki toʻlovlarning koʻp qismi foizga, keyingilariniki asosan asosiy qarzga ketadi. Stavka nol boʻlsa, toʻlov P ni n ga boʻlishdan chiqadi.",
+      "Jadval pul birligining yuzdan bir ulushigacha aniqlikda tuziladi, shu sababli qoldiqni aynan nolga tushirish uchun oxirgi toʻlov biroz farq qilishi mumkin. Bu yerda foiz har oy qoʻshib hisoblanadi. Ayrim kreditorlar va ayrim davlatlar, masalan ipotekada Kanada, boshqa qoidalarni qoʻllaydi."
+    ]
+  },
+  "example": {
+    "text": [
+      "Siz yillik {rate} stavkada {amount} kredit olasiz. Muddat, yil: {years}.",
+      "Oylik toʻlov: {payment}. Toʻlovlar soni {count}, jami qaytariladigan summa {totalPaid}, shundan foiz {totalInterest}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Muddat uzaysa, kredit qanchaga qimmatlashadi?",
+      "a": "Oylik toʻlov kamayadi, jami foiz esa koʻpayadi. [[$20000]] kredit [[7.5]]% stavkada uch yilga olinsa, oyiga taxminan [[$622]] toʻlanadi va foiz [[$2397]] boʻladi; besh yilga olinsa, oyiga taxminan [[$401]] toʻlanadi va foiz [[$4046]] boʻladi."
+    },
+    {
+      "q": "Bu yerdagi yillik stavka APR (kreditning toʻliq qiymati) bilan bir xilmi?",
+      "a": "Har doim ham emas. APR odatda foizdan tashqari komissiyalarni ham oʻz ichiga oladi, shuning uchun koʻpincha oddiy stavkadan yuqori boʻladi. Kreditor hisoblagan toʻlov bilan bir xil natija olish uchun oddiy stavkani kiriting, takliflarni esa APR boʻyicha solishtiring."
+    },
+    {
+      "q": "Nega boshida qarz qoldigʻi juda sekin kamayadi?",
+      "a": "Foiz qolgan qarzga hisoblanadi, qarz esa boshida eng katta boʻladi. Qoldiq kamaygan sari har bir toʻlovning kattaroq qismi asosiy qarzga ketadi."
+    },
+    {
+      "q": "Qoʻshimcha toʻlovlar pulni tejaydimi?",
+      "a": "Odatda ha, chunki keyingi foiz kichikroq qoldiqqa hisoblanadi. Avval kreditoringiz muddatidan oldin qaytarish uchun haq olish-olmasligini tekshiring. Bu jadvalda faqat muntazam toʻlovlar qilinadi deb hisoblangan."
+    },
+    {
+      "q": "Nega kreditorim aytgan summa biroz farq qilishi mumkin?",
+      "a": "Kreditorlar foizni kunlar boʻyicha hisoblashi, boshqacha yaxlitlashi yoki toʻlovga komissiya va sugʻurta qoʻshishi mumkin. Amaldagi summalar siz imzolaydigan shartnomada koʻrsatiladi."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "calculadora-cientifica",
+  "name": "Calculadora científica",
+  "tag": "Trigonometria, logaritmos, potências, raízes",
+  "search": [
+    "sin cos tan",
+    "trigonometria",
+    "logaritmo",
+    "raiz quadrada",
+    "potência",
+    "fatorial",
+    "radianos",
+    "equação"
+  ],
+  "title": "Calculadora científica online: seno, log e potências",
+  "description": "Calculadora científica grátis com linhas editáveis: trigonometria, logaritmos, potências, raízes e fatoriais, em graus ou radianos.",
+  "h1": "Calculadora científica",
+  "lede": "Escreva cada cálculo em uma linha, como faria no papel. Ao mudar uma linha, as de baixo acompanham.",
+  "labels": {
+    "mode.deg": "DEG",
+    "mode.rad": "RAD",
+    "field.expr": "Expressão",
+    "err.syntax": "Não é possível ler esta expressão. Confira os sinais, os nomes e os parênteses.",
+    "err.incomplete": "Continue digitando: a expressão ainda não está completa.",
+    "err.factorial": "O fatorial exige um número inteiro de 0 a 170.",
+    "err.ans": "Não há resultado acima desta linha para “ans”.",
+    "note.percentAdded": "A porcentagem é calculada sobre o número anterior: {amount} foi somado a {base}.",
+    "note.percentOff": "A porcentagem é calculada sobre o número anterior: {amount} foi subtraído de {base}."
+  },
+  "how": {
+    "text": [
+      "A primeira fórmula relaciona as duas unidades de ângulo: um ângulo em graus passa para radianos quando é multiplicado por pi e dividido por [[180]]. A chave DEG/RAD informa às teclas trigonométricas qual unidade você está usando, tanto nos ângulos digitados quanto nos ângulos devolvidos pelas funções inversas.",
+      "Na segunda fórmula, x é um número positivo. A tecla log usa a base 10 e a tecla ln usa a base e, que vale cerca de [[2.71828]].",
+      "Na terceira fórmula, n é um número inteiro. As potências são lidas da direita para a esquerda, e o sinal de menos antes de uma potência é aplicado depois dela, portanto -3^2 é -9. A palavra ans representa o resultado da linha de cima."
+    ]
+  },
+  "example": {
+    "text": [
+      "Considere {expr} com a chave em DEG. O seno de 30 graus é um meio, e a raiz quadrada de 16 ao quadrado é o próprio 16.",
+      "A soma das duas partes dá {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Devo usar graus ou radianos?",
+      "a": "Use graus para ângulos medidos com transferidor ou dados em problemas de geometria. Use radianos em cálculo, em fórmulas de física com pi e na maioria das linguagens de programação."
+    },
+    {
+      "q": "Por que a tangente de 90 graus é indefinida?",
+      "a": "A tangente é o seno dividido pelo cosseno, e o cosseno de 90 graus é zero. Perto desse ângulo, a tangente cresce sem limite."
+    },
+    {
+      "q": "Qual é a diferença entre log e ln?",
+      "a": "O log conta potências de 10, por isso o log de [[1000]] é 3. O ln conta potências de e, e é ele que aparece nas fórmulas de crescimento e decaimento."
+    },
+    {
+      "q": "Qual é o maior fatorial que ela calcula?",
+      "a": "O maior é 170!, um número com [[307]] algarismos. Só são aceitos números inteiros a partir de 0, e 0! é igual a 1."
+    },
+    {
+      "q": "Posso omitir o sinal de multiplicação?",
+      "a": "Sim, antes de parênteses, de uma constante ou de uma função. 2π, 2(3 + 4) e 2sin(30) são todos lidos como produtos."
+    }
+  ]
+}

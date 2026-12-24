@@ -1,0 +1,76 @@
+{
+  "slug": "sanalar-farqi-kalkulyatori",
+  "name": "Sanalar farqi",
+  "tag": "Sanalar orasidagi kunlar, sanaga qoʻshish",
+  "search": [
+    "kunlar soni",
+    "necha kun qoldi",
+    "sanagacha necha kun",
+    "kun hisoblash",
+    "ikki sana orasi",
+    "teskari sanoq"
+  ],
+  "title": "Sana kalkulyatori: ikki sana orasidagi kunlar soni",
+  "description": "Ikki sana orasidagi kun, hafta, oy va dushanbadan jumagacha kunlarni sanang yoki sanaga yil, oy, hafta va kun qoʻshing yoxud undan ayiring.",
+  "h1": "Sanalar farqi kalkulyatori",
+  "lede": "Ikki sana orasidagi vaqtni hisoblang yoki sanani tanlangan miqdorga oldinga yoki orqaga suring.",
+  "labels": {
+    "mode.between": "Ikki sana orasi",
+    "mode.add": "Qoʻshish yoki ayirish",
+    "field.start": "Boshlanish sanasi",
+    "field.end": "Tugash sanasi",
+    "field.count": "Oxirgi kun",
+    "field.date": "Sana",
+    "field.op": "Amal",
+    "field.years": "Yil",
+    "field.months": "Oy",
+    "field.weeks": "Hafta",
+    "field.days": "Kun",
+    "opt.count.exclusive": "Tugash sanasi sanalmasin",
+    "opt.count.inclusive": "Tugash sanasi ham sanalsin",
+    "opt.op.add": "Qoʻshish",
+    "opt.op.subtract": "Ayirish",
+    "out.total": "Kunlar",
+    "out.span": "Yil, oy va kunlarda",
+    "out.weeks": "Hafta va kunlarda",
+    "out.working": "Dushanba–juma kunlari",
+    "cap.exclusive": "{start} – {end}, tugash sanasisiz kunlar soni: {total}",
+    "cap.inclusive": "{start} – {end}, ikkala sana bilan kunlar soni: {total}",
+    "cap.add": "{date} sanasidan oldinga surilganda: {result}",
+    "cap.subtract": "{date} sanasidan orqaga surilganda: {result}",
+    "note.swapped": "Tugash sanasi boshlanish sanasidan oldin, shuning uchun ularning oʻrni almashtirildi.",
+    "note.holidays": "Dushanba–juma kunlari ichida bayramlar ham bor. Mamlakatingizdagi bayram kunlarini oʻzingiz ayiring.",
+    "err.range": "Natija bu kalkulyator qoʻllaydigan kalendar chegarasidan tashqarida."
+  },
+  "how": {
+    "text": [
+      "Birinchi formulada J sananing tartib kun raqamini beradi, D₁ oldingi, D₂ keyingi sana, n esa ular orasidagi kunlar soni. Tugash sanasi ham sanalsa, n ga bir qoʻshiladi.",
+      "Ikkinchi formula n ni w ta toʻliq hafta va qolgan r kunga ajratadi.",
+      "Uchinchi formulada D boshlangʻich sana, D′ natija. M sanani y yil va m oyga suradi, bunday kun mavjud boʻlmasa, oyning oxirgi kunida toʻxtaydi. w hafta va d kun undan keyin qoʻshiladi. Ayirishda xuddi shu qadamlar teskari yoʻnalishda bajariladi."
+    ]
+  },
+  "example": {
+    "text": [
+      "{start} sanasidan {end} sanasigacha qancha vaqt bor?",
+      "Farq kunlarda: {total}, haftalarda: {weeks}. Shulardan dushanba–juma kunlariga toʻgʻri keladigani: {working}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Tugash sanasini sanash kerakmi?",
+      "a": "Birinchi va oxirgi kun ham hisobga kirsa, sanang, masalan dushanbadan jumagacha taʼtil [[5]] kun. Mehmonxonadagi tunlar kabi oʻtgan vaqtni oʻlchayotganda sanamang."
+    },
+    {
+      "q": "31-yanvardan bir oy keyin qaysi sana boʻladi?",
+      "a": "Fevralning oxirgi kuni: 28-fevral, kabisa yilida esa 29-fevral. Kalendarda 31-fevral yoʻq, shuning uchun natija oy oxirida toʻxtaydi."
+    },
+    {
+      "q": "Qaysi yillar kabisa yili?",
+      "a": "[[4]] ga boʻlinadigan yillar. Yuzga boʻlinadigan yillar esa faqat [[400]] ga ham boʻlinsa, kabisa yili boʻladi. Shuning uchun 2000-yil kabisa yili boʻlgan, 1900-yil esa yoʻq."
+    },
+    {
+      "q": "Nega bir oy qoʻshib, keyin ayirsak, har doim ham oʻsha sana chiqmaydi?",
+      "a": "Oy oxirida maʼlumot yoʻqoladi. 31-martga bir oy qoʻshilsa, 30-aprel chiqadi, undan bir oy orqaga qaytilsa, 30-mart boʻladi."
+    }
+  ]
+}

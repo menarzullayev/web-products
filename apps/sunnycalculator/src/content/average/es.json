@@ -1,0 +1,66 @@
+{
+  "slug": "calculadora-de-promedio",
+  "name": "Media",
+  "tag": "Media, mediana, moda y rango",
+  "search": [
+    "promedio",
+    "media aritmética",
+    "mediana",
+    "moda",
+    "rango",
+    "sacar promedio",
+    "media de notas"
+  ],
+  "title": "Calculadora de promedio: media, mediana, moda y rango",
+  "description": "Pegar una lista de números para obtener media (promedio), mediana, moda, suma, cantidad, mínimo, máximo y rango, con el cálculo de la media y la mediana.",
+  "h1": "Calculadora de promedio",
+  "lede": "Se escriben o pegan los números separados por espacios, punto y coma o saltos de línea.",
+  "labels": {
+    "field.values": "Números",
+    "out.result": "Media",
+    "out.median": "Mediana",
+    "out.mode": "Moda",
+    "out.sum": "Suma",
+    "out.count": "Cantidad",
+    "out.smallest": "Mínimo",
+    "out.largest": "Máximo",
+    "out.range": "Rango",
+    "cap.mean": "Media de los datos: {result} (cantidad de valores: {count})",
+    "txt.noMode": "Sin moda",
+    "step.mean": "Dividir la suma de los valores entre la cantidad de valores.",
+    "step.sort": "Ordenar los valores de menor a mayor.",
+    "step.medianOdd": "La cantidad es impar, así que la mediana es el valor central.",
+    "step.medianEven": "La cantidad es par, así que la mediana es el punto medio entre los dos valores centrales."
+  },
+  "how": {
+    "text": [
+      "La media suma los n valores, escritos como x, y reparte el total a partes iguales entre ellos.",
+      "La mediana es el centro de la lista ordenada; el número entre paréntesis es la posición después de ordenar. La segunda fórmula es para n impar y la tercera para n par.",
+      "El rango R es la distancia entre el valor mayor y el menor. La moda, que no necesita fórmula, es el valor que más se repite; una lista puede tener varias."
+    ]
+  },
+  "example": {
+    "text": [
+      "Seis estudiantes obtuvieron {values} puntos en una prueba corta.",
+      "Los puntos suman {sum}, y {sum} dividido entre {count} da una media de {result}. La mediana es {median} y el rango es {range}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Qué conviene usar, la media o la mediana?",
+      "a": "La mediana es preferible cuando unos pocos valores se alejan mucho del resto, como en los ingresos o los precios de la vivienda. La media es adecuada para datos sin esos extremos y es la indicada cuando importa el total."
+    },
+    {
+      "q": "¿El promedio es lo mismo que la media?",
+      "a": "En el lenguaje cotidiano, sí. En estadística, «promedio» también puede referirse a la mediana o a la moda, así que conviene indicar cuál se está dando."
+    },
+    {
+      "q": "¿Qué pasa si ningún número se repite?",
+      "a": "En ese caso la lista no tiene moda. Esta calculadora lo indica en lugar de enumerar todos los valores."
+    },
+    {
+      "q": "¿Se puede hacer el promedio de varios promedios?",
+      "a": "Solo cuando los grupos tienen el mismo tamaño. Si no, se multiplica cada promedio por el tamaño de su grupo, se suman los productos y se divide entre la cantidad total de valores."
+    }
+  ]
+}

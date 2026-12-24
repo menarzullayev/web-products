@@ -1,0 +1,95 @@
+{
+  "slug": "mortgage-calculator",
+  "name": "Mortgage",
+  "tag": "Home loan payment and cost",
+  "search": [
+    "home loan",
+    "house payment",
+    "property",
+    "down payment",
+    "piti",
+    "amortization"
+  ],
+  "title": "Mortgage Calculator: Monthly Payment on a Home Loan",
+  "description": "Estimate a mortgage payment from the home price and down payment, then add property tax, insurance and fees to see the full monthly cost.",
+  "h1": "Mortgage Calculator",
+  "lede": "Start from the price of the home and your down payment to see the monthly instalment and the interest over the whole term.",
+  "labels": {
+    "field.price": "Home price",
+    "field.down": "Down payment",
+    "field.rate": "Yearly interest rate",
+    "field.years": "Term",
+    "field.tax": "Property tax per year",
+    "field.insurance": "Home insurance per year",
+    "field.pmi": "Mortgage insurance per year",
+    "field.other": "Other costs per year",
+    "field.fee": "Building or service fee per month",
+    "hint.tax": "Rates differ by country and city. Enter your own.",
+    "out.payment": "Monthly loan payment",
+    "out.loan": "Loan amount",
+    "out.downPct": "Down payment share",
+    "out.totalInterest": "Total interest",
+    "out.totalPaid": "Total repaid to the lender",
+    "out.monthly": "Total monthly cost",
+    "out.firstPrincipal": "Principal, first month",
+    "out.firstInterest": "Interest, first month",
+    "out.tax": "Property tax",
+    "out.insurance": "Home insurance",
+    "out.pmi": "Mortgage insurance",
+    "out.other": "Other costs",
+    "out.fee": "Building or service fee",
+    "cap.payment": "A loan of {loan} at {rate} over {years} years",
+    "step.loan": "Subtract the down payment from the price.",
+    "step.rate": "Divide the yearly rate to get the rate for one month.",
+    "step.payment": "Apply the formula for equal monthly payments.",
+    "step.zero": "With no interest, divide the loan by the number of months.",
+    "step.monthly": "Add one twelfth of the yearly costs and the monthly fee.",
+    "col.n": "Month",
+    "col.payment": "Payment",
+    "col.principal": "Principal",
+    "col.interest": "Interest",
+    "col.balance": "Balance",
+    "axis.year": "Year",
+    "ser.balance": "Still owed",
+    "ser.interest": "Interest to date",
+    "err.down": "The down payment must be less than the home price.",
+    "err.months": "The term must be a whole number of months."
+  },
+  "how": {
+    "tex": [
+      "L = H - D",
+      "r = \\frac{R}{12 \\cdot 100}, \\quad n = 12 \\cdot t",
+      "M = L \\cdot \\frac{r}{1 - (1 + r)^{-n}}",
+      "C = M + \\frac{T + S + I + O}{12} + F"
+    ],
+    "text": [
+      "The loan L is the home price H minus the down payment D. The monthly rate r comes from the yearly rate R in percent, and the term of t years gives n monthly payments.",
+      "M is the payment that repays the loan with interest. C is the full monthly cost. It adds the yearly property tax T, home insurance S, mortgage insurance I and other costs O, spread over twelve months, and the monthly building fee F. Each cost is counted only when you enter it, as an amount or as a percentage of the price.",
+      "Interest is compounded monthly. Some countries differ: in Canada, for example, fixed-rate mortgages are compounded twice a year, so the payment there is a little different. The final instalment absorbs rounding and closes the loan at exactly zero."
+    ]
+  },
+  "example": {
+    "text": [
+      "A home costs {price} and you put down {down}, so you borrow {loan}, at {rate} for {years} years.",
+      "The loan payment is {payment} a month. Over the whole term the interest adds up to {totalInterest}, and you repay {totalPaid}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is a [[15]] year mortgage cheaper than a [[30]] year one?",
+      "a": "It costs more each month and much less overall. For a loan of [[$240000]] at [[6.5]]%, the payment is about [[$2091]] over [[15]] years and [[$1517]] over [[30]] years, while total interest is about [[$136318]] against [[$306109]]. Shorter loans often also get a lower rate."
+    },
+    {
+      "q": "What does a larger down payment change?",
+      "a": "You borrow less, so both the payment and the interest fall. Many lenders also offer better terms, or drop mortgage insurance, above a certain share of the price. The threshold depends on the country and the lender."
+    },
+    {
+      "q": "Does the result include all the costs of owning a home?",
+      "a": "It can cover the regular ones: open the section with more costs and enter property tax, insurance, building fees and other yearly costs. Fees paid once at purchase, repairs and utilities are not included."
+    },
+    {
+      "q": "What if the rate changes after a few years?",
+      "a": "This calculation keeps one rate for the whole term. For an adjustable or renewable mortgage, the figure is valid only for the first fixed period. Try a higher rate to see whether you could still afford the payment."
+    }
+  ]
+}

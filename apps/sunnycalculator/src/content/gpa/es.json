@@ -1,0 +1,85 @@
+{
+  "slug": "calculadora-de-promedio-gpa",
+  "name": "GPA",
+  "tag": "Promedio de calificaciones por créditos",
+  "search": [
+    "promedio de calificaciones",
+    "nota media",
+    "universidad",
+    "créditos",
+    "semestre",
+    "gpa",
+    "promedio universitario"
+  ],
+  "title": "Calculadora de GPA: promedio semestral y acumulado",
+  "description": "Calcular el promedio de calificaciones (GPA) en la escala de 4 puntos con notas en letras y créditos, y sumar periodos anteriores para el acumulado.",
+  "h1": "Calculadora de GPA",
+  "lede": "Basta con la nota en letra y los créditos de cada asignatura. Los resultados anteriores son opcionales.",
+  "labels": {
+    "field.name": "Asignatura (opcional)",
+    "field.grade": "Nota",
+    "field.credits": "Créditos",
+    "field.prevGpa": "GPA anterior",
+    "field.prevCredits": "Créditos anteriores",
+    "hint.prevGpa": "Para un solo periodo, dejar vacíos el promedio y los créditos previos.",
+    "opt.grade.aPlus": "A+ (4,0)",
+    "opt.grade.a": "A (4,0)",
+    "opt.grade.aMinus": "A− (3,7)",
+    "opt.grade.bPlus": "B+ (3,3)",
+    "opt.grade.b": "B (3,0)",
+    "opt.grade.bMinus": "B− (2,7)",
+    "opt.grade.cPlus": "C+ (2,3)",
+    "opt.grade.c": "C (2,0)",
+    "opt.grade.cMinus": "C− (1,7)",
+    "opt.grade.dPlus": "D+ (1,3)",
+    "opt.grade.d": "D (1,0)",
+    "opt.grade.dMinus": "D− (0,7)",
+    "opt.grade.f": "F (0)",
+    "out.gpa": "GPA",
+    "out.credits": "Créditos totales",
+    "out.points": "Puntos de calificación",
+    "out.cumulative": "GPA acumulado",
+    "band.f": "Rango F",
+    "band.d": "Rango D",
+    "band.c": "Rango C",
+    "band.b": "Rango B",
+    "band.a": "Rango A",
+    "step.points": "En cada asignatura, multiplicar los puntos de la nota por los créditos y sumar los resultados.",
+    "step.gpa": "Dividir los puntos de calificación entre el total de créditos.",
+    "step.cumulative": "Sumar los puntos y créditos de periodos anteriores y volver a dividir.",
+    "err.both": "Hay que rellenar tanto el GPA anterior como los créditos anteriores, o ninguno.",
+    "err.divzero": "Las asignaturas suman 0 créditos, así que no hay promedio.",
+    "note.scale": "En una escala de 4 puntos. Cada centro fija sus propios límites; conviene consultar sus normas."
+  },
+  "how": {
+    "text": [
+      "El GPA es un promedio en el que las asignaturas con más créditos pesan más. Cada nota en letra tiene un número de puntos p y cada asignatura un número de créditos c. G es el promedio de las asignaturas indicadas.",
+      "En el resultado acumulado (G con índice t), el promedio anterior se convierte primero en puntos multiplicándolo por los créditos anteriores. G y c con índice 0 son el GPA y los créditos anteriores.",
+      "Esta página da [[4]] puntos a una A, [[3]] a una B, [[2]] a una C, [[1]] a una D y ninguno a una F; el signo más o menos cambia el valor en un tercio aproximadamente. Las escalas varían entre centros: algunos dan [[4.3]] a una A+, así que conviene revisar las normas del propio."
+    ]
+  },
+  "example": {
+    "text": [
+      "Un estudiante cursa tres asignaturas: una A de [[3]] créditos, una B+ de [[4]] y una A− de [[3]].",
+      "Los puntos de calificación suman {points}, los créditos son {credits} y el GPA es {gpa}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Las asignaturas de aprobado o suspenso cuentan para el GPA?",
+      "a": "En la mayoría de los centros, un aprobado da créditos pero no puntos y queda fuera del promedio. Un suspenso puede contar como cero puntos. Conviene dejar fuera de la lista las asignaturas aprobadas así y consultar la norma del centro para las suspendidas."
+    },
+    {
+      "q": "¿Qué diferencia hay entre GPA ponderado y no ponderado?",
+      "a": "El GPA no ponderado usa la misma escala para todas las asignaturas. El ponderado da puntos extra a las clases más difíciles, por lo que puede superar [[4]]. Esta calculadora no pondera por dificultad, solo por créditos."
+    },
+    {
+      "q": "¿Un buen periodo puede subir mucho el GPA?",
+      "a": "Depende de los créditos que ya se tengan. Tras [[15]] créditos con [[3]], un periodo de [[15]] créditos con [[4]] da [[3.5]]. Tras [[90]] créditos, el mismo periodo mueve el promedio mucho menos."
+    },
+    {
+      "q": "¿Y si se repite una asignatura?",
+      "a": "Cada centro trata las repeticiones a su manera. Algunos sustituyen la nota antigua por la nueva y otros conservan las dos. Hay que anotar las asignaturas tal como las cuenta el centro."
+    }
+  ]
+}

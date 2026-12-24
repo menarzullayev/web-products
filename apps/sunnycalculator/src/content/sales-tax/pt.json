@@ -1,0 +1,67 @@
+{
+  "slug": "calculadora-de-imposto-sobre-vendas",
+  "name": "Imposto sobre vendas",
+  "tag": "Somar ou retirar imposto, IVA, GST",
+  "search": [
+    "iva",
+    "icms",
+    "imposto",
+    "preço líquido",
+    "preço bruto",
+    "preço sem imposto",
+    "preço com imposto"
+  ],
+  "title": "Calculadora de imposto sobre vendas: somar ou retirar (IVA)",
+  "description": "Some imposto sobre vendas, IVA ou GST a um preço líquido, ou retire-o de um total que já o inclui. Informe a alíquota e veja o imposto à parte.",
+  "h1": "Calculadora de imposto sobre vendas",
+  "lede": "Digite a alíquota que se aplica a você e some o imposto a um preço ou separe-o de um total.",
+  "labels": {
+    "mode.add": "Somar imposto",
+    "mode.remove": "Retirar imposto",
+    "field.net": "Preço sem imposto",
+    "field.gross": "Total com imposto",
+    "field.rate": "Alíquota",
+    "hint.rate": "Confira a alíquota atual onde você compra ou vende.",
+    "out.total": "Total com imposto",
+    "out.net": "Preço sem imposto",
+    "out.tax": "Valor do imposto",
+    "cap.add": "{net} mais {rate} de imposto dá {total}",
+    "cap.remove": "{gross} com {rate} de imposto incluído equivale a {net} sem imposto",
+    "step.tax": "Multiplique o preço pela alíquota e divida por 100.",
+    "step.total": "Some o imposto ao preço.",
+    "step.net": "Divida o total por um mais a alíquota em forma decimal.",
+    "step.included": "O restante do total é imposto."
+  },
+  "how": {
+    "text": [
+      "N é o preço sem imposto, G é o total com imposto, r é a alíquota em porcentagem e T é o próprio imposto.",
+      "O imposto sobre vendas (sales tax), o imposto sobre valor agregado (IVA) e o imposto sobre bens e serviços (GST) são cobrados de maneiras diferentes, mas, em um único preço, a conta é a mesma.",
+      "Retirar o imposto é uma divisão, e não a subtração da alíquota sobre o total. A alíquota foi aplicada sobre N, então tirar a mesma porcentagem do número maior G retiraria demais.",
+      "As alíquotas dependem do local, do tipo de mercadoria e da data. Confira a alíquota local em vigor antes de confiar em um valor. Os cupons fiscais reais também podem arredondar o imposto por item ou por conta."
+    ]
+  },
+  "example": {
+    "text": [
+      "Uma escrivaninha custa {net} sem imposto e a alíquota é de {rate}.",
+      "O imposto é de {tax}, então o valor a pagar é {total}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Como retirar o imposto de um total?",
+      "a": "Divida o total por um mais a alíquota em forma decimal. Com uma alíquota de [[20]]%, um total de [[120]] dividido por [[1.2]] dá [[100]] sem imposto."
+    },
+    {
+      "q": "Por que retirar um imposto de [[20]]% não é o mesmo que subtrair [[20]]%?",
+      "a": "O imposto foi calculado sobre o preço menor. Subtrair [[20]]% de [[120]] deixa [[96]], enquanto o preço sem imposto era [[100]]."
+    },
+    {
+      "q": "Qual alíquota devo informar?",
+      "a": "Use a alíquota em vigor no seu local e para o tipo de mercadoria, conforme publicada pela autoridade tributária. Quando vários impostos incidem sobre o mesmo preço, informe a soma das alíquotas apenas se cada um for calculado sobre o preço líquido."
+    },
+    {
+      "q": "O IVA é diferente do imposto sobre vendas?",
+      "a": "O imposto sobre vendas geralmente é cobrado uma única vez, na venda final. O IVA e o GST são recolhidos em cada etapa da cadeia, e as empresas recuperam o que pagaram. Para quem compra, aparece uma só alíquota nos dois casos."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "source": {
+    "name": "NIST: Guide to the SI (SP 811), Appendix B.8 Factors for Units",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "type": "length",
+        "value": "100",
+        "lengthFrom": "m",
+        "lengthTo": "ft"
+      },
+      "expect": {
+        "result": "328.08399"
+      }
+    },
+    {
+      "raw": {
+        "type": "length",
+        "value": "26.2",
+        "lengthFrom": "mi",
+        "lengthTo": "km"
+      },
+      "expect": {
+        "result": "42.164813"
+      }
+    },
+    {
+      "raw": {
+        "type": "temperature",
+        "value": "-40",
+        "temperatureFrom": "f",
+        "temperatureTo": "c"
+      },
+      "expect": {
+        "result": "-40"
+      }
+    },
+    {
+      "raw": {
+        "type": "temperature",
+        "value": "-273.15",
+        "temperatureFrom": "c",
+        "temperatureTo": "k"
+      },
+      "expect": {
+        "result": "0"
+      }
+    },
+    {
+      "raw": {
+        "type": "volume",
+        "value": "10",
+        "volumeFrom": "galUS",
+        "volumeTo": "l"
+      },
+      "expect": {
+        "result": "37.854118"
+      }
+    },
+    {
+      "raw": {
+        "type": "mass",
+        "value": "0",
+        "massFrom": "kg",
+        "massTo": "lb"
+      },
+      "expect": {
+        "result": "0"
+      }
+    }
+  ]
+}

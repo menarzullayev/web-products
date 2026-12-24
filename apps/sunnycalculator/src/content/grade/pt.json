@@ -1,0 +1,75 @@
+{
+  "slug": "calculadora-de-notas",
+  "name": "Notas",
+  "tag": "Média da disciplina e nota no exame final",
+  "search": [
+    "notas",
+    "prova final",
+    "escola",
+    "média ponderada",
+    "boletim",
+    "quanto preciso tirar",
+    "nota da prova"
+  ],
+  "title": "Calculadora de notas: média ponderada e exame final",
+  "description": "Descubra sua média na disciplina a partir de notas com pesos, ou quanto precisa tirar no exame final para atingir a nota desejada. Com os cálculos.",
+  "h1": "Calculadora de notas",
+  "lede": "Calcule a média ponderada das suas avaliações ou descubra quanto você precisa tirar no exame final.",
+  "labels": {
+    "mode.weighted": "Média ponderada",
+    "mode.final": "Exame final",
+    "field.name": "Avaliação (opcional)",
+    "field.score": "Nota",
+    "field.weight": "Peso",
+    "field.current": "Nota atual",
+    "field.wanted": "Nota desejada",
+    "field.finalWeight": "Peso do exame final",
+    "out.average": "Média ponderada",
+    "out.totalWeight": "Peso total",
+    "out.needed": "Nota necessária no exame",
+    "band.below50": "Menos da metade",
+    "band.from50": "Metade ou mais",
+    "band.from70": "Bom",
+    "band.from85": "Muito bom",
+    "cap.weighted": "Sua média ponderada é {average}, com peso total de {totalWeight}",
+    "cap.final": "Para terminar com {wanted}, você precisa de {needed} no exame final",
+    "step.products": "Multiplique cada nota pelo seu peso e some os produtos.",
+    "step.divide": "Divida essa soma pelo peso total.",
+    "step.final": "Subtraia da meta a parte que a nota atual já garante e depois divida pelo peso do exame.",
+    "err.divzero": "Os pesos somam 0, então não é possível calcular a média.",
+    "note.weightsNot100": "Os pesos não somam 100%. A média considera apenas as avaliações listadas.",
+    "note.over100": "A nota necessária passa de 100%. Sem pontos extras, não é possível atingir essa meta.",
+    "note.alreadySafe": "Você atinge essa meta mesmo tirando 0 no exame final.",
+    "note.scale": "Referência geral em porcentagem. A nota mínima e os conceitos em letras variam de uma escola para outra."
+  },
+  "how": {
+    "text": [
+      "Na primeira fórmula, cada nota s é multiplicada pelo seu peso w, e A é a soma desses produtos dividida pela soma dos pesos. Como se divide pelo total, os pesos podem ser porcentagens, pontos ou qualquer outra medida.",
+      "Na segunda fórmula, C é a sua nota atual, T é a nota desejada, w é a parcela do exame final escrita como fração e x é a nota que você precisa tirar no exame."
+    ]
+  },
+  "example": {
+    "text": [
+      "Os trabalhos receberam [[88]]% e valem [[30]]%, a prova parcial recebeu [[76]]% e vale [[30]]%, e um projeto recebeu [[92]]% e vale [[40]]%.",
+      "Os produtos de nota e peso são somados e divididos pelo peso total de {totalWeight}. A média da disciplina é {average}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Quanto preciso no exame final para chegar a [[90]]% se tenho [[88]]% e ele vale [[20]]%?",
+      "a": "O que já foi feito dá [[88]] × [[0.8]] = [[70.4]] pontos. A meta é [[90]], então o exame precisa acrescentar [[19.6]] pontos, e [[19.6]] ÷ [[0.2]] = [[98]]%."
+    },
+    {
+      "q": "Qual é a diferença entre média ponderada e média simples?",
+      "a": "A média simples trata todas as notas da mesma forma. A média ponderada permite que uma prova valha mais que um teste rápido. Com pesos iguais, as duas dão o mesmo número."
+    },
+    {
+      "q": "E se parte da disciplina ainda não tiver nota?",
+      "a": "Liste apenas o que já foi avaliado. O resultado é a sua nota até agora, que você pode usar como nota atual no modo de exame final."
+    },
+    {
+      "q": "Posso informar pontos em vez de porcentagens?",
+      "a": "Primeiro transforme cada nota em porcentagem, dividindo os pontos obtidos pelos pontos possíveis. Os pontos possíveis podem então servir como peso."
+    }
+  ]
+}

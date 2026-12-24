@@ -1,0 +1,81 @@
+{
+  "slug": "discount-calculator",
+  "name": "Discount",
+  "tag": "Sale price, percent off, old price",
+  "search": [
+    "sale",
+    "price off",
+    "reduction",
+    "markdown",
+    "coupon",
+    "shopping"
+  ],
+  "title": "Discount Calculator: Sale Price and Percent Off",
+  "description": "Work out a sale price, the percent off between two prices, or the price before a discount. A second discount on top of the first is supported.",
+  "h1": "Discount Calculator",
+  "lede": "See what a reduced item really costs and how much stays in your pocket.",
+  "labels": {
+    "mode.price": "Sale price",
+    "mode.percent": "Percent off",
+    "mode.original": "Original price",
+    "field.price": "Original price",
+    "field.sale": "Sale price",
+    "field.percent": "Discount",
+    "field.extra": "Extra discount",
+    "hint.extra": "Optional. Taken off the already reduced price.",
+    "out.final": "Final price",
+    "out.save": "You save",
+    "out.total": "Total discount",
+    "out.off": "Discount",
+    "out.original": "Price before discount",
+    "cap.price": "{price} with {percent} off is {final}",
+    "cap.extra": "{price} with {percent} off and then {extra} off is {final}",
+    "cap.percent": "Going from {price} to {sale} is {off} off",
+    "cap.original": "{sale} after {percent} off means the price was {original}",
+    "step.price": "Take the discount share away from the price.",
+    "step.first": "Apply the first discount.",
+    "step.second": "Apply the extra discount to the reduced price.",
+    "step.save": "Subtract the sale price from the original price.",
+    "step.off": "Divide the saving by the original price and multiply by 100.",
+    "step.original": "Divide the sale price by the share of the price that is left.",
+    "step.saved": "Subtract the sale price to get the saving.",
+    "err.higher": "The sale price is higher than the original price.",
+    "err.full": "At 100% off the original price cannot be worked out."
+  },
+  "how": {
+    "tex": [
+      "S = P \\left(1 - \\frac{d}{100}\\right) \\left(1 - \\frac{e}{100}\\right)",
+      "d = \\frac{P - S}{P} \\cdot 100\\%",
+      "P = \\frac{S}{1 - d / 100}"
+    ],
+    "text": [
+      "P is the price before the sale, S is the price you pay, d is the discount and e is an extra discount. Leave e at zero when there is only one reduction.",
+      "To read a price tag backwards, divide the saving P − S by the old price P. The old price is always the base of the percentage.",
+      "The third formula rebuilds the old price from the sale price. Adding the discount percentage back onto S gives too small a number, because that percentage was measured on P and not on S."
+    ]
+  },
+  "example": {
+    "text": [
+      "Shoes are listed at {price} and marked {percent} off.",
+      "The price you pay is {final}, so you keep {save}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is [[20]]% off plus an extra [[10]]% off the same as [[30]]% off?",
+      "a": "No. The extra [[10]]% is taken from the reduced price. On [[100]], the first discount leaves [[80]] and the second leaves [[72]], which is [[28]]% off in total."
+    },
+    {
+      "q": "Does the order of two percentage discounts matter?",
+      "a": "No, because the two factors are multiplied. A fixed amount off combined with a percentage off is different: there the order changes the result."
+    },
+    {
+      "q": "How do I find the price before a discount?",
+      "a": "Divide the sale price by one minus the discount as a fraction. A price of [[60]] after [[25]]% off is [[60]] divided by [[0.75]], which is [[80]]."
+    },
+    {
+      "q": "Is sales tax included in the result?",
+      "a": "No. The result is the discounted price as you entered it. If your prices are shown before tax, add the tax to the sale price afterwards."
+    }
+  ]
+}

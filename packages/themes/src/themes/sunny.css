@@ -1,0 +1,74 @@
+:root {
+  --result-size: 4rem; --result-char: 0.6;
+  --font: 'Plus Jakarta Sans Variable', 'Manrope Variable', system-ui, sans-serif;
+  --font-num: var(--font);
+  --radius: 16px;
+  --radius-s: 16px;
+  --radius-l: 24px;
+  --gap: 12px;
+}
+.page { padding: 0 20px 24px; }
+.site-header { margin: 0 -20px 8px; padding: 6px 14px 6px 20px; border-width: 0 0 1px; border-radius: 0; background: var(--bg); }
+.brand { font-weight: 800; }
+.brand-mark { background: none; color: var(--accent); }
+.brand-mark svg { width: 24px; height: 24px; stroke-width: 2.4; }
+.header-actions .icon-btn > * { background: none; border-radius: 99px; color: var(--muted); }
+.header-actions [data-open='language'] > * { background: var(--surface); border: 1px solid var(--border); color: var(--text); height: 32px; }
+.crumbs, .title-row, .lede, .note { padding-inline: 0; }
+h1 { font-size: 1.75rem; letter-spacing: -0.03em; overflow-wrap: anywhere; hyphens: auto; }
+h2 { font-size: 1.125rem; font-weight: 700; letter-spacing: -0.015em; }
+
+.tabs { border: 0; border-radius: 28px; }
+.tab { border-radius: 24px; }
+.segmented, .seg { border-radius: 24px; }
+
+/* Label above, only the input itself is boxed */
+.fields .field { padding: 0; background: none; border: 0; outline: 0; }
+.field-label { padding-left: 4px; }
+.field-box { align-items: center; padding: 3px 16px; background: var(--field-bg); border: var(--line) solid var(--border); border-radius: var(--radius); }
+.field-box:focus-within { outline: 2px solid var(--focus); outline-offset: -1px; }
+.field[data-invalid] .field-box { border-color: var(--danger); }
+.field-input { font-size: 1.375rem; min-height: 46px; }
+.affix { font-size: 1.1rem; }
+.row .field-input { font-size: 1rem; }
+:is([data-kind='select'], [data-kind='date'], [data-kind='time'], [data-kind='text'], [data-kind='list']) .field-input { font-size: 1.05rem; }
+.expr-box .field-input { font-size: 1.7rem; }
+.keys-fn .key { font-size: min(0.85rem, 3.8vw); }
+.row .field { justify-content: flex-end; padding: 0; }
+.row .field-box { padding: 0 6px; border-radius: 12px; }
+
+.key { border-radius: 16px; background: var(--surface); }
+.key[data-kind='eq'] { background: var(--btn-bg); border-color: transparent; }
+
+.result { padding: 24px 18px 18px; text-align: center; border: 1px solid var(--result-line); border-radius: var(--radius-l); }
+.result-label { letter-spacing: 0.1em; }
+.result-value { margin-top: 4px; color: var(--value); line-height: 1.05; letter-spacing: -0.045em; }
+.result-caption { font-size: 0.95rem; font-weight: 500; color: var(--result-muted); }
+.result-more { text-align: left; border-color: var(--result-line); }
+.result-more > div { border-color: var(--result-line); }
+.result-actions { justify-content: center; gap: 12px; margin-top: 6px; }
+.btn { border-radius: 99px; background: var(--bg); }
+.btn-primary { background: var(--btn-bg); }
+.btn-quiet { background: none; }
+.result .btn { min-width: 7.5rem; padding: 0 22px; }
+
+/* Text sections sit on the page, divided by hairlines instead of boxed */
+main .card:not(.calc-card) { padding: 20px 0 4px; background: none; border-width: var(--line) 0 0; border-radius: 0; box-shadow: none; }
+.formula, .step-expr { border: var(--line) solid var(--border); background: var(--surface); border-radius: var(--radius); }
+.formula { padding: 14px 16px; }
+.step-expr { font-family: 'JetBrains Mono Variable', ui-monospace, monospace; }
+.prose p, .prose li { color: var(--muted); }
+.ad { background: var(--surface); }
+
+.calc-card { background: var(--surface); }
+.calc-card:hover { background: var(--result-bg); border-color: var(--result-line); }
+.card-icon { background: var(--result-bg); }
+.card-name { font-weight: 600; }
+.related .calc-card { flex-direction: row; align-items: center; justify-content: space-between; min-height: 52px; padding: 10px 14px; }
+.related .card-icon, .related .card-tag { display: none; }
+.related .card-name { min-width: 0; font-size: 0.9rem; }
+.related .cards > li:not([data-fav]) .calc-card::after { content: '→'; color: var(--muted); }
+.related .cards > li[data-fav] .calc-card::after { position: static; }
+
+.site-footer { margin: 16px -20px 0; padding: 10px 20px; border-width: var(--line) 0 0; border-radius: 0; background: var(--bg); }
+.site-footer :is(a, button) { text-decoration: none; }

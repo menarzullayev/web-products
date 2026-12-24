@@ -1,0 +1,53 @@
+{
+  "source": {
+    "name": "Wikipedia: Leap year (birthdays of people born on 29 February)",
+    "url": "https://en.wikipedia.org/wiki/Leap_year",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "birth": "1994-05-17",
+        "on": "2026-12-24"
+      },
+      "expect": {
+        "months": "391",
+        "days": "11909",
+        "next": "2027-05-17"
+      }
+    },
+    {
+      "raw": {
+        "birth": "2000-02-29",
+        "on": "2025-02-28"
+      },
+      "expect": {
+        "months": "299",
+        "days": "9131",
+        "next": "2025-03-01"
+      }
+    },
+    {
+      "raw": {
+        "birth": "2000-02-29",
+        "on": "2025-03-01"
+      },
+      "expect": {
+        "months": "300",
+        "days": "9132",
+        "next": "2025-03-01"
+      }
+    },
+    {
+      "raw": {
+        "birth": "2026-12-24",
+        "on": "2026-12-24"
+      },
+      "expect": {
+        "months": "0",
+        "days": "0",
+        "next": "2026-12-24"
+      }
+    }
+  ]
+}

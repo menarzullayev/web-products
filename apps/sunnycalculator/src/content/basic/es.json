@@ -1,0 +1,59 @@
+{
+  "slug": "calculadora-basica",
+  "name": "Calculadora básica",
+  "tag": "Sumar, restar, multiplicar y dividir",
+  "search": [
+    "calculadora simple",
+    "sumar",
+    "restar",
+    "multiplicar",
+    "dividir",
+    "aritmética",
+    "cuentas",
+    "más y menos",
+    "tecla de porcentaje"
+  ],
+  "title": "Calculadora básica online con porcentaje y paréntesis",
+  "description": "Calculadora básica gratis para sumar, restar, multiplicar y dividir, con porcentajes y paréntesis. La operación completa permanece visible mientras se escribe.",
+  "h1": "Calculadora básica",
+  "lede": "Se puede escribir una operación completa con las teclas en pantalla o con el teclado y revisarla antes de dar por bueno el resultado.",
+  "labels": {
+    "field.expr": "Operación",
+    "err.syntax": "No se puede leer esta operación. Conviene revisar los signos y paréntesis.",
+    "err.incomplete": "La operación aún no está completa.",
+    "err.factorial": "El factorial requiere un número entero de 0 a 170.",
+    "note.percentAdded": "El porcentaje se calcula sobre el número anterior: se sumó {amount} a {base}.",
+    "note.percentOff": "El porcentaje se calcula sobre el número anterior: se restó {amount} de {base}."
+  },
+  "how": {
+    "text": [
+      "La multiplicación y la división se hacen antes que la suma y la resta, y los paréntesis antes que todo lo demás. En la primera fórmula, a, b y c son números cualesquiera.",
+      "Cuando un porcentaje p sigue a un signo más o menos, representa esa parte de la cantidad a que lo precede. Es lo que muestran la segunda y la tercera fórmula. En cualquier otro lugar, el signo de porcentaje divide el número entre [[100]].",
+      "La aritmética es decimal, así que una suma como [[0.1]] + [[0.2]] da exactamente [[0.3]]."
+    ]
+  },
+  "example": {
+    "text": [
+      "Un club pide [[48]] camisetas a [[12.5]] cada una y paga [[20]] por el envío. La operación es {expr}.",
+      "Primero se hace la multiplicación y después se suma el envío. El total es {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Por qué 2 + 3 × 4 da 14 y no 20?",
+      "a": "La multiplicación va antes que la suma, así que primero se calcula 3 × 4 y luego se suma 2 a 12. Si la suma debe hacerse primero, se escribe (2 + 3) × 4."
+    },
+    {
+      "q": "¿Cómo funciona la tecla de porcentaje?",
+      "a": "Después de un signo más o menos, toma una parte del número de la izquierda: [[200]] + 10% es [[220]]. Después de un signo de multiplicación es una simple fracción: [[200]] × 10% es 20."
+    },
+    {
+      "q": "¿Es obligatorio cerrar todos los paréntesis?",
+      "a": "Los paréntesis de cierre del final se pueden omitir. Un paréntesis de cierre sin su apertura se señala como error."
+    },
+    {
+      "q": "¿Por qué no se puede dividir entre cero?",
+      "a": "Dividir es preguntar cuántas veces cabe el divisor en un número. Por muchos ceros que se sumen, el resultado sigue siendo cero, así que no hay respuesta posible."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "source": {
+    "name": "OpenStax: Introductory Statistics 2e, 2.7 Measures of the Spread of the Data",
+    "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "sample",
+        "values": "2 4 4 4 5 5 7 9"
+      },
+      "expect": {
+        "sd": "2.13809",
+        "variance": "4.571429",
+        "mean": "5"
+      }
+    },
+    {
+      "raw": {
+        "mode": "population",
+        "values": "2 4 4 4 5 5 7 9"
+      },
+      "expect": {
+        "sd": "2",
+        "variance": "4",
+        "mean": "5"
+      }
+    },
+    {
+      "raw": {
+        "mode": "population",
+        "values": "-3 -3 -3"
+      },
+      "expect": {
+        "sd": "0",
+        "variance": "0",
+        "mean": "-3"
+      }
+    }
+  ]
+}

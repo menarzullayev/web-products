@@ -1,0 +1,72 @@
+{
+  "slug": "calculadora-de-potencia-e-raiz",
+  "name": "Potência e raiz",
+  "tag": "Potências, raízes e logaritmos",
+  "search": [
+    "potenciação",
+    "elevado a",
+    "expoentes",
+    "potências",
+    "ao quadrado",
+    "ao cubo",
+    "índices"
+  ],
+  "title": "Calculadora de potência, raiz e logaritmo",
+  "description": "Eleve um número a qualquer potência, calcule raiz quadrada, cúbica ou de índice maior, ou o logaritmo em qualquer base. Aceita expoentes negativos e decimais.",
+  "h1": "Calculadora de potência, raiz e logaritmo",
+  "lede": "Três perguntas relacionadas em um só lugar: quanto vale uma potência, qual número foi elevado e qual era o expoente.",
+  "labels": {
+    "mode.power": "Potência",
+    "mode.root": "Raiz",
+    "mode.log": "Logaritmo",
+    "field.base": "Base",
+    "field.exp": "Expoente",
+    "field.x": "Número",
+    "field.degree": "Índice da raiz",
+    "field.arg": "Número",
+    "field.logBase": "Base do logaritmo",
+    "out.ln": "Logaritmo natural",
+    "out.log10": "Logaritmo de base 10",
+    "cap.power": "{base} elevado a {exp} é {result}",
+    "cap.root": "A raiz de índice {degree} de {x} é {result}",
+    "cap.log": "O logaritmo de {arg} na base {logBase} é {result}",
+    "step.power": "Use a base como fator tantas vezes quanto indica o expoente.",
+    "step.negative": "Um expoente negativo significa 1 dividido pela potência positiva.",
+    "step.fractional": "Uma potência com expoente decimal é calculada por meio de logaritmos.",
+    "step.root": "Uma raiz é uma potência cujo expoente é 1 dividido pelo índice.",
+    "step.oddRoot": "A raiz de índice ímpar de um número negativo é o oposto da raiz do valor absoluto dele.",
+    "step.log": "Divida o logaritmo natural do número pelo da base.",
+    "err.baseOne": "A base não pode ser 1: toda potência de 1 é 1."
+  },
+  "how": {
+    "text": [
+      "Em uma potência, b é a base e n é o expoente. Para n inteiro, a base é multiplicada por ela mesma, e um expoente negativo dá o inverso.",
+      "A raiz de índice n de x é o número que, elevado à potência n, resulta em x.",
+      "Um logaritmo pergunta pelo expoente: a que potência se deve elevar b para obter x? Ele pode ser calculado com logaritmos naturais, escritos ln."
+    ]
+  },
+  "example": {
+    "text": [
+      "Uma folha de papel é dobrada ao meio várias vezes (número de dobras: {exp}). Cada dobra duplica a quantidade de camadas.",
+      "Eleve {base} à potência {exp}: o papel dobrado fica com {result} camadas."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Por que todo número elevado a 0 é igual a 1?",
+      "a": "Cada passo para baixo no expoente divide pela base. Ao passar da primeira potência para a potência 0, a base é dividida por ela mesma, o que dá 1. O caso de 0 elevado a 0 é tratado aqui como indefinido."
+    },
+    {
+      "q": "Posso tirar a raiz de um número negativo?",
+      "a": "Se o índice for ímpar, sim: a raiz cúbica de −8 é −2. Uma raiz de índice par não tem valor real, porque uma potência par nunca é negativa."
+    },
+    {
+      "q": "O que significa um expoente fracionário?",
+      "a": "O denominador é uma raiz e o numerador é uma potência. Assim, 8 elevado a 2/3 é a raiz cúbica de 8 ao quadrado, que é 4."
+    },
+    {
+      "q": "Qual é a diferença entre ln e log?",
+      "a": "O logaritmo natural, ln, usa a base e, cerca de [[2.71828]]. Nas calculadoras, log sem indicação de base costuma ser de base 10."
+    }
+  ]
+}

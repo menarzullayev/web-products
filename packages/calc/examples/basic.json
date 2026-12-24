@@ -1,0 +1,57 @@
+{
+  "source": {
+    "name": "Casio Support: fx-95MS/500MS manual, Percent Calculations",
+    "url": "https://support.casio.com/global/en/calc/manual/fx-95MS_500MS_en/basic_calculations/percent_calculations.html",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "expr": "100+10%"
+      },
+      "expect": {
+        "result": "110"
+      }
+    },
+    {
+      "raw": {
+        "expr": "100-10%"
+      },
+      "expect": {
+        "result": "90"
+      }
+    },
+    {
+      "raw": {
+        "expr": "100*10%"
+      },
+      "expect": {
+        "result": "10"
+      }
+    },
+    {
+      "raw": {
+        "expr": "100/10%"
+      },
+      "expect": {
+        "result": "1000"
+      }
+    },
+    {
+      "raw": {
+        "expr": "30000000000+1"
+      },
+      "expect": {
+        "result": "30000000001"
+      }
+    },
+    {
+      "raw": {
+        "expr": "2+3*4"
+      },
+      "expect": {
+        "result": "14"
+      }
+    }
+  ]
+}

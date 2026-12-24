@@ -1,0 +1,11 @@
+---
+// Icons of the page around the calculator; they need no script
+const PATHS: Record<string, string> = {
+  search: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM20 20l-4-4',
+  palette: 'M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.6-2.2-.5-1.4.4-2.8 2-2.8H18a3 3 0 0 0 3-3c0-5.5-4-10-9-10ZM7.5 11h.01M10 7.5h.01M14.5 7.5h.01',
+  gear: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 5v4M9 15v4',
+  star: 'm12 4 2.5 5.2 5.7.8-4.1 4 1 5.6L12 16.9 6.900 19.600l1-5.600-4.100-4 5.700-.8Z',
+};
+const { name } = Astro.props as { name: string };
+---
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d={PATHS[name]} /></svg>

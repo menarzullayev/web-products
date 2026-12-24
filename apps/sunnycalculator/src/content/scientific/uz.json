@@ -1,0 +1,66 @@
+{
+  "slug": "ilmiy-kalkulyator",
+  "name": "Ilmiy kalkulyator",
+  "tag": "Trigonometriya, logarifm, daraja, ildiz",
+  "search": [
+    "sin cos tan",
+    "trigonometriya",
+    "logarifm",
+    "kvadrat ildiz",
+    "daraja",
+    "faktorial",
+    "radian",
+    "tenglama",
+    "injenerlik kalkulyatori"
+  ],
+  "title": "Ilmiy kalkulyator: sinus, logarifm va daraja onlayn",
+  "description": "Qatorlari tahrirlanadigan bepul ilmiy kalkulyator: trigonometriya, logarifm, daraja, ildiz va faktorial, gradus yoki radianda.",
+  "h1": "Ilmiy kalkulyator",
+  "lede": "Har bir hisobni qogʻozdagidek alohida qatorga yozing. Istalgan qatorni oʻzgartirsangiz, pastdagilari ham yangilanadi.",
+  "labels": {
+    "mode.deg": "DEG",
+    "mode.rad": "RAD",
+    "field.expr": "Ifoda",
+    "err.syntax": "Bu ifodani oʻqib boʻlmadi. Amal belgilari, funksiya nomlari va qavslarni tekshiring.",
+    "err.incomplete": "Yozishda davom eting: ifoda hali tugallanmagan.",
+    "err.factorial": "Faktorial uchun 0 dan 170 gacha butun son kerak.",
+    "err.ans": "Bu qatordan yuqorida “ans” uchun natija yoʻq.",
+    "note.percentAdded": "Foiz undan oldingi sondan olinadi: {base} ga {amount} qoʻshildi.",
+    "note.percentOff": "Foiz undan oldingi sondan olinadi: {base} dan {amount} ayirildi."
+  },
+  "how": {
+    "text": [
+      "Birinchi formula ikki burchak birligini bogʻlaydi: gradusdagi burchakni radianga oʻtkazish uchun uni pi soniga koʻpaytirib, [[180]] ga boʻlish kerak. DEG va RAD tugmasi trigonometrik funksiyalar qaysi birlikda ishlashini belgilaydi: bu siz kiritadigan burchaklarga ham, teskari funksiyalar qaytaradigan burchaklarga ham tegishli.",
+      "Ikkinchi formulada x musbat son. log tugmasining asosi 10, ln tugmasining asosi esa taxminan [[2.71828]] ga teng e soni.",
+      "Uchinchi formulada n butun son. Darajalar oʻngdan chapga hisoblanadi, daraja oldidagi minus esa darajaga koʻtarilgandan keyin qoʻllanadi, shuning uchun -3^2 ifoda -9 ga teng. ans soʻzi yuqoridagi qator natijasini bildiradi."
+    ]
+  },
+  "example": {
+    "text": [
+      "DEG tanlangan holda {expr} ifodani olaylik. 30 gradusning sinusi yarimga teng, 16 ning kvadrat ildizini kvadratga koʻtarsak, yana 16 chiqadi.",
+      "Ikki qismni qoʻshsak, natija: {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Gradusni ishlataymi yoki radiannimi?",
+      "a": "Transportir bilan oʻlchangan yoki geometriya masalalarida berilgan burchaklar uchun gradusni tanlang. Matematik analiz, pi qatnashgan fizika formulalari va koʻpchilik dasturlash tillarida radian ishlatiladi."
+    },
+    {
+      "q": "Nega 90 gradusning tangensi aniqlanmagan?",
+      "a": "Tangens sinusning kosinusga nisbatidir, 90 gradusning kosinusi esa nolga teng. Bu burchakka yaqinlashgan sari tangens cheksiz kattalashadi."
+    },
+    {
+      "q": "log va ln nimasi bilan farq qiladi?",
+      "a": "log 10 asosli logarifm, shuning uchun [[1000]] ning logarifmi 3 ga teng. ln esa e asosli logarifm boʻlib, oʻsish va kamayish formulalarida aynan u uchraydi."
+    },
+    {
+      "q": "Qanchagacha faktorialni hisoblay oladi?",
+      "a": "Eng kattasi 170!, unda [[307]] ta raqam bor. Faqat 0 dan boshlab butun sonlar qabul qilinadi, 0! esa 1 ga teng."
+    },
+    {
+      "q": "Koʻpaytirish belgisini yozmasa boʻladimi?",
+      "a": "Ha, qavs, oʻzgarmas son yoki funksiya oldidan yozmasa boʻladi. 2π, 2(3 + 4) va 2sin(30) koʻpaytma deb oʻqiladi."
+    }
+  ]
+}

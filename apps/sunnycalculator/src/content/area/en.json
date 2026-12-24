@@ -1,0 +1,100 @@
+{
+  "slug": "area-calculator",
+  "name": "Area",
+  "tag": "Rectangle, circle and more",
+  "search": [
+    "square metres",
+    "square feet",
+    "surface",
+    "circle area",
+    "room size"
+  ],
+  "title": "Area Calculator: Rectangle, Circle, Triangle and More",
+  "description": "Work out the area of a rectangle, square, triangle, circle, ellipse, trapezoid, parallelogram or sector, in metric or imperial units, with the formula used.",
+  "h1": "Area Calculator",
+  "lede": "Select a shape, enter its measurements and get the surface it covers in square metres or square feet.",
+  "labels": {
+    "field.shape": "Shape",
+    "opt.shape.rectangle": "Rectangle",
+    "opt.shape.square": "Square",
+    "opt.shape.triangle": "Triangle",
+    "opt.shape.circle": "Circle",
+    "opt.shape.ellipse": "Ellipse",
+    "opt.shape.trapezoid": "Trapezoid",
+    "opt.shape.parallelogram": "Parallelogram",
+    "opt.shape.sector": "Sector of a circle",
+    "field.length": "Length",
+    "field.width": "Width",
+    "field.side": "Side",
+    "field.base": "Base",
+    "field.baseA": "First parallel side",
+    "field.baseB": "Second parallel side",
+    "field.height": "Height",
+    "field.radius": "Radius",
+    "field.angle": "Central angle",
+    "field.axisA": "Semi-major axis",
+    "field.axisB": "Semi-minor axis",
+    "out.area": "Area",
+    "out.perimeter": "Perimeter",
+    "out.circumference": "Circumference",
+    "out.arc": "Arc length",
+    "cap.rectangle": "A {length} by {width} rectangle covers {area}",
+    "cap.square": "A square with side {side} covers {area}",
+    "cap.triangle": "A triangle with base {base} and height {height} covers {area}",
+    "cap.circle": "A circle of radius {radius} covers {area}",
+    "cap.ellipse": "An ellipse with semi-axes {axisA} and {axisB} covers {area}",
+    "cap.trapezoid": "The trapezoid covers {area}",
+    "cap.parallelogram": "A parallelogram with base {base} and height {height} covers {area}",
+    "cap.sector": "A {angle} sector of radius {radius} covers {area}",
+    "step.rectangle": "Multiply the length by the width.",
+    "step.rectanglePerimeter": "For the perimeter, double the sum of length and width.",
+    "step.square": "Multiply the side by itself.",
+    "step.squarePerimeter": "A square has four equal sides.",
+    "step.triangle": "Take half of base times height.",
+    "step.circle": "Multiply π by the radius squared.",
+    "step.circumference": "The circumference is twice π times the radius.",
+    "step.ellipse": "Multiply π by both semi-axes.",
+    "step.trapezoid": "Average the two parallel sides and multiply by the height.",
+    "step.parallelogram": "Multiply the base by the perpendicular height.",
+    "step.sector": "Take the share of the full circle that the angle represents.",
+    "step.arc": "The same share of the circumference is the length of the arc."
+  },
+  "how": {
+    "tex": [
+      "A = l w, \\quad A = a^2",
+      "A = \\tfrac{1}{2} b h, \\quad A = b h",
+      "A = \\frac{a + c}{2} h",
+      "A = \\pi r^2, \\quad A = \\pi p q",
+      "A = \\frac{\\theta}{360^\\circ} \\pi r^2"
+    ],
+    "text": [
+      "A is the area. A rectangle has length l and width w, and a square has side a.",
+      "For a triangle and a parallelogram, b is the base and h is the height measured at a right angle to it. A trapezoid has parallel sides a and c.",
+      "A circle has radius r. An ellipse has semi-axes p and q, which are half of its longest and shortest widths. A sector is a slice of a circle with central angle θ in degrees."
+    ]
+  },
+  "example": {
+    "text": [
+      "A room is {length} long and {width} wide. How much flooring does it need?",
+      "Multiply {length} by {width} to get {area}. A skirting board around all four walls, ignoring the door, is {perimeter} long."
+    ]
+  },
+  "faq": [
+    {
+      "q": "How many square feet are in a square metre?",
+      "a": "One square metre is about [[10.764]] square feet. A foot is exactly [[0.3048]] metres, and the factor for area is that number squared."
+    },
+    {
+      "q": "How do I measure an L-shaped room?",
+      "a": "Split it into two rectangles, calculate each one and add the results. Check that the two parts do not overlap."
+    },
+    {
+      "q": "Does doubling the sides double the area?",
+      "a": "No, it makes the area four times as large, because both dimensions grow. The same holds for the radius of a circle."
+    },
+    {
+      "q": "I only know the diameter of a circle. What do I enter?",
+      "a": "Halve the diameter and enter that as the radius. A table [[1.2]] metres across has a radius of [[0.6]] metres."
+    }
+  ]
+}

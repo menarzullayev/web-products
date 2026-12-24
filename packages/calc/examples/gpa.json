@@ -1,0 +1,83 @@
+{
+  "source": {
+    "name": "UCLA International Center: Grading System",
+    "url": "https://internationalcenter.ucla.edu/resources/grading-system",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "courses.n": "3",
+        "courses.0.name": "",
+        "courses.0.grade": "a",
+        "courses.0.credits": "3",
+        "courses.1.name": "",
+        "courses.1.grade": "bPlus",
+        "courses.1.credits": "4",
+        "courses.2.name": "",
+        "courses.2.grade": "aMinus",
+        "courses.2.credits": "3",
+        "prevGpa": "",
+        "prevCredits": ""
+      },
+      "expect": {
+        "gpa": "3.63",
+        "credits": "10",
+        "points": "36.3"
+      }
+    },
+    {
+      "raw": {
+        "courses.n": "3",
+        "courses.0.name": "",
+        "courses.0.grade": "aMinus",
+        "courses.0.credits": "4",
+        "courses.1.name": "",
+        "courses.1.grade": "bMinus",
+        "courses.1.credits": "4",
+        "courses.2.name": "",
+        "courses.2.grade": "cPlus",
+        "courses.2.credits": "4",
+        "prevGpa": "",
+        "prevCredits": ""
+      },
+      "expect": {
+        "gpa": "2.9",
+        "credits": "12",
+        "points": "34.8"
+      }
+    },
+    {
+      "raw": {
+        "courses.n": "1",
+        "courses.0.name": "",
+        "courses.0.grade": "f",
+        "courses.0.credits": "3",
+        "prevGpa": "",
+        "prevCredits": ""
+      },
+      "expect": {
+        "gpa": "0",
+        "credits": "3",
+        "points": "0"
+      }
+    },
+    {
+      "raw": {
+        "courses.n": "2",
+        "courses.0.name": "",
+        "courses.0.grade": "aPlus",
+        "courses.0.credits": "3",
+        "courses.1.name": "",
+        "courses.1.grade": "dMinus",
+        "courses.1.credits": "3",
+        "prevGpa": "3.5",
+        "prevCredits": "30"
+      },
+      "expect": {
+        "gpa": "2.35",
+        "cumulative": "3.308333"
+      }
+    }
+  ]
+}

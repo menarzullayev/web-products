@@ -1,0 +1,73 @@
+{
+  "source": {
+    "name": "W3C: XML Schema Part 2, Appendix E Adding durations to dateTimes",
+    "url": "https://www.w3.org/TR/xmlschema-2/#adding-durations-to-dateTimes",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "between",
+        "start": "2026-01-01",
+        "end": "2026-12-24",
+        "count": "exclusive"
+      },
+      "expect": {
+        "total": "357"
+      }
+    },
+    {
+      "raw": {
+        "mode": "between",
+        "start": "2024-02-28",
+        "end": "2024-03-01",
+        "count": "inclusive"
+      },
+      "expect": {
+        "total": "3"
+      }
+    },
+    {
+      "raw": {
+        "mode": "add",
+        "date": "2026-01-31",
+        "op": "add",
+        "years": "",
+        "months": "1",
+        "weeks": "",
+        "days": "10"
+      },
+      "expect": {
+        "result": "2026-03-10"
+      }
+    },
+    {
+      "raw": {
+        "mode": "add",
+        "date": "2024-02-29",
+        "op": "add",
+        "years": "1",
+        "months": "",
+        "weeks": "",
+        "days": ""
+      },
+      "expect": {
+        "result": "2025-02-28"
+      }
+    },
+    {
+      "raw": {
+        "mode": "add",
+        "date": "2026-03-01",
+        "op": "subtract",
+        "years": "",
+        "months": "",
+        "weeks": "",
+        "days": "1"
+      },
+      "expect": {
+        "result": "2026-02-28"
+      }
+    }
+  ]
+}

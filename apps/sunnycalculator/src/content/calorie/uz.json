@@ -1,0 +1,78 @@
+{
+  "slug": "kaloriya-kalkulyatori",
+  "name": "Kaloriya",
+  "tag": "Kunlik va tinch holatdagi energiya",
+  "search": [
+    "kkal",
+    "kunlik kaloriya",
+    "parhez",
+    "dieta",
+    "ozish",
+    "energiya sarfi",
+    "bmr",
+    "tdee"
+  ],
+  "title": "Kaloriya kalkulyatori: kunlik energiya sarfi",
+  "description": "Katta yoshli odamning kunlik va tinch holatdagi energiya sarfini Mifflin-St Jeor tenglamasi bilan kilokaloriya va kilojoulda hisoblang.",
+  "h1": "Kaloriya kalkulyatori",
+  "lede": "Jins, yosh, boʻy, vazn va faollik darajasini kiriting: vaznni taxminan bir xil saqlaydigan kunlik energiya miqdorini bilib olasiz.",
+  "labels": {
+    "field.sex": "Tenglamadagi jins",
+    "field.age": "Yosh",
+    "field.height": "Boʻy",
+    "field.weight": "Vazn",
+    "field.activity": "Faollik darajasi",
+    "opt.sex.female": "Ayol",
+    "opt.sex.male": "Erkak",
+    "opt.activity.sedentary": "Kamharakat: mashq deyarli yoʻq",
+    "opt.activity.light": "Yengil: haftada 1–3 kun mashq",
+    "opt.activity.moderate": "Oʻrtacha: haftada 3–5 kun mashq",
+    "opt.activity.active": "Faol: haftada 6–7 kun mashq",
+    "opt.activity.very": "Juda faol: har kuni ogʻir mashq yoki jismoniy mehnat",
+    "band.sedentary": "Kamharakat",
+    "band.light": "Yengil faollik",
+    "band.moderate": "Oʻrtacha faollik",
+    "band.active": "Faol",
+    "band.very": "Juda faol",
+    "out.maintenance": "Vaznni saqlash uchun (kkal/kun)",
+    "out.maintenanceKj": "Vaznni saqlash uchun (kJ/kun)",
+    "out.bmr": "Tinch holatdagi sarf, BMR (kkal)",
+    "out.bmrKj": "Tinch holatdagi sarf, BMR (kJ)",
+    "cap.maintenance": "Kuniga taxminan {maintenance} kkal, shundan {bmr} kkal tinch holatda",
+    "step.bmr": "Tinch holatdagi sarfni vazn (kg), boʻy (sm) va yoshdan hisoblang.",
+    "step.activity": "Faollik darajasi koeffitsiyentiga koʻpaytiring.",
+    "err.outOfRange": "Boʻy, vazn va yoshning bunday birikmasida tenglama ishlamaydi.",
+    "note.scale": "Xuddi shu odamning boshqa faollik darajalaridagi kunlik energiyasi, kkal. Oraliq chegaralari qoʻshni darajalar oʻrtasidan oʻtadi."
+  },
+  "how": {
+    "text": [
+      "Tinch holatdagi sarf R Mifflin, St Jeor va hamkasblari 1990-yilda eʼlon qilgan tenglamadan topiladi. Bunda w kilogrammdagi vazn, h santimetrdagi boʻy, a yosh, s esa erkaklar uchun 5, ayollar uchun −161.",
+      "Kunlik sarf E uchun R faollik koeffitsiyenti f ga koʻpaytiriladi: kamharakat [[1.2]], yengil [[1.375]], oʻrtacha [[1.55]], faol [[1.725]], juda faol [[1.9]]. Bir kilokaloriya [[4.184]] kilojoulga teng.",
+      "Bu odamlar guruhlari boʻyicha oʻrtacha qiymat. Alohida odamning haqiqiy tinch holatdagi sarfi koʻpincha 10% yoki undan ortiq farq qiladi, faollik koeffitsiyentini tanlash ham taxminiy. Tenglama homiladorlik yoki emizish davrida hamda 18 yoshga toʻlmaganlarga qoʻllanmaydi."
+    ]
+  },
+  "example": {
+    "text": [
+      "Jins: {sex}. Yosh: {age}. Boʻy: {height}. Vazn: {weight}. Faollik: {activity}.",
+      "Tinch holatdagi taxminiy sarf {bmr} kkal. Faollik koeffitsiyenti bilan vaznni saqlash uchun kuniga taxminan {maintenance} kkal, yaʼni {maintenanceKj} kJ kerak."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Tinch holatdagi sarf va vaznni saqlash uchun energiya nimasi bilan farq qiladi?",
+      "a": "Tinch holatdagi sarf tana uygʻoq va harakatsiz paytda nafas olish, qon aylanishi va issiqlikni saqlashga ketadigan energiya. Vaznni saqlash uchun energiyaga harakat, mashq va ovqat hazm qilish ham qoʻshiladi."
+    },
+    {
+      "q": "Natija qanchalik aniq?",
+      "a": "Uni boshlangʻich taxmin deb qabul qiling. Tana tarkibi, kasallik, dorilar va irsiyat energiya sarfini oʻzgartiradi. Klinikada kislorod isteʼmolini oʻlchash ancha aniqroq."
+    },
+    {
+      "q": "Qaysi faollik darajasini tanlashim kerak?",
+      "a": "Ish va kundalik harakatni qoʻshgan holda odatdagi haftangizni oʻylang. Ikki daraja orasida boʻlsangiz, tanlov qanchalik taʼsir qilishini koʻrish uchun ikkala natijani solishtiring."
+    },
+    {
+      "q": "Nega tenglama jinsni soʻraydi?",
+      "a": "Bir xil oʻlcham va yoshdagi erkak va ayollarning tana tarkibi oʻrtacha olganda farq qiladi, tadqiqotda har biri uchun alohida oʻzgarmas son tanlangan. U har bir odamni aniq tavsiflay olmaydi."
+    }
+  ]
+}

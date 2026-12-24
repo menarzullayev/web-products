@@ -1,0 +1,96 @@
+{
+  "slug": "calculadora-grafica",
+  "name": "Calculadora gráfica",
+  "tag": "Representar funciones y hallar raíces",
+  "search": [
+    "graficar funciones",
+    "graficador de funciones",
+    "gráfica de una función",
+    "graficadora online",
+    "plano cartesiano",
+    "raíces",
+    "intersección",
+    "parábola",
+    "ecuación cuadrática",
+    "tabla de valores"
+  ],
+  "title": "Calculadora gráfica: graficar funciones y hallar raíces",
+  "description": "Dibujar hasta diez funciones a la vez, ampliar y arrastrar la gráfica y ver raíces, intersecciones, máximos, mínimos y una tabla de valores.",
+  "h1": "Calculadora gráfica",
+  "lede": "Basta con escribir una función de x para ver su curva al instante. Arrastrar para mover; usar la rueda o pellizcar para hacer zoom.",
+  "labels": {
+    "mode.rad": "RAD",
+    "mode.deg": "DEG",
+    "field.expr": "Función de x",
+    "out.roots": "Raíces",
+    "out.atZero": "Valor en x = 0",
+    "out.turnX": "Extremo, x",
+    "out.turnY": "Extremo, y",
+    "err.syntax": "No se puede leer esta función. Usar x como variable y revisar los signos y los paréntesis.",
+    "err.incomplete": "Seguir escribiendo: la función aún no está completa.",
+    "err.factorial": "El factorial necesita un número entero de 0 a 170.",
+    "key.x": "Variable x",
+    "key.enter": "Siguiente función",
+    "graph.canvas": "Gráfica de las funciones que se indican a continuación.",
+    "graph.keys": "Las flechas mueven la gráfica, más y menos cambian el zoom, 0 vuelve al inicio y Mayús con izquierda o derecha lee valores a lo largo de la curva. Las tablas de abajo contienen la misma información en forma de texto.",
+    "graph.view": "Zoom",
+    "graph.in": "Acercar",
+    "graph.out": "Alejar",
+    "graph.home": "Volver a la vista inicial",
+    "graph.fit": "Ajustar la altura",
+    "graph.hint": "Señalar o tocar la gráfica para leer un valor.",
+    "graph.none": "no definido",
+    "graph.functions": "Funciones",
+    "graph.function": "Función {n}",
+    "graph.show": "Mostrar la función {n}",
+    "graph.remove": "Eliminar la función {n}",
+    "graph.add": "Añadir una función",
+    "graph.clear": "Borrar todas las funciones",
+    "graph.points": "Puntos de interés",
+    "graph.range": "En la parte visible, x de {from} a {to}.",
+    "graph.roots": "Raíces (y = 0)",
+    "graph.turns": "Mínimos y máximos",
+    "graph.cross": "Intersecciones",
+    "graph.min": "mínimo",
+    "graph.max": "máximo",
+    "graph.nothing": "Ninguno en la parte visible.",
+    "graph.table": "Tabla de valores",
+    "graph.from": "Primer x",
+    "graph.step": "Paso"
+  },
+  "how": {
+    "text": [
+      "Cada función f da un solo valor y para cada x. La página calcula y en más de mil puntos a lo ancho de la imagen y une los puntos vecinos. Donde la función no tiene valor o da un salto, como 1/x en el cero, la línea se interrumpe en lugar de cruzar el hueco.",
+      "Una raíz es un punto donde la curva corta o toca el eje x, es decir, donde f(x) vale cero. Una intersección es un punto donde dos funciones f y g tienen el mismo valor. Ambas se encuentran buscando un cambio de signo y acotándolo cada vez más. Los puntos más bajos y más altos se encuentran de forma parecida, comparando valores vecinos.",
+      "La última fórmula permite comprobar el resultado a mano: una parábola con coeficientes a y b, escrita como ax^2 + bx + c, cambia de sentido en ese valor de x. Los resultados son aproximaciones muy cercanas, no demostraciones exactas."
+    ]
+  },
+  "example": {
+    "text": [
+      "Introducir {expr}. La curva es una parábola que se abre hacia arriba.",
+      "Corta el eje x en {roots}. Corta el eje y en y = {atZero}, y su punto más bajo está en x = {turnX}, y = {turnY}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Cómo se escribe una función?",
+      "a": "Se usa x como variable, por ejemplo x^2 − 3x + 1, 2sin(x) o √(x + 4). Se puede empezar con y = u omitirlo. El signo de multiplicación se puede omitir delante de x, de un paréntesis o de una función."
+    },
+    {
+      "q": "¿Por qué la curva del seno parece una línea recta?",
+      "a": "Probablemente la unidad de ángulo es DEG. En grados, una onda completa mide 360 unidades de ancho, así que solo cabe una pequeña parte en la gráfica. Conviene elegir RAD o alejar la vista."
+    },
+    {
+      "q": "¿Cómo se halla el punto donde se cortan dos gráficas?",
+      "a": "Basta con introducir las dos funciones. Sus intersecciones se marcan en la gráfica y aparecen en los puntos de interés. Solo se busca en la parte visible, así que hay que mover o alejar la vista si se esperan más."
+    },
+    {
+      "q": "¿Puede dibujar circunferencias u otras ecuaciones?",
+      "a": "No directamente, porque una circunferencia tiene dos valores de y para un mismo x. Se puede dibujar en dos mitades: √(9 − x^2) y −√(9 − x^2) forman juntas una circunferencia de radio 3."
+    },
+    {
+      "q": "¿Funciona sin internet?",
+      "a": "Sí, después de haber abierto la página una vez. Las funciones escritas se guardan en este navegador y no se envían a ninguna parte."
+    }
+  ]
+}

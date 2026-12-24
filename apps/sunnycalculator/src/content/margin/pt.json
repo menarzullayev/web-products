@@ -1,0 +1,74 @@
+{
+  "slug": "calculadora-de-margem-de-lucro",
+  "name": "Margem de lucro",
+  "tag": "Margem de lucro, markup e preço de venda",
+  "search": [
+    "markup",
+    "lucro",
+    "preço de venda",
+    "margem bruta",
+    "preço de custo",
+    "rentabilidade",
+    "precificação"
+  ],
+  "title": "Calculadora de margem de lucro e markup",
+  "description": "Calcule a margem de lucro e o markup a partir do custo e do preço, ou o preço de venda para a margem ou o markup desejado. Veja cada passo.",
+  "h1": "Calculadora de margem de lucro",
+  "lede": "Confira quanto uma venda rende ou defina o preço a partir da margem ou do markup de que você precisa.",
+  "labels": {
+    "mode.margin": "Margem",
+    "mode.price": "Preço p/ margem",
+    "mode.markup": "Preço p/ markup",
+    "field.cost": "Custo",
+    "field.price": "Preço de venda",
+    "field.margin": "Margem desejada",
+    "field.markup": "Markup",
+    "out.margin": "Margem",
+    "out.price": "Preço de venda",
+    "out.profit": "Lucro",
+    "out.markup": "Markup",
+    "cap.margin": "Custo {cost}, preço {price}: a margem é de {margin}",
+    "cap.price": "Para uma margem de {margin} sobre um custo de {cost}, cobre {price}",
+    "cap.markup": "Um markup de {markup} sobre {cost} resulta em um preço de {price}",
+    "step.profit": "Subtraia o custo do preço.",
+    "step.margin": "Divida o lucro pelo preço e multiplique por 100.",
+    "step.markup": "Divida o lucro pelo custo e multiplique por 100.",
+    "step.fromMargin": "Divida o custo pela fração do preço que não é lucro.",
+    "step.fromMarkup": "Acrescente ao custo o percentual de markup.",
+    "err.marginMax": "A margem deve ser menor que 100%.",
+    "note.loss": "O preço está abaixo do custo, portanto esta venda dá prejuízo.",
+    "note.noMarkup": "O markup é calculado sobre o custo, por isso é indefinido quando o custo é 0.",
+    "note.noMargin": "A margem é calculada sobre o preço, por isso é indefinida quando o preço é 0."
+  },
+  "how": {
+    "text": [
+      "C é o custo, P é o preço de venda, m é a margem e k é o markup. O lucro P − C é o mesmo nas duas medidas.",
+      "O que muda é a base. A margem é a parte do preço de venda que é lucro. O markup é o lucro em proporção ao custo. Quando há lucro, o markup é o maior dos dois números.",
+      "Para formar o preço a partir da margem, divida o custo pela fração do preço que o custo ocupa. Para formar o preço a partir do markup, acrescente essa porcentagem sobre o custo."
+    ]
+  },
+  "example": {
+    "text": [
+      "Um produto custa {cost} na compra e é vendido por {price}.",
+      "O lucro é de {profit}. Isso representa uma margem de {margin} e um markup de {markup}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Qual é a diferença entre margem e markup?",
+      "a": "As duas usam o mesmo lucro. A margem o divide pelo preço de venda; o markup, pelo custo. Comprar por [[60]] e vender por [[100]] é uma margem de [[40]]% e um markup de cerca de [[66.7]]%."
+    },
+    {
+      "q": "Como converter markup em margem?",
+      "a": "Divida o markup por [[100]] mais o markup e depois multiplique por [[100]]. Um markup de [[50]]% é [[50]] dividido por [[150]], ou seja, uma margem de cerca de [[33.3]]%."
+    },
+    {
+      "q": "Por que a margem não pode chegar a [[100]]%?",
+      "a": "Uma margem de [[100]]% significa que o preço inteiro é lucro, o que só é possível quando o produto não custa nada. Com qualquer custo acima de zero, a margem fica abaixo de [[100]]%."
+    },
+    {
+      "q": "Essa é a margem bruta ou a margem líquida?",
+      "a": "Depende do que você considera como custo. Só com o custo de compra ou de produção, é a margem bruta. Inclua aluguel, salários, taxas e outras despesas para se aproximar da margem líquida."
+    }
+  ]
+}

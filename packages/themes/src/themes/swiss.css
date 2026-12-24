@@ -1,0 +1,112 @@
+:root {
+  --result-size: 4rem; --result-char: 0.66;
+  --font: 'Inter Variable', system-ui, sans-serif;
+  --font-num: var(--font);
+  --radius: 0px;
+  --radius-s: 0px;
+  --radius-l: 0px;
+  --pad: 16px;
+  --hair: color-mix(in srgb, var(--border) 17%, var(--bg));
+  --rule: 1px solid var(--border);
+}
+:root[data-contrast='high'] { --hair: var(--border); }
+body * { border-radius: 0; }
+h1 { font-size: min(2.25rem, 11.5vw); line-height: 0.98; letter-spacing: -0.04em; font-weight: 800; hyphens: auto; }
+h1::after { content: ''; display: inline-block; width: 0.28em; height: 0.28em; margin-left: 0.2em; background: var(--accent); }
+h2, .panel-body h3 { font-size: 0.82rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; }
+
+/* Full-bleed bands separated by rules instead of floating cards */
+.page { padding: 0; gap: 0; border-inline: 1px solid var(--hair); }
+main, .calc-grid, .column, .calc, .calc-main, .extra, .fields, .rows, .cards, .keypad, .keys { gap: 0; }
+.card { border: 0; border-bottom: var(--rule); }
+.site-header { min-height: 52px; padding: 0 0 0 var(--pad); border: 0; border-bottom: var(--rule); }
+.brand { font-weight: 800; letter-spacing: -0.03em; }
+.brand-mark { background: none; color: var(--link); }
+.header-actions .icon-btn { min-width: 48px; min-height: 52px; border-left: 1px solid var(--hair); }
+.header-actions .icon-btn > * { background: none; }
+.header-actions .icon-btn:hover > * { background: var(--subtle); }
+.crumbs { padding: 4px var(--pad); border-bottom: 1px solid var(--hair); }
+.title-row { align-items: flex-end; padding: 16px var(--pad) 8px; }
+.lede { max-width: none; padding: 0 var(--pad) 14px; border-bottom: var(--rule); }
+.title-row:has(+ .card) { border-bottom: var(--rule); }
+
+.tabs, .home-tools .segmented { display: flex; gap: 0; padding: 0; background: none; border: 0; border-bottom: var(--rule); overflow: hidden; }
+.tab, .home-tools .seg { flex: 1 1 auto; margin-bottom: -1px; padding: 10px; border-right: var(--rule); border-bottom: var(--rule); text-align: left; color: var(--text); }
+.tab:last-child, .home-tools .seg:last-child { border-right: 0; }
+.tab[aria-pressed='true'], .home-tools .seg[aria-pressed='true'] { color: var(--tab-text); box-shadow: inset 0 -4px var(--accent); }
+.tab:focus-visible, .seg:focus-visible, .key:focus-visible, .icon-btn:focus-visible { outline-offset: -3px; }
+
+/* Cells draw their own right and bottom rule, so an odd count leaves no hole; the outer one overlaps the page edge */
+.fields, .keypad, .cards { margin-right: -1px; }
+.field, .row .field { padding: 12px var(--pad) 14px; border: solid var(--border); border-width: 0 1px 1px 0; }
+.field:focus-within { outline-offset: -2px; }
+.field-label, .result-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+.field-box { border-bottom: 2px solid var(--border); }
+.row .field-box { margin-top: auto; }
+.field-box:focus-within { border-color: var(--focus); }
+.field[data-invalid] .field-box { border-color: var(--danger); }
+.field-input { font-size: 1.85rem; font-weight: 800; letter-spacing: -0.03em; }
+:is([data-kind='select'], [data-kind='date'], [data-kind='time'], [data-kind='text'], [data-kind='list']) .field-input { font-size: 1.15rem; letter-spacing: 0; }
+.affix { color: var(--link); font-size: 1.15rem; font-weight: 800; }
+.row { padding-right: 44px; border-bottom: var(--rule); }
+.row .field { padding: 8px; border-width: 0 1px 0 0; border-color: var(--hair); }
+.row .field .field-input { font-size: 0.95rem; letter-spacing: 0; }
+.row-add, .calc-main > .btn, .extra > .btn { align-self: stretch; border-width: 0 0 1px; }
+
+.keypad { margin: 10px calc(var(--pad) * -1 - 1px) -14px calc(var(--pad) * -1); border-top: var(--rule); }
+.key { border-width: 0 1px 1px 0; border-color: var(--hair); font-weight: 700; }
+.key[data-kind='eq'] { font-weight: 900; }
+
+.result { gap: 12px; padding: 18px var(--pad); border: 0; border-bottom: var(--rule); }
+.result-label { color: var(--result-text); }
+.result-label::before { content: ''; display: inline-block; width: 7px; height: 7px; margin-right: 7px; background: var(--accent); }
+.result-value { line-height: 0.95; font-weight: 900; letter-spacing: -0.045em; }
+.result-caption { margin-top: 10px; color: var(--result-muted); font-weight: 500; }
+.result-more { border-top: var(--rule); }
+.result-more > div { border-color: var(--hair); }
+.result-actions { gap: 0; border: var(--rule); }
+.result-actions .btn { flex: 1 1 8rem; border: 0; }
+.result-actions .btn + .btn { border-left: var(--rule); }
+.result-actions .btn:focus-visible { outline-offset: -4px; }
+.result-actions .btn-primary:focus-visible { outline-color: var(--on-accent); }
+.calc-tools { padding: 8px var(--pad); border-bottom: var(--rule); }
+
+.card > summary { margin: -8px 0; }
+.step-expr, .formula { padding: 4px 0 4px 12px; background: none; border-left: 3px solid var(--accent); text-align: left; font-size: 1.15rem; font-weight: 800; letter-spacing: -0.02em; }
+.formula math { width: max-content; margin: 0; }
+.faq details { border-color: var(--hair); }
+.table-wrap th { border-bottom: var(--rule); text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.06em; }
+.table-wrap td { border-color: var(--hair); }
+.legend i { border-radius: 0; }
+.note { padding: 12px var(--pad); border-bottom: var(--rule); }
+.ad { border: 0; border-bottom: var(--rule); padding: 20px 0; }
+
+.related > h2 { padding: 18px var(--pad) 12px; border-bottom: var(--rule); }
+.card-icon { display: none; }
+.calc-card { min-height: 76px; padding: 14px var(--pad); border: solid var(--hair); border-width: 0 1px 1px 0; }
+.calc-card:hover { background: var(--subtle); }
+.card-name { letter-spacing: -0.02em; }
+.card-name::after { content: '\00a0→'; color: var(--link); }
+.related .cards { border-bottom: var(--rule); }
+.home-tools { gap: 0; border-bottom: var(--rule); }
+.home-tools .segmented { flex: 1 1 100%; }
+.home-tools .btn { margin-left: auto; }
+
+.site-footer { padding: 8px var(--pad); border: 0; }
+.site-footer :is(a, button) { text-decoration: none; }
+.site-footer :is(a, button):hover { color: var(--text); text-decoration: underline; }
+
+.panel { border: var(--rule); }
+.panel-head, .banner { border-color: var(--border); }
+.segmented { gap: 0; padding: 0; background: none; border-color: var(--border); }
+.seg[aria-pressed='true'] { font-weight: 700; }
+.theme-choice { background: var(--bg); }
+.setting select, .setting input, .setting textarea, .panel input[type='search'], .tool-select select, .btn { border-radius: 0; }
+/* Inset rings sit on an inverted fill, so they take its text colour */
+:is(.tab, .seg)[aria-pressed='true']:focus-visible { outline-color: var(--tab-text); }
+.key[data-kind='eq']:focus-visible { outline-color: var(--btn-text); }
+
+@media (min-width: 1000px) {
+  .calc-grid { gap: 0; align-items: stretch; border-bottom: var(--rule); }
+  .column.side { border-left: var(--rule); }
+}

@@ -1,0 +1,8 @@
+---
+import CalcPage from '../components/CalcPage.astro';
+import LegalPage from '../components/LegalPage.astro';
+import { slugs } from '../routes.ts';
+export const getStaticPaths = () => slugs('en').map(({ slug, ...props }) => ({ params: { slug }, props }));
+const { id, legal } = Astro.props;
+---
+{legal ? <LegalPage id={id} lang="en" /> : <CalcPage id={id} lang="en" />}

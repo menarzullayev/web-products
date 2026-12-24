@@ -1,0 +1,9 @@
+---
+// Collected by robots when it stands in the page, so the script puts it together on a click
+interface Props { show: string; subject?: string; class?: string }
+const { show, subject, class: name = 'text-btn' } = Astro.props;
+import { SITE } from '../site.ts';
+const code = btoa(SITE.email).split('').reverse().join('');
+const spoken = SITE.email.replace('@', ' (at) ').replaceAll('.', ' (dot) ');
+---
+<button type="button" class={name} data-mail={code} data-subject={subject}>{show}</button><noscript>{spoken}</noscript>

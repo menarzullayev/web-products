@@ -1,0 +1,66 @@
+{
+  "slug": "calculadora-de-media",
+  "name": "Média",
+  "tag": "Média, mediana, moda e amplitude",
+  "search": [
+    "média aritmética",
+    "mediana",
+    "moda",
+    "amplitude",
+    "tirar a média",
+    "calcular média",
+    "média das notas"
+  ],
+  "title": "Calculadora de média, mediana, moda e amplitude",
+  "description": "Cole uma lista de números para obter a média, mediana, moda, soma, quantidade, menor e maior valor e amplitude, com a resolução da média e da mediana.",
+  "h1": "Calculadora de média",
+  "lede": "Digite ou cole os seus números, separados por espaços, ponto e vírgula ou quebras de linha.",
+  "labels": {
+    "field.values": "Números",
+    "out.result": "Média",
+    "out.median": "Mediana",
+    "out.mode": "Moda",
+    "out.sum": "Soma",
+    "out.count": "Quantidade",
+    "out.smallest": "Menor",
+    "out.largest": "Maior",
+    "out.range": "Amplitude",
+    "cap.mean": "A média dos valores (quantidade: {count}) é {result}",
+    "txt.noMode": "Sem moda",
+    "step.mean": "Divida a soma dos valores pela quantidade deles.",
+    "step.sort": "Coloque os valores em ordem, do menor para o maior.",
+    "step.medianOdd": "A quantidade é ímpar, então a mediana é o valor do meio.",
+    "step.medianEven": "A quantidade é par, então a mediana é o ponto médio entre os dois valores centrais."
+  },
+  "how": {
+    "text": [
+      "A média soma todos os n valores, representados por x, e divide o total igualmente entre eles.",
+      "A mediana é o meio da lista ordenada, em que o número entre parênteses é a posição depois da ordenação. A segunda fórmula vale para n ímpar e a terceira para n par.",
+      "A amplitude R é a diferença entre o maior e o menor valor. A moda, que não precisa de fórmula, é o valor que aparece mais vezes; uma lista pode ter várias."
+    ]
+  },
+  "example": {
+    "text": [
+      "Seis alunos fizeram {values} pontos em um teste curto.",
+      "Os pontos somam {sum}, e {sum} dividido por {count} dá uma média de {result}. A mediana é {median} e a amplitude é {range}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Devo usar a média ou a mediana?",
+      "a": "Use a mediana quando alguns valores ficam muito distantes dos demais, como em rendas ou preços de imóveis. A média serve para dados sem esses extremos e é a indicada quando o total importa."
+    },
+    {
+      "q": "Média aritmética é o mesmo que média?",
+      "a": "No dia a dia, sim. Na estatística, fala-se em medidas de tendência central, que incluem também a mediana e a moda, por isso diga qual delas você está informando."
+    },
+    {
+      "q": "E se nenhum número aparecer duas vezes?",
+      "a": "Então a lista não tem moda. Esta calculadora informa isso em vez de listar todos os valores."
+    },
+    {
+      "q": "Posso fazer a média de médias?",
+      "a": "Só quando os grupos têm o mesmo tamanho. Caso contrário, multiplique cada média pelo tamanho do seu grupo, some os produtos e divida pela quantidade total de valores."
+    }
+  ]
+}

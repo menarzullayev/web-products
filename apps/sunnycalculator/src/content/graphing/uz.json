@@ -1,0 +1,96 @@
+{
+  "slug": "grafik-kalkulyator",
+  "name": "Grafik kalkulyator",
+  "tag": "Funksiya grafigi va nollari",
+  "search": [
+    "grafik chizish",
+    "funksiya grafigi",
+    "grafik yasash",
+    "onlayn grafik",
+    "funksiyaning nollari",
+    "kesishish nuqtasi",
+    "parabola",
+    "kvadrat funksiya",
+    "qiymatlar jadvali",
+    "sinusoida"
+  ],
+  "title": "Grafik kalkulyator: funksiya grafigini chizish",
+  "description": "Bir vaqtda oʻntagacha funksiya grafigini chizing, masshtabni oʻzgartiring va nollar, kesishish nuqtalari, minimum, maksimum hamda qiymatlar jadvalini koʻring.",
+  "h1": "Grafik kalkulyator",
+  "lede": "x ning funksiyasini yozing va grafigini darhol koʻring. Surish uchun torting, masshtab uchun gʻildirakni aylantiring yoki ikki barmoqdan foydalaning.",
+  "labels": {
+    "mode.rad": "RAD",
+    "mode.deg": "DEG",
+    "field.expr": "x ning funksiyasi",
+    "out.roots": "Funksiya nollari",
+    "out.atZero": "x = 0 dagi qiymat",
+    "out.turnX": "Ekstremum nuqtasi, x",
+    "out.turnY": "Ekstremum nuqtasi, y",
+    "err.syntax": "Bu funksiyani oʻqib boʻlmadi. Oʻzgaruvchi sifatida x ni ishlating, amal belgilari va qavslarni tekshiring.",
+    "err.incomplete": "Yozishda davom eting: funksiya hali tugallanmagan.",
+    "err.factorial": "Faktorial uchun 0 dan 170 gacha butun son kerak.",
+    "key.x": "x oʻzgaruvchisi",
+    "key.enter": "Keyingi funksiya",
+    "graph.canvas": "Quyida sanab oʻtilgan funksiyalarning grafigi.",
+    "graph.keys": "Strelka tugmalari tasvirni suradi, plyus va minus masshtabni oʻzgartiradi, 0 boshlangʻich holatga qaytaradi, Shift bilan chap yoki oʻng strelka egri chiziq boʻylab qiymatlarni oʻqiydi. Quyidagi jadvallarda shu maʼlumotlar matn koʻrinishida berilgan.",
+    "graph.view": "Masshtab",
+    "graph.in": "Kattalashtirish",
+    "graph.out": "Kichiklashtirish",
+    "graph.home": "Boshlangʻich koʻrinishga qaytish",
+    "graph.fit": "Balandlikka moslash",
+    "graph.hint": "Qiymatni bilish uchun grafik ustiga kursorni olib boring yoki bosing.",
+    "graph.none": "aniqlanmagan",
+    "graph.functions": "Funksiyalar",
+    "graph.function": "{n}-funksiya",
+    "graph.show": "{n}-funksiyani koʻrsatish",
+    "graph.remove": "{n}-funksiyani oʻchirish",
+    "graph.add": "Funksiya qoʻshish",
+    "graph.clear": "Barcha funksiyalarni oʻchirish",
+    "graph.points": "Muhim nuqtalar",
+    "graph.range": "Koʻrinib turgan qism uchun x: {from} dan {to} gacha.",
+    "graph.roots": "Funksiya nollari (y = 0)",
+    "graph.turns": "Minimum va maksimum",
+    "graph.cross": "Kesishish nuqtalari",
+    "graph.min": "minimum",
+    "graph.max": "maksimum",
+    "graph.nothing": "Koʻrinib turgan qismda yoʻq.",
+    "graph.table": "Qiymatlar jadvali",
+    "graph.from": "Boshlangʻich x",
+    "graph.step": "Qadam"
+  },
+  "how": {
+    "text": [
+      "Har bir f funksiya har bir x uchun bitta y qiymat beradi. Sahifa y ni rasm boʻylab mingdan ortiq nuqtada hisoblaydi va qoʻshni nuqtalarni tutashtiradi. Funksiyaning qiymati yoʻq yoki sakraydigan joyda, masalan 1/x da nolda, chiziq boʻshliq ustidan oʻtmaydi, balki uziladi.",
+      "Funksiyaning noli egri chiziq x oʻqi bilan uchrashadigan joy, yaʼni u yerda f(x) nolga teng. Kesishish nuqtasi ikki f va g funksiyaning qiymati bir xil boʻladigan joy. Ikkalasi ham ishora oʻzgarishini qidirib, oraliqni toraytirib borish orqali topiladi. Eng past va eng baland nuqtalar ham shunga oʻxshash, qoʻshni qiymatlarni solishtirib topiladi.",
+      "Oxirgi formula natijani qoʻlda tekshirishga yordam beradi: a va b koeffitsiyentli, ax^2 + bx + c koʻrinishidagi parabola aynan shu x da buriladi. Natijalar aniq isbot emas, juda yaqin taqribiy qiymatlardir."
+    ]
+  },
+  "example": {
+    "text": [
+      "{expr} ni kiriting. Grafik tarmoqlari yuqoriga qaragan parabola boʻladi.",
+      "U x oʻqini quyidagi nuqtalarda kesadi: {roots}. y oʻqini y = {atZero} nuqtada kesib oʻtadi, eng quyi nuqtasi esa x = {turnX}, y = {turnY}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Funksiya qanday yoziladi?",
+      "a": "Oʻzgaruvchi sifatida x ni ishlating, masalan x^2 − 3x + 1, 2sin(x) yoki √(x + 4). y = bilan boshlash ham, uni yozmaslik ham mumkin. x, qavs yoki funksiya oldidan koʻpaytirish belgisini tushirib qoldirsa boʻladi."
+    },
+    {
+      "q": "Nega sinusoida toʻgʻri chiziqqa oʻxshab qoldi?",
+      "a": "Ehtimol, burchak birligi DEG tanlangan. Gradusda bitta toʻliq toʻlqinning eni 360 birlik, shuning uchun tasvirga uning kichik bir qismigina sigʻadi. RAD ni tanlang yoki masshtabni kichiklashtiring."
+    },
+    {
+      "q": "Ikki grafik qayerda kesishishini qanday topaman?",
+      "a": "Ikkala funksiyani kiriting. Ularning kesishish nuqtalari tasvirda belgilanadi va “Muhim nuqtalar” boʻlimida sanab oʻtiladi. Faqat koʻrinib turgan qism tekshiriladi, shuning uchun koʻproq nuqta kutsangiz, tasvirni suring yoki masshtabni kichiklashtiring."
+    },
+    {
+      "q": "Aylana yoki boshqa tenglamalarni chiza oladimi?",
+      "a": "Toʻgʻridan-toʻgʻri emas, chunki aylanada bitta x ga ikkita y qiymati mos keladi. Uni ikki yarim qilib chizing: √(9 − x^2) va −√(9 − x^2) birgalikda radiusi 3 ga teng aylana hosil qiladi."
+    },
+    {
+      "q": "Internetsiz ishlaydimi?",
+      "a": "Ha, sahifani bir marta ochgan boʻlsangiz. Yozgan funksiyalaringiz shu brauzerda saqlanadi va hech qayerga yuborilmaydi."
+    }
+  ]
+}

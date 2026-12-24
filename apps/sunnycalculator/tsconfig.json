@@ -1,0 +1,1 @@
+{ "extends": "@wp/config/tsconfig.json", "include": [".astro/types.d.ts", "src", "tests", "*.ts"], "exclude": ["dist"] }

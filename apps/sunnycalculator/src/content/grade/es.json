@@ -1,0 +1,75 @@
+{
+  "slug": "calculadora-de-notas",
+  "name": "Notas",
+  "tag": "Promedio del curso y nota del examen final",
+  "search": [
+    "calificaciones",
+    "notas",
+    "examen final",
+    "escuela",
+    "media ponderada",
+    "promedio ponderado",
+    "cuánto necesito sacar"
+  ],
+  "title": "Calculadora de notas: promedio ponderado y examen final",
+  "description": "Hallar la nota del curso a partir de calificaciones ponderadas, o la nota necesaria en el examen final para llegar a la deseada. Con el desarrollo.",
+  "h1": "Calculadora de notas",
+  "lede": "Para promediar las notas según su peso o saber cuánto hay que sacar en el examen final.",
+  "labels": {
+    "mode.weighted": "Ponderada",
+    "mode.final": "Examen final",
+    "field.name": "Tarea (opcional)",
+    "field.score": "Nota",
+    "field.weight": "Peso",
+    "field.current": "Nota actual",
+    "field.wanted": "Nota deseada",
+    "field.finalWeight": "Peso del examen final",
+    "out.average": "Promedio ponderado",
+    "out.totalWeight": "Peso total",
+    "out.needed": "Nota necesaria en el final",
+    "band.below50": "Menos de la mitad",
+    "band.from50": "La mitad o más",
+    "band.from70": "Bueno",
+    "band.from85": "Muy bueno",
+    "cap.weighted": "El promedio ponderado es {average} con un peso total de {totalWeight}",
+    "cap.final": "Para terminar con {wanted} se necesita {needed} en el examen final",
+    "step.products": "Multiplicar cada nota por su peso y sumar los productos.",
+    "step.divide": "Dividir esa suma entre el peso total.",
+    "step.final": "Restar a la meta lo que ya aporta la nota actual y dividir entre el peso del examen.",
+    "err.divzero": "Los pesos suman 0, así que no hay nada que promediar.",
+    "note.weightsNot100": "Los pesos no suman 100%. El promedio incluye solo los trabajos indicados.",
+    "note.over100": "La nota necesaria supera el 100%. Sin puntos extra no se puede alcanzar esta meta.",
+    "note.alreadySafe": "La meta se alcanza incluso con un 0 en el examen final.",
+    "note.scale": "Guía general en porcentaje. Las notas para aprobar y las calificaciones con letras varían según el centro."
+  },
+  "how": {
+    "text": [
+      "En la primera fórmula, cada nota s se multiplica por su peso w, y A es la suma de esos productos dividida entre la suma de los pesos. Al dividir entre el total, los pesos pueden ser porcentajes, puntos o cualquier otra medida.",
+      "En la segunda fórmula, C es la nota actual, T es la nota deseada, w es la proporción del examen final expresada como fracción y x es la nota que debe aportar el examen."
+    ]
+  },
+  "example": {
+    "text": [
+      "Las tareas tienen un [[88]]% y valen un [[30]]%, el examen parcial tiene un [[76]]% y vale un [[30]]%, y un proyecto tiene un [[92]]% y vale un [[40]]%.",
+      "Se suman los productos de nota por peso y se dividen entre el peso total, que es {totalWeight}. La nota del curso es {average}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Qué nota hace falta en el final para sacar un [[90]]% si se tiene un [[88]]% y el examen vale un [[20]]%?",
+      "a": "El trabajo ya hecho aporta [[88]] × [[0.8]] = [[70.4]] puntos. La meta es [[90]], así que el examen debe sumar [[19.6]] puntos, y [[19.6]] ÷ [[0.2]] = [[98]]%."
+    },
+    {
+      "q": "¿En qué se diferencia un promedio ponderado de uno simple?",
+      "a": "El promedio simple trata todas las notas igual. El ponderado permite que un examen cuente más que un cuestionario. Con pesos iguales, ambos dan el mismo número."
+    },
+    {
+      "q": "¿Y si parte del curso aún no tiene nota?",
+      "a": "Se anotan solo los trabajos calificados. El resultado es entonces la nota hasta el momento, que puede usarse como nota actual en el modo de examen final."
+    },
+    {
+      "q": "¿Se pueden introducir puntos en lugar de porcentajes?",
+      "a": "Primero hay que convertir cada resultado en porcentaje dividiendo los puntos obtenidos entre los posibles. Los puntos posibles pueden servir entonces como peso."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "source": {
+    "name": "Texas Health and Human Services: Common Comparative Standards (Estimating Energy Needs)",
+    "url": "https://www.hhs.texas.gov/sites/default/files/documents/common-comparative-standards-for-rds-ltc-settings.pdf",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "sex": "female",
+        "age": "30",
+        "height": "175",
+        "weight": "70",
+        "activity": "light"
+      },
+      "expect": {
+        "maintenance": "2039",
+        "bmr": "1483"
+      }
+    },
+    {
+      "raw": {
+        "sex": "male",
+        "age": "30",
+        "height": "180",
+        "weight": "80",
+        "activity": "moderate"
+      },
+      "expect": {
+        "maintenance": "2759",
+        "bmr": "1780"
+      }
+    },
+    {
+      "raw": {
+        "sex": "female",
+        "age": "55",
+        "height": "160",
+        "weight": "60",
+        "activity": "sedentary"
+      },
+      "expect": {
+        "maintenance": "1397",
+        "bmr": "1164"
+      }
+    },
+    {
+      "raw": {
+        "sex": "male",
+        "age": "18",
+        "height": "190",
+        "weight": "95",
+        "activity": "very"
+      },
+      "expect": {
+        "maintenance": "3900",
+        "bmr": "2053"
+      }
+    },
+    {
+      "raw": {
+        "sex": "male",
+        "age": "100",
+        "height": "165",
+        "weight": "55",
+        "activity": "active"
+      },
+      "expect": {
+        "maintenance": "1874",
+        "bmr": "1086"
+      }
+    }
+  ]
+}

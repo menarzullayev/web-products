@@ -1,0 +1,82 @@
+{
+  "slug": "date-difference-calculator",
+  "name": "Date difference",
+  "tag": "Days between dates, or add to a date",
+  "search": [
+    "days between dates",
+    "countdown",
+    "how many days",
+    "weeks between"
+  ],
+  "title": "Date Calculator: Days Between Two Dates, Add or Subtract",
+  "description": "Count the days, weeks, months and Monday to Friday days between two dates, or add and subtract years, months, weeks and days from a date.",
+  "h1": "Date Difference Calculator",
+  "lede": "Count the time between two dates, or move a date forward or back by a chosen amount.",
+  "labels": {
+    "mode.between": "Between two dates",
+    "mode.add": "Add or subtract",
+    "field.start": "Start date",
+    "field.end": "End date",
+    "field.count": "Last day",
+    "field.date": "Date",
+    "field.op": "Operation",
+    "field.years": "Years",
+    "field.months": "Months",
+    "field.weeks": "Weeks",
+    "field.days": "Days",
+    "opt.count.exclusive": "Do not count the end date",
+    "opt.count.inclusive": "Count the end date too",
+    "opt.op.add": "Add",
+    "opt.op.subtract": "Subtract",
+    "out.total": "Days",
+    "out.span": "In years, months and days",
+    "out.weeks": "In weeks and days",
+    "out.working": "Monday to Friday days",
+    "cap.exclusive": "Days from {start} to {end}, end date not counted: {total}",
+    "cap.inclusive": "Days from {start} to {end}, both dates counted: {total}",
+    "cap.add": "Moving forward from {date} gives {result}",
+    "cap.subtract": "Moving back from {date} gives {result}",
+    "note.swapped": "The end date is earlier than the start date, so the two were swapped.",
+    "note.holidays": "Monday to Friday days include public holidays. Subtract the holidays of your country yourself.",
+    "err.range": "The result is outside the calendar this calculator supports."
+  },
+  "how": {
+    "tex": [
+      "n = J(D_2) - J(D_1)",
+      "n = 7w + r",
+      "D' = M(D, 12y + m) + 7w + d"
+    ],
+    "text": [
+      "In the first formula, J gives the running day number of a date, D₁ is the earlier date and D₂ the later one, and n is the number of days between them. Counting the end date adds one to n.",
+      "The second formula splits n into w full weeks and r remaining days.",
+      "In the third formula, D is the starting date and D′ the result. M moves D by y years and m months and, if that day does not exist, stops on the last day of the month. The w weeks and d days are applied afterwards. Subtraction uses the same steps backwards."
+    ]
+  },
+  "example": {
+    "values": {
+      "end": "2026-12-24"
+    },
+    "text": [
+      "How long is it from {start} to {end}?",
+      "The difference is {total} days, which is {weeks}. Of these, {working} fall on Monday to Friday."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Should the end date be counted?",
+      "a": "Count it when both days are used, as with a holiday from Monday to Friday, which is [[5]] days. Leave it out when you measure elapsed time, such as nights in a hotel."
+    },
+    {
+      "q": "What is one month after 31 January?",
+      "a": "The last day of February: the 28th, or the 29th in a leap year. The calendar has no 31 February, so the result stops at the end of the month."
+    },
+    {
+      "q": "Which years are leap years?",
+      "a": "Years divisible by [[4]], except century years, unless they are divisible by [[400]]. So 2000 was a leap year and 1900 was not."
+    },
+    {
+      "q": "Why does adding a month and then subtracting it not always return the same date?",
+      "a": "Month ends lose information. Adding one month to 31 March gives 30 April, and going one month back from there gives 30 March."
+    }
+  ]
+}

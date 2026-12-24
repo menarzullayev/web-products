@@ -1,0 +1,73 @@
+{
+  "source": {
+    "name": "OpenStax: Prealgebra 2e, 9.6 Volume and Surface Area",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "shape": "box",
+        "length": "40",
+        "width": "30",
+        "height": "25"
+      },
+      "expect": {
+        "volume": "30000",
+        "capacity": "30",
+        "surface": "5900"
+      }
+    },
+    {
+      "raw": {
+        "shape": "cube",
+        "side": "20"
+      },
+      "expect": {
+        "volume": "8000",
+        "surface": "2400"
+      }
+    },
+    {
+      "raw": {
+        "shape": "cylinder",
+        "radius": "10",
+        "height": "25"
+      },
+      "expect": {
+        "volume": "7853.981634",
+        "surface": "2199.114858"
+      }
+    },
+    {
+      "raw": {
+        "shape": "sphere",
+        "radius": "10"
+      },
+      "expect": {
+        "volume": "4188.790205",
+        "surface": "1256.637061"
+      }
+    },
+    {
+      "raw": {
+        "shape": "cone",
+        "radius": "10",
+        "height": "25"
+      },
+      "expect": {
+        "volume": "2617.993878"
+      }
+    },
+    {
+      "raw": {
+        "shape": "cube",
+        "side": "0.1"
+      },
+      "expect": {
+        "volume": "0.001",
+        "surface": "0.06"
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "graphing-calculator",
+  "name": "Graphing calculator",
+  "tag": "Plot functions, find roots",
+  "search": [
+    "graph",
+    "plot",
+    "function grapher",
+    "curve",
+    "roots",
+    "intersection",
+    "parabola",
+    "quadratic",
+    "table of values",
+    "sine wave"
+  ],
+  "title": "Graphing Calculator: Plot Functions and Find Roots",
+  "description": "Draw up to ten functions at once, zoom and drag the picture, and read roots, intersections, highest and lowest points and a table of values.",
+  "h1": "Graphing Calculator",
+  "lede": "Type a function of x and see its curve at once. Drag to move, scroll or pinch to zoom.",
+  "labels": {
+    "mode.rad": "RAD",
+    "mode.deg": "DEG",
+    "field.expr": "Function of x",
+    "out.roots": "Roots",
+    "out.atZero": "Value at x = 0",
+    "out.turnX": "Turning point, x",
+    "out.turnY": "Turning point, y",
+    "err.syntax": "This function cannot be read. Use x as the variable and check the signs and brackets.",
+    "err.incomplete": "Keep typing: the function is not finished yet.",
+    "err.factorial": "A factorial needs a whole number from 0 to 170.",
+    "key.x": "Variable x",
+    "key.enter": "Next function",
+    "graph.canvas": "Graph of the functions listed below.",
+    "graph.keys": "Arrow keys move the picture, plus and minus zoom, 0 returns to the start, Shift with left or right reads values along the curve. The tables below hold the same information as text.",
+    "graph.view": "Zoom",
+    "graph.in": "Zoom in",
+    "graph.out": "Zoom out",
+    "graph.home": "Back to the first view",
+    "graph.fit": "Fit the height",
+    "graph.hint": "Point at the graph or tap it to read a value.",
+    "graph.none": "undefined",
+    "graph.functions": "Functions",
+    "graph.function": "Function {n}",
+    "graph.show": "Show function {n}",
+    "graph.remove": "Remove function {n}",
+    "graph.add": "Add a function",
+    "graph.clear": "Clear all functions",
+    "graph.points": "Points of interest",
+    "graph.range": "For the visible part, x from {from} to {to}.",
+    "graph.roots": "Roots (y = 0)",
+    "graph.turns": "Minimum and maximum",
+    "graph.cross": "Intersections",
+    "graph.min": "minimum",
+    "graph.max": "maximum",
+    "graph.nothing": "None in the visible part.",
+    "graph.table": "Table of values",
+    "graph.from": "First x",
+    "graph.step": "Step"
+  },
+  "how": {
+    "tex": [
+      "y = f(x)",
+      "f(x) = 0",
+      "f(x) = g(x)",
+      "x_v = -\\frac{b}{2a}"
+    ],
+    "text": [
+      "Each function f gives one value y for every x. The page works out y at more than a thousand places across the picture and joins neighbouring points. Where the function has no value or jumps, as 1/x does at zero, the line is broken instead of being drawn across the gap.",
+      "A root is a place where the curve meets the x axis, so f(x) is zero. An intersection is a place where two functions f and g have the same value. Both are found by looking for a change of sign and narrowing it down. The lowest and highest points are found by comparing neighbours in the same way.",
+      "The last formula is a check you can do by hand: a parabola with the coefficients a and b, written as ax^2 + bx + c, turns at that x. Results are close approximations, not exact proofs."
+    ]
+  },
+  "example": {
+    "text": [
+      "Enter {expr}. The curve is a parabola that opens upwards.",
+      "It meets the x axis at {roots}. It crosses the y axis at y = {atZero}, and its lowest point is at x = {turnX}, y = {turnY}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "How do I type a function?",
+      "a": "Use x as the variable, for example x^2 − 3x + 1, 2sin(x) or √(x + 4). You may start with y = or leave it out. The multiplication sign can be left out before x, a bracket or a function."
+    },
+    {
+      "q": "Why does my sine curve look like a flat line?",
+      "a": "The angle unit is probably DEG. In degrees one full wave is 360 units wide, so only a small part of it fits in the picture. Choose RAD, or zoom out."
+    },
+    {
+      "q": "How do I find where two graphs cross?",
+      "a": "Enter both functions. Their intersections are marked on the picture and listed under points of interest. Only the visible part is searched, so move or zoom out if you expect more."
+    },
+    {
+      "q": "Can it draw circles or other equations?",
+      "a": "Not directly, because a circle has two y values for one x. Draw it as two halves: √(9 − x^2) and −√(9 − x^2) together make a circle of radius 3."
+    },
+    {
+      "q": "Does it work without the internet?",
+      "a": "Yes, after you have opened the page once. The functions you typed are kept in this browser and are not sent anywhere."
+    }
+  ]
+}

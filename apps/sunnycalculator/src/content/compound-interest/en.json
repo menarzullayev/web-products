@@ -1,0 +1,85 @@
+{
+  "slug": "compound-interest-calculator",
+  "name": "Compound interest",
+  "tag": "Growth of savings with monthly deposits",
+  "search": [
+    "investment",
+    "interest",
+    "deposit",
+    "savings growth",
+    "apy"
+  ],
+  "title": "Compound Interest Calculator with Monthly Deposits",
+  "description": "See how a starting sum and monthly deposits grow with compound interest, from yearly to daily compounding, with a table and chart for every year.",
+  "h1": "Compound Interest Calculator",
+  "lede": "Enter what you have, what you add each month and the yearly rate to see the balance at the end of the term.",
+  "labels": {
+    "field.principal": "Starting amount",
+    "field.monthly": "Monthly deposit",
+    "field.rate": "Interest rate per year",
+    "field.years": "Time",
+    "field.freq": "Interest is compounded",
+    "hint.monthly": "Added at the end of each month",
+    "opt.freq.yearly": "Yearly",
+    "opt.freq.halfYearly": "Every half year",
+    "opt.freq.quarterly": "Quarterly",
+    "opt.freq.monthly": "Monthly",
+    "opt.freq.daily": "Daily (365)",
+    "out.balance": "Final balance",
+    "out.deposited": "Total deposited",
+    "out.interest": "Interest earned",
+    "out.effective": "Effective yearly rate",
+    "cap.balance": "Balance at the end of the term (years: {years})",
+    "step.rate": "Find the monthly rate that gives the same growth as the chosen compounding.",
+    "step.balance": "Grow the starting amount and every monthly deposit up to the end of the term.",
+    "step.interest": "Take away the money you put in to get the interest.",
+    "col.year": "Year",
+    "col.deposited": "Deposited",
+    "col.interest": "Interest",
+    "col.balance": "Balance",
+    "axis.year": "Year",
+    "ser.deposited": "Deposited",
+    "ser.interest": "Interest",
+    "err.months": "The time must be a whole number of months."
+  },
+  "how": {
+    "tex": [
+      "i = \\left(1 + \\frac{r}{n}\\right)^{n/12} - 1",
+      "A = P(1 + i)^{m} + d \\cdot \\frac{(1 + i)^{m} - 1}{i}",
+      "E = \\left(1 + \\frac{r}{n}\\right)^{n} - 1"
+    ],
+    "text": [
+      "Compound interest means that interest is added to the balance and then earns interest itself. Here r is the yearly rate and n is how many times a year interest is added. Because you deposit monthly, the first formula turns these into an equivalent monthly rate i.",
+      "In the second formula, P is the starting amount, d is the monthly deposit, m is the number of months and A is the final balance. Each deposit is made at the end of its month. At a rate of zero the balance is just P plus d times m.",
+      "The third formula gives the effective yearly rate E, the growth of one full year with compounding included. Use it to compare offers that compound at different intervals."
+    ]
+  },
+  "example": {
+    "text": [
+      "You start with {principal}, add {monthly} at the end of every month and earn {rate} a year for {years} years.",
+      "You pay in {deposited} in total, the balance reaches {balance}, and {interest} of it is interest."
+    ]
+  },
+  "faq": [
+    {
+      "q": "How is compound interest different from simple interest?",
+      "a": "Simple interest is paid only on the starting amount. [[$1000]] at [[5]]% for [[10]] years grows to [[$1500]] with simple interest and to [[$1628.89]] when the interest is compounded yearly."
+    },
+    {
+      "q": "Does daily compounding make a big difference?",
+      "a": "Less than most people expect. [[$1000]] at [[5]]% for [[10]] years becomes [[$1628.89]] with yearly compounding and [[$1648.66]] with daily compounding. The rate and the number of years matter far more."
+    },
+    {
+      "q": "How long does it take to double my money?",
+      "a": "Divide [[72]] by the yearly rate for a quick estimate. At [[6]]% that gives about [[12]] years. The rule assumes yearly compounding and no new deposits, and works best for moderate rates."
+    },
+    {
+      "q": "Does the result include taxes, fees and inflation?",
+      "a": "No. Tax on interest and account fees reduce the balance, and inflation reduces what it can buy. To see buying power, subtract the expected inflation rate from the interest rate as an approximation."
+    },
+    {
+      "q": "What if I deposit at the start of each month?",
+      "a": "Then every deposit earns one more month of interest, so the deposits and their interest grow to (1 + i) times the value calculated here, where i is the monthly rate."
+    }
+  ]
+}

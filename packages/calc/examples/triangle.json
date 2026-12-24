@@ -1,0 +1,59 @@
+{
+  "source": {
+    "name": "Wikipedia: Solution of triangles",
+    "url": "https://en.wikipedia.org/wiki/Solution_of_triangles",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "sss",
+        "a": "7",
+        "b": "8",
+        "c": "9"
+      },
+      "expect": {
+        "area": "26.832816",
+        "alpha": "48.189685",
+        "perimeter": "24"
+      }
+    },
+    {
+      "raw": {
+        "mode": "sas",
+        "a": "7",
+        "b": "8",
+        "angleC": "60"
+      },
+      "expect": {
+        "sideC": "7.549834",
+        "area": "24.248711"
+      }
+    },
+    {
+      "raw": {
+        "mode": "asa",
+        "angleA": "50",
+        "angleB": "60",
+        "c": "10"
+      },
+      "expect": {
+        "sideA": "8.152075",
+        "sideB": "9.21605",
+        "gamma": "70"
+      }
+    },
+    {
+      "raw": {
+        "mode": "right",
+        "legA": "3",
+        "legB": "4"
+      },
+      "expect": {
+        "sideC": "5",
+        "area": "6",
+        "alpha": "36.869898"
+      }
+    }
+  ]
+}

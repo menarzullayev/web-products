@@ -1,0 +1,85 @@
+{
+  "slug": "calculadora-de-volumen",
+  "name": "Volumen",
+  "tag": "Caja, depósito, cilindro, esfera",
+  "search": [
+    "metros cúbicos",
+    "litros",
+    "cilindro",
+    "esfera",
+    "capacidad",
+    "cubo",
+    "m3"
+  ],
+  "title": "Calculadora de volumen: caja, cilindro, cono, esfera y más",
+  "description": "Calcular el volumen, la capacidad y el área de superficie de caja, cubo, cilindro, cono, esfera, pirámide rectangular o cápsula en centímetros o pulgadas.",
+  "h1": "Calculadora de volumen",
+  "lede": "Basta con elegir un cuerpo e introducir sus medidas interiores o exteriores para saber cuánto espacio ocupa y cuánto puede contener.",
+  "labels": {
+    "field.shape": "Cuerpo",
+    "opt.shape.box": "Caja rectangular",
+    "opt.shape.cube": "Cubo",
+    "opt.shape.cylinder": "Cilindro",
+    "opt.shape.cone": "Cono",
+    "opt.shape.sphere": "Esfera",
+    "opt.shape.pyramid": "Pirámide rectangular",
+    "opt.shape.capsule": "Cápsula",
+    "field.length": "Largo",
+    "field.width": "Ancho",
+    "field.side": "Arista",
+    "field.radius": "Radio",
+    "field.height": "Altura",
+    "field.middle": "Largo de la parte recta",
+    "out.volume": "Volumen",
+    "out.capacity": "Capacidad",
+    "out.surface": "Superficie",
+    "cap.box": "El volumen de una caja de {length} × {width} × {height} es {volume}",
+    "cap.cube": "El volumen de un cubo de arista {side} es {volume}",
+    "cap.cylinder": "El volumen del cilindro es {volume} y su capacidad es {capacity}",
+    "cap.cone": "El volumen del cono es {volume} y su capacidad es {capacity}",
+    "cap.sphere": "El volumen de una esfera de radio {radius} es {volume}",
+    "cap.pyramid": "El volumen de la pirámide es {volume}",
+    "cap.capsule": "El volumen de la cápsula es {volume} y su capacidad es {capacity}",
+    "step.box": "Multiplicar largo, ancho y altura.",
+    "step.cube": "Elevar la arista al cubo.",
+    "step.cylinder": "Multiplicar el área de la base circular por la altura.",
+    "step.cone": "El volumen de un cono es un tercio del cilindro con la misma base y altura.",
+    "step.sphere": "Elevar el radio al cubo y multiplicar por cuatro tercios de π.",
+    "step.pyramid": "Tomar un tercio del área de la base por la altura.",
+    "step.capsule": "Sumar un cilindro y las dos semiesferas de sus extremos.",
+    "step.surface": "Sumar el área de las caras exteriores.",
+    "step.capacity": "Expresado como medida para líquidos, el volumen es {capacity}."
+  },
+  "how": {
+    "text": [
+      "V es el volumen, l el largo, w el ancho, h la altura y a la arista de un cubo. El radio r corresponde a los cuerpos redondos.",
+      "El cilindro y el cono comparten base y altura, pero el cono contiene la tercera parte. La pirámide guarda la misma relación con la caja.",
+      "Una cápsula es un cilindro de largo m cerrado por dos semiesferas del mismo radio, así que su longitud total es m más dos veces r.",
+      "Para la capacidad, un litro son [[1000]] centímetros cúbicos. El galón estadounidense son exactamente [[231]] pulgadas cúbicas."
+    ]
+  },
+  "example": {
+    "text": [
+      "Un acuario mide {length} por {width} y tiene una altura de {height}.",
+      "Al multiplicar las tres medidas se obtiene {volume}, es decir, {capacity} de agua si se llena hasta el borde. Sus seis caras tienen un área total de {surface}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre volumen y capacidad?",
+      "a": "El volumen es el espacio que ocupa un cuerpo. La capacidad es cuánto puede contener un recipiente, por lo que debe calcularse con las medidas interiores."
+    },
+    {
+      "q": "¿Cuánto pesa el agua de un depósito?",
+      "a": "Un litro de agua dulce pesa casi un kilogramo. Por tanto, un depósito con [[200]] litros soporta unos [[200]] kilogramos de agua, además de su propio peso."
+    },
+    {
+      "q": "¿Sirve la fórmula del cilindro para un depósito horizontal?",
+      "a": "Sí, si está lleno, usando el largo del depósito como altura. Un depósito horizontal lleno en parte requiere otra fórmula que esta página no incluye."
+    },
+    {
+      "q": "¿El área de superficie de un recipiente abierto es la misma?",
+      "a": "No. La cifra mostrada incluye todas las caras, así que para una caja sin tapa hay que restar el largo por el ancho."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+---
+import type { Lang } from '@wp/ui/settings.ts';
+import { pageContent, uiText } from '../content.ts';
+import Layout from '../layouts/Layout.astro';
+import Email from './Email.astro';
+import type { LegalId } from '../manifest.ts';
+import { homePath, SITE } from '../site.ts';
+const { lang, id } = Astro.props as { lang: Lang; id: LegalId };
+const c = pageContent(lang).legal[id];
+const t = uiText(lang) as Record<string, string>;
+const vars: Record<string, string> = { site: SITE.name, owner: SITE.owner || SITE.name, url: SITE.url };
+const f = (s: string) => s.replace(/\{(\w+)\}/g, (all, k: string) => vars[k] ?? all);
+---
+<Layout lang={lang} page={id} title={`${c.h1} – ${SITE.name}`} description={f(c.description)}>
+  <nav class="crumbs" aria-label={t.home}><a href={homePath(lang)}>{t.home}</a></nav>
+  <div class="title-row"><h1>{c.h1}</h1></div>
+  <article class="card prose">
+    {c.sections.map((s) => <><h2>{s.h}</h2>{s.p.map((x) => <p>{x.split('{email}').map((part, i) => <>{i > 0 && (SITE.email ? <Email show={t.showEmail!} /> : SITE.url.replace('https://', ''))}{f(part)}</>)}</p>)}</>)}
+  </article>
+</Layout>

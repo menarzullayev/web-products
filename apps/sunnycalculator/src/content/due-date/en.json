@@ -1,0 +1,75 @@
+{
+  "slug": "due-date-calculator",
+  "name": "Due date",
+  "tag": "Pregnancy due date and key dates",
+  "search": [
+    "pregnancy",
+    "baby",
+    "birth",
+    "conception",
+    "weeks pregnant"
+  ],
+  "title": "Due Date Calculator: Period, Conception or IVF",
+  "description": "Estimate a pregnancy due date from the last period, the conception date or an IVF embryo transfer, with trimester dates and the 37-week mark.",
+  "h1": "Due Date Calculator",
+  "lede": "Choose what you know, enter the date and see the estimated due date with the main dates of the pregnancy.",
+  "labels": {
+    "mode.lmp": "Last period",
+    "mode.conception": "Conception date",
+    "mode.ivf": "IVF transfer",
+    "field.lmp": "First day of last period",
+    "field.cycle": "Cycle length (days)",
+    "field.conception": "Conception date",
+    "field.transfer": "Embryo transfer date",
+    "field.embryo": "Embryo age at transfer",
+    "opt.embryo.3": "Day 3",
+    "opt.embryo.5": "Day 5",
+    "out.due": "Estimated due date",
+    "out.conceived": "Estimated conception",
+    "out.trimester1": "First trimester ends",
+    "out.trimester2": "Second trimester ends",
+    "out.term": "37 weeks reached",
+    "cap.lmp": "Counted from a period starting {lmp}",
+    "cap.conception": "Counted from conception on {conception}",
+    "cap.ivf": "Counted from a transfer on {transfer}",
+    "step.lmp": "Add 280 days to the first day of the period, then correct for the cycle length.",
+    "step.conception": "Add 266 days, which is 38 weeks, to the conception date.",
+    "step.ivf": "Add 266 days to the transfer date and subtract the age of the embryo."
+  },
+  "how": {
+    "tex": [
+      "D = L + 280 + (c - 28)",
+      "D = C + 266",
+      "D = T + 266 - e"
+    ],
+    "text": [
+      "D is the due date, L the first day of the last period and c the cycle length in days. With a 28-day cycle this is the rule named after Naegele: 40 weeks from the period.",
+      "C is the conception date. From conception, a pregnancy is counted as 38 weeks, or 266 days.",
+      "T is the embryo transfer date and e the embryo's age in days, 3 or 5. The trimester and 37-week dates are counted from the day 280 days before the due date."
+    ]
+  },
+  "example": {
+    "text": [
+      "The last period began on {lmp} and the usual cycle is {cycle} days.",
+      "The estimated due date is {due}. The first trimester ends on {trimester1}, and 37 weeks are reached on {term}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Will the baby arrive on the due date?",
+      "a": "Probably not on that exact day: only about 1 in 20 babies does. Birth in the weeks on either side is common, so the date marks the middle of a window."
+    },
+    {
+      "q": "Why can an ultrasound give a different date?",
+      "a": "Counting from a period assumes when ovulation happened, which varies. An early ultrasound measured by a clinician is more accurate, and the date may be updated after it."
+    },
+    {
+      "q": "Why are pregnancy weeks counted from the last period?",
+      "a": "The first day of a period is usually known, while the day of conception often is not. Week 1 therefore begins about two weeks before conception."
+    },
+    {
+      "q": "What if my cycles are irregular or I do not remember the date?",
+      "a": "A calculation from the period is then unreliable. A doctor or midwife can date the pregnancy with an ultrasound scan."
+    }
+  ]
+}

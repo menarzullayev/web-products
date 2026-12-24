@@ -1,0 +1,78 @@
+{
+  "slug": "maosh-kalkulyatori",
+  "name": "Maosh",
+  "tag": "Soatlik, haftalik, oylik va yillik haq",
+  "search": [
+    "ish haqi",
+    "oylik",
+    "oylik hisoblash",
+    "soatlik haq",
+    "yillik daromad",
+    "zarplata"
+  ],
+  "title": "Maosh kalkulyatori: soatlik, oylik va yillik haq",
+  "description": "Ish haqini soatlik, kunlik, haftalik, ikki haftalik, oylik va yillik summalarga oʻz ish soatlari va kunlaringiz boʻyicha oʻgiring. Faqat soliqdan oldingi haq.",
+  "h1": "Maosh kalkulyatori",
+  "lede": "Bitta summani va u qaysi davr uchunligini kiriting: shu haqni boshqa barcha davrlar boʻyicha koʻrasiz. Summalar soliq ushlanmasdan oldingi.",
+  "labels": {
+    "field.amount": "Haq miqdori",
+    "field.per": "Toʻlov davri",
+    "field.hours": "Haftada soat",
+    "field.days": "Haftada kun",
+    "field.weeks": "Yilda haqli haftalar",
+    "hint.weeks": "Haqli taʼtilni qoʻshing, haqsizini chiqarib tashlang",
+    "opt.per.hour": "Soat",
+    "opt.per.day": "Kun",
+    "opt.per.week": "Hafta",
+    "opt.per.month": "Oy",
+    "opt.per.year": "Yil",
+    "out.year": "Yiliga",
+    "out.month": "Oyiga",
+    "out.fortnight": "Ikki haftada",
+    "out.week": "Haftasiga",
+    "out.day": "Kuniga",
+    "out.hour": "Soatiga",
+    "cap.year": "Yillik ish haqi, soliqlardan oldin",
+    "step.year": "Kiritilgan summani bir yillik haqqa aylantiring.",
+    "step.month": "Yillik summani 12 oyga boʻling.",
+    "step.fortnight": "Yillik summani 26 ta ikki haftalik davrga boʻling.",
+    "step.week": "Yillik summani haqli haftalar soniga boʻling.",
+    "step.day": "Haftalik haqni haftadagi ish kunlariga boʻling.",
+    "step.hour": "Haftalik haqni haftadagi ish soatlariga boʻling."
+  },
+  "how": {
+    "text": [
+      "Har qanday oʻgirish yillik haq Y orqali bajariladi. Soatlik stavka h haftadagi ish soati H ga va yildagi haqli haftalar W ga koʻpaytiriladi. Kunlik stavka haftadagi kunlar soniga va W ga, haftalik stavka W ga, oylik maosh esa oʻn ikkiga koʻpaytiriladi.",
+      "Oylar uzunligi har xil boʻlsa ham, oylik summa M va ikki haftalik summa F yillik haqni oʻn ikki oyga yoki yigirma olti toʻlov davriga teng taqsimlaydi.",
+      "Haftalik haq w bitta haqli haftaga tegishli. N haftadagi ish kunlari soni, shuning uchun D bir kunlik, h esa bir soatlik haq. Barcha summalar daromad soligʻi va boshqa ushlanmalardan oldingi."
+    ]
+  },
+  "example": {
+    "text": [
+      "Ishda soatiga {amount} toʻlanadi. Haftada ish soati: {hours}, yilda haqli haftalar: {weeks}.",
+      "Bu soliqlardan oldin yiliga {year}, oyiga {month} va haftasiga {week} boʻladi."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Bir yilda necha ish soati bor?",
+      "a": "Haftasiga [[40]] soatlik toʻliq ish [[52]] haftada [[2080]] soat, yaʼni oyiga taxminan [[173.33]] soat boʻladi. Ayrim haftalar uchun haq toʻlanmasa, sizdagi jami soat kamroq boʻladi."
+    },
+    {
+      "q": "Soatlik haqdan yillik maoshni qanday tez chamalash mumkin?",
+      "a": "Haftasiga [[40]] soat ishlansa, soatlik summani ikkiga koʻpaytirib, oxiriga uchta nol qoʻshing: bu taxminiy javob. Aniq koeffitsiyent [[2080]], yaʼni soatiga [[$25]] yiliga [[$52000]] boʻladi."
+    },
+    {
+      "q": "Har ikki haftada toʻlash oyiga ikki marta toʻlash bilan bir xilmi?",
+      "a": "Yoʻq. Har ikki haftada toʻlansa, yiliga [[26]] ta toʻlov, oyiga ikki marta toʻlansa [[24]] ta boʻladi. Yillik [[$52000]] maoshda bitta toʻlov [[$2000]] yoki [[$2166.67]] boʻladi."
+    },
+    {
+      "q": "Bundan qoʻlimga qancha tegadi?",
+      "a": "Koʻrsatilganidan kamroq. Daromad soligʻi, ijtimoiy badallar va boshqa ushlanmalar davlatga va shaxsiy holatingizga bogʻliq, bu kalkulyator ularni ayirmaydi."
+    },
+    {
+      "q": "Taʼtil natijani oʻzgartiradimi?",
+      "a": "Haqli taʼtil oʻzgartirmaydi: uni haqli haftalar ichida qoldiring. Haq toʻlanmaydigan haftalarni chiqarib tashlash kerak, shunda soatlik, kunlik yoki haftalik stavkada yillik summa kamayadi."
+    }
+  ]
+}

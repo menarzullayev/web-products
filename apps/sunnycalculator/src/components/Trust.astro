@@ -1,0 +1,44 @@
+---
+import { activeFields, defaultRaw, fieldVal, formatVal, parseDate, reformat, run, type Raw } from '@wp/calc';
+import { translator } from '@wp/ui/calculator/text.ts';
+import { DEFAULTS, prefsFor, type Lang } from '@wp/ui/settings.ts';
+import { checkedOf, contentOf, defOf } from '../content.ts';
+interface Props { id: string; lang: Lang; t: Record<string, string> }
+const { id, lang, t } = Astro.props;
+const { source, examples } = checkedOf(id);
+const def = defOf(id);
+const c = contentOf(id, lang);
+const text = translator(c.labels, t);
+// The examples are metric and have no currency: a symbol would suggest a real price
+const prefs = { ...prefsFor(lang, DEFAULTS), units: 'metric' as const, currency: '' };
+const label = (key: string) => c.labels[`out.${key}`] ?? t.result!;
+const rows = examples.map(({ raw, expect }) => {
+  const start: Raw = { ...defaultRaw(def, { ...prefs, format: 'point', todayIso: '2026-01-01' }), ...raw };
+  const out = run(def, start, { ...prefs, format: 'point' });
+  if (!out.ok) throw new Error(`${id}: a checked example does not compute`);
+  const shown = reformat(def, start, 'point', prefs.format);
+  const entries = activeFields(def, start).flatMap((f) => {
+    if (f.kind !== 'rows') return f.id in raw ? [`${text(`field.${f.label ?? f.id}`)}: ${f.kind === 'number' ? fieldVal(f, out.input[f.id], prefs, text, start) : f.kind === 'select' ? text(`opt.${f.optionLabel ?? f.id}.${start[f.id]}`) : f.kind === 'date' ? formatVal({ kind: 'date', v: parseDate(start[f.id]!)! }, prefs, text) : shown[f.id]}`] : [];
+    return Array.from({ length: Number(start[`${f.id}.n`]) }, (_, i) =>
+      f.columns.filter((x) => start[`${f.id}.${i}.${x.id}`]).map((x) => (x.kind === 'select' ? text(`opt.${x.optionLabel ?? x.id}.${start[`${f.id}.${i}.${x.id}`]}`) : `${text(`field.${x.id}`)}: ${shown[`${f.id}.${i}.${x.id}`]}`)).join(', '));
+  });
+  const all = [out.result.main, ...(out.result.more ?? [])];
+  const results = Object.keys(expect).map((key) => `${label(key)}: ${formatVal(all.find((o) => o.key === key)!, prefs, text)}`);
+  return { mode: raw.mode && text(`mode.${raw.mode}`), entries, results };
+});
+const date = formatVal({ kind: 'date', v: parseDate(source.checked)! }, prefs, text);
+---
+<section class="card trust">
+  <h2>{t.trust}</h2>
+  <p>{t.trustSource} <a href={source.url} rel="noopener" target="_blank" hreflang="en" lang="en">{source.name}</a></p>
+  <p>{t.trustChecked} <time datetime={source.checked}>{date}</time></p>
+  <p>{t.trustExamples}</p>
+  <div class="table-wrap" tabindex="0" role="group" aria-label={t.trust}>
+    <table>
+      <thead><tr><th scope="col">{t.trustInput}</th><th scope="col">{t.trustOutput}</th></tr></thead>
+      <tbody>
+        {rows.map((r) => <tr><td>{r.mode && <p><strong>{r.mode}</strong></p>}{r.entries.map((x) => <p>{x}</p>)}</td><td>{r.results.map((x) => <p>{x}</p>)}</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+</section>

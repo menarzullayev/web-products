@@ -1,0 +1,100 @@
+{
+  "source": {
+    "name": "OpenStax: Contemporary Mathematics, 6.6 Methods of Savings",
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-6-methods-of-savings",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "monthly",
+        "goal": "35500",
+        "saved": "0",
+        "rate": "4.25",
+        "years": "3"
+      },
+      "expect": {
+        "monthly": "926.33",
+        "deposited": "33347.88"
+      }
+    },
+    {
+      "raw": {
+        "mode": "monthly",
+        "goal": "20000",
+        "saved": "2000",
+        "rate": "4",
+        "years": "5"
+      },
+      "expect": {
+        "monthly": "264.84",
+        "deposited": "17890.40"
+      }
+    },
+    {
+      "raw": {
+        "mode": "monthly",
+        "goal": "12000",
+        "saved": "0",
+        "rate": "0",
+        "years": "1"
+      },
+      "expect": {
+        "monthly": "1000.00",
+        "deposited": "12000.00"
+      }
+    },
+    {
+      "raw": {
+        "mode": "monthly",
+        "goal": "10000",
+        "saved": "0",
+        "rate": "0",
+        "years": "3"
+      },
+      "expect": {
+        "monthly": "277.78",
+        "deposited": "10000.08"
+      }
+    },
+    {
+      "raw": {
+        "mode": "monthly",
+        "goal": "1000",
+        "saved": "2000",
+        "rate": "5",
+        "years": "2"
+      },
+      "expect": {
+        "monthly": "0.00",
+        "deposited": "2000.00"
+      }
+    },
+    {
+      "raw": {
+        "mode": "time",
+        "goal": "20000",
+        "saved": "2000",
+        "rate": "4",
+        "deposit": "300"
+      },
+      "expect": {
+        "months": "54",
+        "balance": "20111.03"
+      }
+    },
+    {
+      "raw": {
+        "mode": "time",
+        "goal": "5000",
+        "saved": "0",
+        "rate": "0",
+        "deposit": "300"
+      },
+      "expect": {
+        "months": "17",
+        "balance": "5100.00"
+      }
+    }
+  ]
+}

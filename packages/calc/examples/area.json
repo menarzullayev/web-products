@@ -1,0 +1,72 @@
+{
+  "source": {
+    "name": "Wikipedia: Area (list of formulas)",
+    "url": "https://en.wikipedia.org/wiki/Area",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "shape": "rectangle",
+        "length": "5",
+        "width": "3"
+      },
+      "expect": {
+        "area": "15",
+        "perimeter": "16"
+      }
+    },
+    {
+      "raw": {
+        "shape": "circle",
+        "radius": "3"
+      },
+      "expect": {
+        "area": "28.274334",
+        "circumference": "18.849556"
+      }
+    },
+    {
+      "raw": {
+        "shape": "trapezoid",
+        "baseA": "8",
+        "baseB": "5",
+        "height": "4"
+      },
+      "expect": {
+        "area": "26"
+      }
+    },
+    {
+      "raw": {
+        "shape": "sector",
+        "radius": "3",
+        "angle": "360"
+      },
+      "expect": {
+        "area": "28.274334",
+        "arc": "18.849556"
+      }
+    },
+    {
+      "raw": {
+        "shape": "ellipse",
+        "axisA": "5",
+        "axisB": "3"
+      },
+      "expect": {
+        "area": "47.12389"
+      }
+    },
+    {
+      "raw": {
+        "shape": "triangle",
+        "base": "0.5",
+        "height": "0.2"
+      },
+      "expect": {
+        "area": "0.05"
+      }
+    }
+  ]
+}

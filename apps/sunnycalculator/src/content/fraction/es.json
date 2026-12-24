@@ -1,0 +1,83 @@
+{
+  "slug": "calculadora-de-fracciones",
+  "name": "Fracciones",
+  "tag": "Sumar, dividir, simplificar y convertir",
+  "search": [
+    "quebrados",
+    "número mixto",
+    "numerador",
+    "denominador",
+    "simplificar fracciones",
+    "sumar fracciones",
+    "fracciones equivalentes"
+  ],
+  "title": "Calculadora de fracciones: sumar, restar, multiplicar, dividir",
+  "description": "Sumar, restar, multiplicar o dividir dos fracciones, simplificar una fracción o convertir un decimal en fracción. Se muestran todos los pasos.",
+  "h1": "Calculadora de fracciones",
+  "lede": "Permite operar con dos fracciones, simplificar una o escribir un número decimal como fracción. Los resultados se dan en forma irreducible.",
+  "labels": {
+    "mode.calc": "Dos fracciones",
+    "mode.simplify": "Simplificar",
+    "mode.decimal": "De decimal",
+    "field.n1": "Primer numerador",
+    "field.d1": "Primer denominador",
+    "field.op": "Operación",
+    "field.n2": "Segundo numerador",
+    "field.d2": "Segundo denominador",
+    "field.n": "Numerador",
+    "field.d": "Denominador",
+    "field.value": "Número decimal",
+    "opt.op.add": "Sumar (+)",
+    "opt.op.sub": "Restar (−)",
+    "opt.op.mul": "Multiplicar (×)",
+    "opt.op.div": "Dividir (÷)",
+    "out.mixed": "Número mixto",
+    "out.decimal": "Valor decimal",
+    "cap.add": "{n1}/{d1} + {n2}/{d2} = {result}",
+    "cap.sub": "{n1}/{d1} − {n2}/{d2} = {result}",
+    "cap.mul": "{n1}/{d1} × {n2}/{d2} = {result}",
+    "cap.div": "{n1}/{d1} ÷ {n2}/{d2} = {result}",
+    "cap.simplify": "La forma irreducible de {n}/{d} es {result}",
+    "cap.decimal": "{value} escrito como fracción es {result}",
+    "step.common": "Reescribir ambas fracciones con el mínimo común denominador.",
+    "step.add": "Sumar los numeradores y conservar el denominador.",
+    "step.sub": "Restar el segundo numerador del primero y conservar el denominador.",
+    "step.flip": "Para dividir entre una fracción, multiplicar por su inversa.",
+    "step.mul": "Multiplicar los numeradores entre sí y los denominadores entre sí.",
+    "step.places": "Escribir las cifras sobre una potencia de diez, con un cero por cada decimal.",
+    "step.gcd": "Dividir el numerador y el denominador entre su máximo común divisor, {gcd}.",
+    "step.lowest": "El numerador y el denominador no tienen ningún divisor común mayor que 1, así que solo se ajustan el signo y el denominador 1.",
+    "err.places": "Usar como máximo 15 decimales."
+  },
+  "how": {
+    "text": [
+      "Aquí a y c son los numeradores, y b y d los denominadores. Para sumar o restar, las dos fracciones necesitan partes iguales, por lo que cada una se reescribe sobre L, el mínimo común múltiplo de b y d.",
+      "La multiplicación no necesita denominador común. La división invierte la segunda fracción y después multiplica, por eso la segunda fracción no puede ser cero.",
+      "La última fórmula simplifica el resultado: p y q son el numerador y el denominador antes de simplificar, y g es el mayor número entero que divide a ambos."
+    ]
+  },
+  "example": {
+    "text": [
+      "Una receta lleva {n1}/{d1} de taza de leche para la masa y {n2}/{d2} de taza para el relleno. ¿Cuánta leche es en total?",
+      "Las dos cantidades se reescriben en doceavos y se suman. El total, en tazas, es {result}, es decir, {mixed}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Por qué no se suman los denominadores?",
+      "a": "El denominador indica el tamaño de las partes. Un medio más un medio son dos medios, es decir, un entero. Si se sumaran los denominadores saldrían dos cuartos, que es solo una mitad."
+    },
+    {
+      "q": "¿Qué es un número mixto?",
+      "a": "Es un número entero escrito junto a una fracción menor que 1. Por ejemplo, 7/4 es la misma cantidad que 1 3/4."
+    },
+    {
+      "q": "¿Cómo se convierte un decimal periódico en fracción?",
+      "a": "Se restan dos copias del número desplazadas. Si x repite la cifra 3 indefinidamente, entonces 10x menos x es 3, así que x es 3/9, o 1/3. Un decimal escrito termina en algún punto, por lo que esta página lo interpreta como un decimal finito."
+    },
+    {
+      "q": "¿Dónde va el signo menos en una fracción negativa?",
+      "a": "Puede ir delante de la fracción, en el numerador o en el denominador, y el valor es el mismo. Esta calculadora siempre lo coloca en el numerador."
+    }
+  ]
+}

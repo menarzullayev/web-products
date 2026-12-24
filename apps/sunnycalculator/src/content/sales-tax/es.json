@@ -1,0 +1,67 @@
+{
+  "slug": "calculadora-de-iva",
+  "name": "IVA",
+  "tag": "Añadir o quitar IVA u otro impuesto de venta",
+  "search": [
+    "iva",
+    "igv",
+    "impuesto",
+    "precio neto",
+    "precio bruto",
+    "precio sin iva",
+    "precio con iva"
+  ],
+  "title": "Calculadora de IVA: sumar o quitar el IVA y otros impuestos",
+  "description": "Añadir IVA, impuesto sobre las ventas o GST a un precio neto, o extraerlo de un total que ya lo incluye. El tipo se introduce a mano y el impuesto se muestra aparte.",
+  "h1": "Calculadora de IVA",
+  "lede": "Con el tipo aplicable se puede sumar el IVA u otro impuesto sobre las ventas a un precio, o desglosarlo de un total.",
+  "labels": {
+    "mode.add": "Sumar IVA",
+    "mode.remove": "Quitar IVA",
+    "field.net": "Precio sin IVA",
+    "field.gross": "Total con IVA",
+    "field.rate": "Tipo de IVA",
+    "hint.rate": "Comprobar el tipo vigente donde se compra o vende.",
+    "out.total": "Total con IVA",
+    "out.net": "Precio sin IVA",
+    "out.tax": "Importe del IVA",
+    "cap.add": "{net} más un {rate} de IVA son {total}",
+    "cap.remove": "{gross} con un {rate} de IVA incluido son {net} sin IVA",
+    "step.tax": "Multiplicar el precio por el tipo y dividir entre 100.",
+    "step.total": "Sumar el impuesto al precio.",
+    "step.net": "Dividir el total entre uno más el tipo en tanto por uno.",
+    "step.included": "El resto del total es el impuesto."
+  },
+  "how": {
+    "text": [
+      "N es el precio sin impuesto, G es el total con impuesto, r es el tipo en porcentaje y T es el impuesto en sí.",
+      "El impuesto sobre el valor añadido (IVA), el impuesto sobre las ventas y el impuesto sobre bienes y servicios (GST) se recaudan de formas distintas, pero sobre un precio concreto la aritmética es la misma.",
+      "Quitar el impuesto es una división, no una resta del porcentaje sobre el total. El tipo se aplicó a N, así que restar el mismo porcentaje de la cifra mayor G quitaría demasiado.",
+      "Los tipos dependen del lugar, de la clase de producto y de la fecha. Antes de fiarse de una cifra, hay que comprobar el tipo local vigente. Además, los recibos reales pueden redondear el impuesto por línea o por factura."
+    ]
+  },
+  "example": {
+    "text": [
+      "Un escritorio cuesta {net} sin impuestos y el tipo es del {rate}.",
+      "El impuesto es de {tax}, así que hay que pagar {total}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Cómo se quita el IVA de un total?",
+      "a": "Se divide el total entre uno más el tipo en tanto por uno. Con un tipo del [[20]]%, un total de [[120]] dividido entre [[1.2]] da [[100]] sin impuestos."
+    },
+    {
+      "q": "¿Por qué quitar un [[20]]% de IVA no es lo mismo que restar un [[20]]%?",
+      "a": "El impuesto se calculó sobre el precio más bajo. Restar un [[20]]% a [[120]] deja [[96]], cuando el precio sin impuestos era [[100]]."
+    },
+    {
+      "q": "¿Qué tipo de impuesto hay que introducir?",
+      "a": "El vigente en el lugar y para la clase de producto, según lo publica la autoridad fiscal. Si se aplican varios impuestos al mismo precio, se puede introducir la suma de sus tipos solo si cada uno se calcula sobre el precio neto."
+    },
+    {
+      "q": "¿Es lo mismo el IVA que el impuesto sobre las ventas?",
+      "a": "El impuesto sobre las ventas suele cobrarse una sola vez, en la venta final. El IVA y el GST se recaudan en cada fase de la cadena de suministro, y las empresas recuperan lo que han pagado. El comprador ve un solo tipo en ambos casos."
+    }
+  ]
+}

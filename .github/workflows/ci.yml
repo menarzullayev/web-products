@@ -1,0 +1,80 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with: { fetch-depth: 0 }
+      - uses: pnpm/action-setup@v5
+      - uses: actions/setup-node@v6
+        with: { node-version: 24, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      # A pull request checks the changed packages and everything that depends on them; main checks everything
+      - run: pnpm turbo run typecheck test build ${{ github.event_name == 'pull_request' && '--filter=...[origin/main]' || '' }}
+      - run: pnpm build
+      - run: pnpm --filter @wp/sunnycalculator build:full
+      - run: pnpm --filter @wp/sunnycalculator test:build
+      - run: pnpm --filter @wp/sunnycalculator exec playwright install --with-deps chromium webkit
+      - run: pnpm --filter @wp/sunnycalculator e2e
+      - uses: actions/upload-artifact@v6
+        if: failure()
+        with: { name: test-results, path: apps/sunnycalculator/test-results }
+      # The tests above use a build without IDs. A preview never gets analytics or ads.
+      - run: pnpm --filter @wp/sunnycalculator build
+        env:
+          PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL }}
+          PUBLIC_CONTACT_EMAIL: ${{ secrets.PUBLIC_CONTACT_EMAIL }}
+          PUBLIC_OWNER_NAME: ${{ vars.PUBLIC_OWNER_NAME }}
+          PUBLIC_INDEXING: ${{ github.event_name == 'push' && vars.PUBLIC_INDEXING || '' }}
+          PUBLIC_GA_ID: ${{ github.event_name == 'push' && vars.PUBLIC_GA_ID || '' }}
+          PUBLIC_CF_BEACON: ${{ github.event_name == 'push' && vars.PUBLIC_CF_BEACON || '' }}
+          PUBLIC_ADS: ${{ github.event_name == 'push' && vars.PUBLIC_ADS || '' }}
+          PUBLIC_POPUNDER: ${{ github.event_name == 'push' && vars.PUBLIC_POPUNDER || 'off' }}
+      - uses: actions/upload-artifact@v6
+        with: { name: site, path: apps/sunnycalculator/dist, include-hidden-files: true }
+  # Forks and a repository without the Cloudflare secrets skip the deployment instead of failing
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.secrets.outputs.ready }}
+    steps:
+      - id: secrets
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$TOKEN" ] && [ -n "$ACCOUNT" ]; then echo "ready=true" >> "$GITHUB_OUTPUT"; else echo "ready=false" >> "$GITHUB_OUTPUT"; echo "::notice::No Cloudflare secrets, so nothing is deployed"; fi
+  preview:
+    needs: [check, gate]
+    if: github.event_name == 'pull_request' && needs.gate.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    steps: &upload
+      - uses: actions/checkout@v6
+      - uses: pnpm/action-setup@v5
+      - uses: actions/setup-node@v6
+        with: { node-version: 24, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@v7
+        with: { name: site, path: apps/sunnycalculator/dist }
+      # Every branch other than main becomes a preview with an address of its own
+      - run: pnpm --filter @wp/sunnycalculator exec wrangler pages deploy dist --project-name sunnycalculator --branch "$BRANCH"
+        env:
+          BRANCH: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.number) || 'main' }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+  deploy:
+    needs: [check, gate]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.gate.outputs.ready == 'true'
+    environment: production
+    runs-on: ubuntu-latest
+    steps: *upload

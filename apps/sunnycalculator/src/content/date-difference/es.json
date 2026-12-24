@@ -1,0 +1,76 @@
+{
+  "slug": "calculadora-de-dias-entre-fechas",
+  "name": "Diferencia de fechas",
+  "tag": "Días entre fechas o sumar a una fecha",
+  "search": [
+    "días entre fechas",
+    "cuántos días faltan",
+    "cuenta regresiva",
+    "semanas entre fechas",
+    "cuántos días han pasado",
+    "contar días"
+  ],
+  "title": "Calculadora de fechas: días entre dos fechas, sumar o restar",
+  "description": "Contar días, semanas, meses y días de lunes a viernes entre dos fechas, o sumar y restar años, meses, semanas y días a una fecha.",
+  "h1": "Calculadora de diferencia entre fechas",
+  "lede": "Permite contar el tiempo entre dos fechas o adelantar o atrasar una fecha en la cantidad elegida.",
+  "labels": {
+    "mode.between": "Entre dos fechas",
+    "mode.add": "Sumar o restar",
+    "field.start": "Fecha inicial",
+    "field.end": "Fecha final",
+    "field.count": "Último día",
+    "field.date": "Fecha",
+    "field.op": "Operación",
+    "field.years": "Años",
+    "field.months": "Meses",
+    "field.weeks": "Semanas",
+    "field.days": "Días",
+    "opt.count.exclusive": "No contar la fecha final",
+    "opt.count.inclusive": "Contar la fecha final",
+    "opt.op.add": "Sumar",
+    "opt.op.subtract": "Restar",
+    "out.total": "Días",
+    "out.span": "En años, meses y días",
+    "out.weeks": "En semanas y días",
+    "out.working": "Días de lunes a viernes",
+    "cap.exclusive": "Días del {start} al {end}, sin contar la fecha final: {total}",
+    "cap.inclusive": "Días del {start} al {end}, contando ambas fechas: {total}",
+    "cap.add": "Al avanzar desde el {date} se llega al {result}",
+    "cap.subtract": "Al retroceder desde el {date} se llega al {result}",
+    "note.swapped": "La fecha final es anterior a la inicial, así que se han intercambiado.",
+    "note.holidays": "Los días de lunes a viernes incluyen los festivos. Los festivos de cada país deben restarse aparte.",
+    "err.range": "El resultado queda fuera del calendario que admite esta calculadora."
+  },
+  "how": {
+    "text": [
+      "En la primera fórmula, J da el número correlativo que corresponde a una fecha, D₁ es la fecha anterior, D₂ la posterior y n el número de días entre ellas. Si se cuenta la fecha final, se suma uno a n.",
+      "La segunda fórmula divide n en w semanas completas y r días restantes.",
+      "En la tercera fórmula, D es la fecha de partida y D′ el resultado. M desplaza D en y años y m meses y, si ese día no existe, se detiene en el último día del mes. Las w semanas y los d días se aplican después. La resta sigue los mismos pasos en sentido contrario."
+    ]
+  },
+  "example": {
+    "text": [
+      "¿Cuánto tiempo hay del {start} al {end}?",
+      "La diferencia en días es {total}, es decir, {weeks}. De ellos, caen de lunes a viernes: {working}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Hay que contar la fecha final?",
+      "a": "Se cuenta cuando se usan los dos días, como en unas vacaciones de lunes a viernes, que son [[5]] días. No se cuenta al medir el tiempo transcurrido, como las noches de hotel."
+    },
+    {
+      "q": "¿Qué fecha es un mes después del 31 de enero?",
+      "a": "El último día de febrero: el 28, o el 29 en año bisiesto. El calendario no tiene 31 de febrero, así que el resultado se detiene al final del mes."
+    },
+    {
+      "q": "¿Qué años son bisiestos?",
+      "a": "Los divisibles entre [[4]], excepto los años seculares, salvo que sean divisibles entre [[400]]. Así, 2000 fue bisiesto y 1900 no."
+    },
+    {
+      "q": "¿Por qué al sumar un mes y luego restarlo no siempre se vuelve a la misma fecha?",
+      "a": "Los finales de mes pierden información. Al sumar un mes al 31 de marzo sale el 30 de abril, y al retroceder un mes desde ahí sale el 30 de marzo."
+    }
+  ]
+}

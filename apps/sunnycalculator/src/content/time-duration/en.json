@@ -1,0 +1,76 @@
+{
+  "slug": "time-duration-calculator",
+  "name": "Time duration",
+  "tag": "Hours between times, sums, decimals",
+  "search": [
+    "hours between times",
+    "work hours",
+    "minutes",
+    "timesheet",
+    "elapsed time"
+  ],
+  "title": "Time Duration Calculator: Hours and Minutes Between Times",
+  "description": "Find the hours between two times with an unpaid break, add and subtract durations in hours, minutes and seconds, or convert decimal hours.",
+  "h1": "Time Duration Calculator",
+  "lede": "Measure a shift, add up several durations or turn decimal hours into hours and minutes.",
+  "labels": {
+    "mode.between": "Between two times",
+    "mode.sum": "Add durations",
+    "mode.convert": "Decimal hours",
+    "field.start": "Start time",
+    "field.end": "End time",
+    "field.break": "Break (minutes)",
+    "field.op": "Operation",
+    "field.h": "Hours",
+    "field.m": "Minutes",
+    "field.s": "Seconds",
+    "field.hours": "Hours as a decimal number",
+    "opt.op.add": "Add",
+    "opt.op.sub": "Subtract",
+    "out.decimal": "Decimal hours",
+    "out.minutes": "Total minutes",
+    "out.seconds": "Total seconds",
+    "cap.between": "Time from {start} to {end}, break taken off: {result}",
+    "cap.sum": "The rows come to {result}",
+    "cap.convert": "Decimal hours {hours} equal {result}",
+    "note.overnight": "The end time is earlier than the start time, so it is taken as the next day.",
+    "note.negative": "The result is negative: read the time shown as an amount below zero.",
+    "err.break": "The break is longer than the time between start and end."
+  },
+  "how": {
+    "tex": [
+      "T = (E - S) \\bmod 1440 - B",
+      "t = 3600h + 60m + s",
+      "H = \\frac{t}{3600}"
+    ],
+    "text": [
+      "In the first formula, S and E are the start and end times as minutes after midnight, B is the break in minutes and T is the time that remains. The remainder after [[1440]], the number of minutes in a day, makes an end time before the start belong to the next day.",
+      "The second formula turns h hours, m minutes and s seconds into t seconds, so durations can be added and subtracted as plain numbers.",
+      "In the third formula, H is the same duration as decimal hours. Daylight saving changes are not considered: on a night when clocks move, the real time worked differs by the size of the change."
+    ]
+  },
+  "example": {
+    "text": [
+      "A working day starts at {start} and ends at {end}, with a break of {break} minutes.",
+      "The time worked is {result}, or {decimal} hours in decimal form."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Why is [[7.75]] hours not 7 hours 75 minutes?",
+      "a": "The part after the decimal mark is a fraction of an hour, not a count of minutes. Multiply it by [[60]]: [[0.75]] of an hour is 45 minutes."
+    },
+    {
+      "q": "How do I calculate a night shift?",
+      "a": "Type the start and end times as they are. When the end is earlier than the start, it is counted on the following day, so a shift can last up to one minute short of 24 hours."
+    },
+    {
+      "q": "What happens if the two times are the same?",
+      "a": "The duration is zero. For a full 24-hour period, add it as a row in the mode for adding durations."
+    },
+    {
+      "q": "Can minutes or seconds be 60 or more?",
+      "a": "Yes. In the rows you can type 90 minutes, and the total is carried into hours automatically."
+    }
+  ]
+}

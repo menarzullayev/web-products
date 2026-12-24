@@ -1,0 +1,89 @@
+{
+  "slug": "calculadora-de-triangulo",
+  "name": "Triângulo",
+  "tag": "Área, lados e ângulos",
+  "search": [
+    "hipotenusa",
+    "pitágoras",
+    "lados",
+    "ângulos",
+    "triângulo retângulo",
+    "teorema de pitágoras",
+    "catetos"
+  ],
+  "title": "Calculadora de triângulo: área, lados e ângulos",
+  "description": "Resolva um triângulo a partir de três lados, dois lados e um ângulo, dois ângulos e um lado ou dois catetos. Obtenha área, lados, ângulos e perímetro.",
+  "h1": "Calculadora de triângulo",
+  "lede": "Escolha o que você já sabe sobre o triângulo. Os demais lados e ângulos são calculados a partir disso.",
+  "labels": {
+    "mode.sss": "3 lados",
+    "mode.sas": "2 lados + ângulo",
+    "mode.asa": "2 ângulos + lado",
+    "mode.right": "Retângulo",
+    "field.a": "Lado a",
+    "field.b": "Lado b",
+    "field.c": "Lado c",
+    "field.angleC": "Ângulo C, entre a e b",
+    "field.angleA": "Ângulo A, numa ponta de c",
+    "field.angleB": "Ângulo B, na outra ponta de c",
+    "field.legA": "Cateto a",
+    "field.legB": "Cateto b",
+    "out.area": "Área",
+    "out.sideA": "Lado a",
+    "out.sideB": "Lado b",
+    "out.sideC": "Lado c",
+    "out.alpha": "Ângulo A (graus)",
+    "out.beta": "Ângulo B (graus)",
+    "out.gamma": "Ângulo C (graus)",
+    "out.perimeter": "Perímetro",
+    "cap.area": "A área do triângulo em unidades quadradas é {area} e o perímetro é {perimeter}",
+    "step.semi": "Some os três lados e divida por dois para obter o semiperímetro.",
+    "step.heron": "Coloque o semiperímetro e os lados na fórmula de Heron.",
+    "step.cosA": "Use a lei dos cossenos para achar o ângulo A.",
+    "step.cosB": "Use a lei dos cossenos novamente para o ângulo B.",
+    "step.rest": "Os ângulos de um triângulo somam 180°, o que dá o ângulo que falta.",
+    "step.thirdSide": "A lei dos cossenos dá o lado oposto ao ângulo conhecido.",
+    "step.sasArea": "Calcule a metade do produto de dois lados pelo seno do ângulo entre eles.",
+    "step.sineA": "A lei dos senos dá o lado a.",
+    "step.sineB": "A lei dos senos também dá o lado b.",
+    "step.hypotenuse": "Ache a hipotenusa com o teorema de Pitágoras.",
+    "step.legs": "Os catetos são a base e a altura, então a área é a metade do produto deles.",
+    "step.tanA": "O ângulo A é o arco tangente do cateto oposto dividido pelo cateto adjacente.",
+    "step.acute": "Os dois ângulos agudos de um triângulo retângulo somam 90°.",
+    "err.triangle": "Esses lados não formam um triângulo: o maior precisa ser menor que a soma dos outros dois.",
+    "err.angles": "Os ângulos devem ser maiores que 0 e a soma dos três deve ser exatamente 180°, então os que você digitar precisam somar menos que isso.",
+    "note.rightTriangle": "Um dos ângulos mede 90°, então este é um triângulo retângulo."
+  },
+  "how": {
+    "text": [
+      "Os lados são a, b e c, e cada ângulo A, B ou C fica oposto ao lado com a mesma letra. K é a área e s é a metade do perímetro.",
+      "Com três lados, a fórmula de Heron dá a área sem usar nenhum ângulo. Com dois lados e o ângulo C entre eles, a fórmula do seno é mais curta.",
+      "A lei dos cossenos relaciona três lados com um ângulo, por isso pode encontrar tanto um lado quanto um ângulo. A lei dos senos é usada quando se conhecem dois ângulos e um lado.",
+      "Os comprimentos não têm unidade aqui. Se os lados estiverem em metros, a área estará em metros quadrados."
+    ]
+  },
+  "example": {
+    "text": [
+      "Um canteiro triangular tem lados de {a}, {b} e {c}.",
+      "O semiperímetro é [[12]], então a área é a raiz quadrada de [[12]] × [[5]] × [[4]] × [[3]], que dá {area} unidades quadradas. Os ângulos são {alpha}°, {beta}° e {gamma}°."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Quais três medidas podem formar um triângulo?",
+      "a": "Cada lado deve ser menor que a soma dos outros dois. As medidas [[2]], [[3]] e [[4]] funcionam, enquanto [[2]], [[3]] e [[5]] ficam achatadas sobre uma única reta."
+    },
+    {
+      "q": "Como calcular a área sabendo a base e a altura?",
+      "a": "Multiplique a base pela altura e divida o resultado por dois. A altura é medida em ângulo reto com a base, e não ao longo de um lado inclinado."
+    },
+    {
+      "q": "Por que três ângulos não bastam para resolver um triângulo?",
+      "a": "Os ângulos definem a forma, mas não o tamanho. Um triângulo pequeno e um grande podem ter os mesmos três ângulos, então é preciso pelo menos um lado."
+    },
+    {
+      "q": "Para que serve o triângulo 3-4-5?",
+      "a": "Como [[9]] mais [[16]] é igual a [[25]], o ângulo oposto ao lado de [[5]] mede exatamente [[90]]°. Pedreiros medem 3, 4 e 5 unidades para conferir se um canto está no esquadro."
+    }
+  ]
+}

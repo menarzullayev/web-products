@@ -1,0 +1,83 @@
+{
+  "slug": "calculadora-de-fracoes",
+  "name": "Fração",
+  "tag": "Somar, dividir, simplificar, converter",
+  "search": [
+    "frações",
+    "número misto",
+    "numerador",
+    "denominador",
+    "simplificar fração",
+    "somar frações",
+    "frações equivalentes"
+  ],
+  "title": "Calculadora de frações: somar, subtrair, multiplicar, dividir",
+  "description": "Some, subtraia, multiplique ou divida duas frações, simplifique uma fração ou transforme um número decimal em fração. Todos os passos são mostrados.",
+  "h1": "Calculadora de frações",
+  "lede": "Calcule com duas frações, simplifique uma ou escreva um número decimal como fração. As respostas saem na forma irredutível.",
+  "labels": {
+    "mode.calc": "Duas frações",
+    "mode.simplify": "Simplificar",
+    "mode.decimal": "De decimal",
+    "field.n1": "Primeiro numerador",
+    "field.d1": "Primeiro denominador",
+    "field.op": "Operação",
+    "field.n2": "Segundo numerador",
+    "field.d2": "Segundo denominador",
+    "field.n": "Numerador",
+    "field.d": "Denominador",
+    "field.value": "Número decimal",
+    "opt.op.add": "Somar (+)",
+    "opt.op.sub": "Subtrair (−)",
+    "opt.op.mul": "Multiplicar (×)",
+    "opt.op.div": "Dividir (÷)",
+    "out.mixed": "Número misto",
+    "out.decimal": "Valor decimal",
+    "cap.add": "{n1}/{d1} + {n2}/{d2} = {result}",
+    "cap.sub": "{n1}/{d1} − {n2}/{d2} = {result}",
+    "cap.mul": "{n1}/{d1} × {n2}/{d2} = {result}",
+    "cap.div": "{n1}/{d1} ÷ {n2}/{d2} = {result}",
+    "cap.simplify": "A forma irredutível de {n}/{d} é {result}",
+    "cap.decimal": "{value} escrito como fração é {result}",
+    "step.common": "Reescreva as duas frações com o mínimo múltiplo comum dos denominadores.",
+    "step.add": "Some os numeradores e mantenha o denominador.",
+    "step.sub": "Subtraia o segundo numerador do primeiro e mantenha o denominador.",
+    "step.flip": "Para dividir por uma fração, multiplique pelo inverso dela.",
+    "step.mul": "Multiplique numerador por numerador e denominador por denominador.",
+    "step.places": "Escreva os algarismos sobre uma potência de dez, com um zero para cada casa decimal.",
+    "step.gcd": "Divida o numerador e o denominador pelo máximo divisor comum, {gcd}.",
+    "step.lowest": "O numerador e o denominador não têm divisor comum maior que 1, então só se ajustam o sinal e um denominador igual a 1.",
+    "err.places": "Use no máximo 15 casas decimais."
+  },
+  "how": {
+    "text": [
+      "Aqui, a e c são numeradores, e b e d são denominadores. Para somar ou subtrair, as duas frações precisam de partes iguais, por isso cada uma é reescrita com L, o mínimo múltiplo comum de b e d.",
+      "A multiplicação não exige denominador comum. A divisão inverte a segunda fração e depois multiplica, e é por isso que a segunda fração não pode ser zero.",
+      "A última fórmula simplifica a resposta: p e q são o numerador e o denominador antes da simplificação, e g é o maior número inteiro que divide os dois."
+    ]
+  },
+  "example": {
+    "text": [
+      "Uma receita usa {n1}/{d1} de xícara de leite na massa e {n2}/{d2} de xícara no recheio. Quanto leite é no total?",
+      "As duas quantidades são reescritas em doze avos e somadas. O total em xícaras é {result}, ou {mixed}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Por que não posso somar os denominadores?",
+      "a": "O denominador indica o tamanho das partes. Um meio mais um meio são dois meios, ou seja, um inteiro. Somar os denominadores daria dois quartos, que é só a metade."
+    },
+    {
+      "q": "O que é um número misto?",
+      "a": "É um número inteiro escrito ao lado de uma fração menor que 1. Por exemplo, 7/4 é a mesma quantidade que 1 3/4."
+    },
+    {
+      "q": "Como transformar uma dízima periódica em fração?",
+      "a": "Subtraia duas cópias deslocadas do número. Se x repete o algarismo 3 infinitamente, então 10x menos x é 3, logo x é 3/9, ou 1/3. Um decimal digitado termina em algum ponto, por isso esta página considera que ele acaba ali."
+    },
+    {
+      "q": "Onde fica o sinal de menos em uma fração negativa?",
+      "a": "Ele pode ficar antes da fração, no numerador ou no denominador, e o valor é o mesmo. Esta calculadora sempre o coloca no numerador."
+    }
+  ]
+}

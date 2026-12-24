@@ -1,0 +1,86 @@
+{
+  "source": {
+    "name": "CDC: Adult BMI Categories",
+    "url": "https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "height": "175",
+        "weight": "70",
+        "age": "30"
+      },
+      "expect": {
+        "bmi": "22.86",
+        "category": "normal"
+      }
+    },
+    {
+      "raw": {
+        "height": "160",
+        "weight": "45",
+        "age": "25"
+      },
+      "expect": {
+        "bmi": "17.58",
+        "category": "underweight"
+      }
+    },
+    {
+      "raw": {
+        "height": "170",
+        "weight": "85",
+        "age": "40"
+      },
+      "expect": {
+        "bmi": "29.41",
+        "category": "overweight"
+      }
+    },
+    {
+      "raw": {
+        "height": "180",
+        "weight": "100",
+        "age": "50"
+      },
+      "expect": {
+        "bmi": "30.86",
+        "category": "obesity1"
+      }
+    },
+    {
+      "raw": {
+        "height": "165",
+        "weight": "100",
+        "age": "35"
+      },
+      "expect": {
+        "bmi": "36.73",
+        "category": "obesity2"
+      }
+    },
+    {
+      "raw": {
+        "height": "160",
+        "weight": "110",
+        "age": "60"
+      },
+      "expect": {
+        "bmi": "42.97",
+        "category": "obesity3"
+      }
+    },
+    {
+      "raw": {
+        "height": "200",
+        "weight": "74",
+        "age": "20"
+      },
+      "expect": {
+        "bmi": "18.50",
+        "category": "normal"
+      }
+    }
+  ]
+}

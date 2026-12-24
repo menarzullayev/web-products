@@ -1,0 +1,62 @@
+{
+  "source": {
+    "name": "Natural Resources Canada: Fuel Consumption Guide 2011, pages 11-12 (estimated annual fuel use and cost)",
+    "url": "https://oee.nrcan.gc.ca/transportation/tools/fuelratings/fuel-consumption-guide-2011.pdf",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "trip": "oneWay",
+        "distance": "300",
+        "consumption": "7.5",
+        "price": "1.2",
+        "people": "1"
+      },
+      "expect": {
+        "cost": "27",
+        "fuel": "22.5"
+      }
+    },
+    {
+      "raw": {
+        "trip": "return",
+        "distance": "150",
+        "consumption": "6",
+        "price": "1.5",
+        "people": "3"
+      },
+      "expect": {
+        "cost": "27",
+        "fuel": "18",
+        "perPerson": "9"
+      }
+    },
+    {
+      "raw": {
+        "trip": "oneWay",
+        "distance": "20000",
+        "consumption": "7",
+        "price": "1.05",
+        "people": "1"
+      },
+      "expect": {
+        "cost": "1470",
+        "fuel": "1400"
+      }
+    },
+    {
+      "raw": {
+        "trip": "oneWay",
+        "distance": "0",
+        "consumption": "7.5",
+        "price": "1.2",
+        "people": "1"
+      },
+      "expect": {
+        "cost": "0",
+        "fuel": "0"
+      }
+    }
+  ]
+}

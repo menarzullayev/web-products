@@ -1,0 +1,72 @@
+{
+  "slug": "calculadora-de-potencias-y-raices",
+  "name": "Exponentes",
+  "tag": "Potencias, raíces y logaritmos",
+  "search": [
+    "potencias",
+    "elevado a",
+    "exponentes",
+    "potenciación",
+    "al cuadrado",
+    "al cubo",
+    "índices"
+  ],
+  "title": "Calculadora de exponentes: potencias, raíces y logaritmos",
+  "description": "Elevar un número a cualquier potencia, calcular una raíz cuadrada, cúbica o de mayor índice, o un logaritmo en cualquier base. Admite negativos y decimales.",
+  "h1": "Calculadora de potencias, raíces y logaritmos",
+  "lede": "Tres preguntas relacionadas en un solo lugar: cuánto vale una potencia, qué número se elevó y cuál era el exponente.",
+  "labels": {
+    "mode.power": "Potencia",
+    "mode.root": "Raíz",
+    "mode.log": "Logaritmo",
+    "field.base": "Base",
+    "field.exp": "Exponente",
+    "field.x": "Número",
+    "field.degree": "Índice de la raíz",
+    "field.arg": "Número",
+    "field.logBase": "Base del logaritmo",
+    "out.ln": "Logaritmo natural",
+    "out.log10": "Logaritmo en base 10",
+    "cap.power": "{base} elevado a {exp} es {result}",
+    "cap.root": "La raíz de índice {degree} de {x} es {result}",
+    "cap.log": "El logaritmo de {arg} en base {logBase} es {result}",
+    "step.power": "Usar la base como factor tantas veces como indica el exponente.",
+    "step.negative": "Un exponente negativo significa 1 dividido entre la potencia positiva.",
+    "step.fractional": "Una potencia con exponente decimal se calcula mediante logaritmos.",
+    "step.root": "Una raíz es una potencia cuyo exponente es 1 dividido entre el índice.",
+    "step.oddRoot": "La raíz de índice impar de un número negativo es la raíz de su valor absoluto con signo menos.",
+    "step.log": "Dividir el logaritmo natural del número entre el de la base.",
+    "err.baseOne": "La base no puede ser 1: toda potencia de 1 es 1."
+  },
+  "how": {
+    "text": [
+      "En una potencia, b es la base y n es el exponente. Si n es entero, la base se multiplica por sí misma, y un exponente negativo da el inverso.",
+      "La raíz de índice n de x es el número que, elevado a la potencia n, da x.",
+      "Un logaritmo pregunta por el exponente: ¿a qué potencia hay que elevar b para obtener x? Se puede calcular con logaritmos naturales, escritos ln."
+    ]
+  },
+  "example": {
+    "text": [
+      "Una hoja de papel se dobla por la mitad varias veces (dobleces: {exp}). Cada doblez duplica el número de capas.",
+      "Al elevar {base} a la potencia {exp} se obtiene el número de capas del papel doblado: {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Por qué cualquier número elevado a 0 es igual a 1?",
+      "a": "Cada vez que el exponente baja un paso, se divide entre la base. Al pasar de la primera potencia a la potencia 0, la base se divide entre sí misma, lo que da 1. El caso de 0 elevado a 0 se deja aquí sin definir."
+    },
+    {
+      "q": "¿Se puede calcular la raíz de un número negativo?",
+      "a": "Si el índice es impar, sí: la raíz cúbica de −8 es −2. Una raíz de índice par no tiene valor real, porque una potencia par nunca es negativa."
+    },
+    {
+      "q": "¿Qué significa un exponente fraccionario?",
+      "a": "El denominador es una raíz y el numerador es una potencia. Así, 8 elevado a 2/3 es la raíz cúbica de 8 al cuadrado, que es 4."
+    },
+    {
+      "q": "¿Qué diferencia hay entre ln y log?",
+      "a": "El logaritmo natural ln usa la base e, aproximadamente [[2.71828]]. En las calculadoras, log sin base suele indicar base 10."
+    }
+  ]
+}

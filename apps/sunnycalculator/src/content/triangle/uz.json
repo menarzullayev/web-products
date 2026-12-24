@@ -1,0 +1,88 @@
+{
+  "slug": "uchburchak-kalkulyatori",
+  "name": "Uchburchak",
+  "tag": "Yuza, tomonlar va burchaklar",
+  "search": [
+    "gipotenuza",
+    "pifagor teoremasi",
+    "katet",
+    "tomonlar",
+    "burchaklar",
+    "toʻgʻri burchakli uchburchak"
+  ],
+  "title": "Uchburchak kalkulyatori: yuza, tomonlar va burchaklar",
+  "description": "Uchburchakni uch tomon, ikki tomon va burchak, ikki burchak va tomon yoki ikki katet boʻyicha yeching: yuza, tomonlar, burchaklar va perimetr.",
+  "h1": "Uchburchak kalkulyatori",
+  "lede": "Uchburchak haqida nima maʼlumligini tanlang. Qolgan tomon va burchaklar shundan topiladi.",
+  "labels": {
+    "mode.sss": "3 tomon",
+    "mode.sas": "2 tomon + burchak",
+    "mode.asa": "2 burchak + tomon",
+    "mode.right": "Toʻgʻri burchakli",
+    "field.a": "a tomon",
+    "field.b": "b tomon",
+    "field.c": "c tomon",
+    "field.angleC": "C burchak (a va b orasida)",
+    "field.angleA": "A burchak (c ning bir uchida)",
+    "field.angleB": "B burchak (c ning narigi uchida)",
+    "field.legA": "a katet",
+    "field.legB": "b katet",
+    "out.area": "Yuza",
+    "out.sideA": "a tomon",
+    "out.sideB": "b tomon",
+    "out.sideC": "c tomon",
+    "out.alpha": "A burchak (gradus)",
+    "out.beta": "B burchak (gradus)",
+    "out.gamma": "C burchak (gradus)",
+    "out.perimeter": "Perimetr",
+    "cap.area": "Uchburchak yuzasi {area} kvadrat birlik, perimetri: {perimeter}",
+    "step.semi": "Uch tomonni qoʻshib, yigʻindini ikkiga boʻling: bu yarim perimetr.",
+    "step.heron": "Yarim perimetr va tomonlarni Geron formulasiga qoʻying.",
+    "step.cosA": "A burchakni kosinuslar teoremasi yordamida toping.",
+    "step.cosB": "B burchak uchun yana kosinuslar teoremasini qoʻllang.",
+    "step.rest": "Uchburchak burchaklarining yigʻindisi 180°, shundan uchinchi burchak topiladi.",
+    "step.thirdSide": "Maʼlum burchak qarshisidagi tomon kosinuslar teoremasidan topiladi.",
+    "step.sasArea": "Ikki tomon va ular orasidagi burchak sinusi koʻpaytmasining yarmini oling.",
+    "step.sineA": "a tomon sinuslar teoremasidan topiladi.",
+    "step.sineB": "b tomon ham sinuslar teoremasidan topiladi.",
+    "step.hypotenuse": "Gipotenuzani Pifagor teoremasi boʻyicha toping.",
+    "step.legs": "Katetlar asos va balandlik boʻladi, shuning uchun yuza ular koʻpaytmasining yarmiga teng.",
+    "step.tanA": "A burchak qarshisidagi katetning yonidagi katetga nisbatining arktangensiga teng.",
+    "step.acute": "Toʻgʻri burchakli uchburchakning ikki oʻtkir burchagi yigʻindisi 90°.",
+    "err.triangle": "Bu tomonlardan uchburchak yasab boʻlmaydi: eng uzun tomon qolgan ikkitasining yigʻindisidan qisqa boʻlishi kerak.",
+    "err.angles": "Burchaklar 0 dan katta boʻlishi kerak. Uchburchak burchaklari yigʻindisi aniq 180°, shuning uchun kiritilgan burchaklar yigʻindisi 180° dan kichik boʻlsin.",
+    "note.rightTriangle": "Burchaklardan biri 90°, demak bu toʻgʻri burchakli uchburchak."
+  },
+  "how": {
+    "text": [
+      "a, b va c uchburchak tomonlari, A, B va C burchaklarning har biri oʻzi bilan bir xil harfli tomon qarshisida yotadi. K yuza, s esa yarim perimetr.",
+      "Uch tomon maʼlum boʻlsa, Geron formulasi yuzani burchaklarsiz beradi. Ikki tomon va ular orasidagi C burchak maʼlum boʻlsa, sinusli formula qisqaroq.",
+      "Kosinuslar teoremasi uch tomonni bitta burchak bilan bogʻlaydi, shuning uchun u bilan tomonni ham, burchakni ham topish mumkin. Sinuslar teoremasi ikki burchak va bir tomon maʼlum boʻlganda ishlatiladi.",
+      "Bu yerda uzunliklarga birlik qoʻyilmagan. Tomonlar metrda boʻlsa, yuza kvadrat metrda chiqadi."
+    ]
+  },
+  "example": {
+    "text": [
+      "Uchburchak shaklidagi gulzorning tomonlari: {a}, {b} va {c}.",
+      "Yarim perimetr [[12]] ga teng, demak yuza [[12]] × [[5]] × [[4]] × [[3]] koʻpaytmaning kvadrat ildizi, yaʼni {area} kvadrat birlik. Burchaklar: {alpha}°, {beta}° va {gamma}°."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Qanday uch uzunlikdan uchburchak hosil boʻladi?",
+      "a": "Har bir tomon qolgan ikkitasining yigʻindisidan qisqa boʻlishi kerak. [[2]], [[3]] va [[4]] uzunliklar mos keladi, [[2]], [[3]] va [[5]] esa faqat bitta toʻgʻri chiziqda yotadi."
+    },
+    {
+      "q": "Asos va balandlik maʼlum boʻlsa, yuza qanday topiladi?",
+      "a": "Asosni balandlikka koʻpaytirib, natijani ikkiga boʻling. Balandlik qiya tomon boʻylab emas, asosga tik ravishda oʻlchanadi."
+    },
+    {
+      "q": "Nega uchburchakni yechish uchun uchta burchak yetarli emas?",
+      "a": "Burchaklar shaklni belgilaydi, oʻlchamni emas. Kichik va katta uchburchakning uchala burchagi bir xil boʻlishi mumkin, shuning uchun kamida bitta tomon kerak."
+    },
+    {
+      "q": "3-4-5 uchburchakning foydasi nimada?",
+      "a": "[[9]] bilan [[16]] yigʻindisi [[25]] ga teng boʻlgani uchun [[5]] ga teng tomon qarshisidagi burchak roppa-rosa [[90]]° boʻladi. Quruvchilar burchak toʻgʻriligini tekshirish uchun 3, 4 va 5 birlik oʻlchaydi."
+    }
+  ]
+}

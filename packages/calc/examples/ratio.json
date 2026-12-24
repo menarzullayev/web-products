@@ -1,0 +1,54 @@
+{
+  "source": {
+    "name": "OpenStax: Prealgebra 2e, 6.5 Solve Proportions and their Applications",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "solve",
+        "a": "3",
+        "b": "4",
+        "c": "15"
+      },
+      "expect": {
+        "x": "20"
+      }
+    },
+    {
+      "raw": {
+        "mode": "simplify",
+        "a": "1.5",
+        "b": "2.5"
+      },
+      "expect": {
+        "result": "3 : 5",
+        "quotient": "0.6"
+      }
+    },
+    {
+      "raw": {
+        "mode": "split",
+        "a": "3",
+        "b": "4",
+        "amount": "350"
+      },
+      "expect": {
+        "first": "150",
+        "second": "200"
+      }
+    },
+    {
+      "raw": {
+        "mode": "solve",
+        "a": "7",
+        "b": "0",
+        "c": "5"
+      },
+      "expect": {
+        "x": "0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "calculadora-de-gorjeta",
+  "name": "Gorjeta",
+  "tag": "Calcular a gorjeta e dividir a conta",
+  "search": [
+    "conta do restaurante",
+    "dividir a conta",
+    "taxa de serviço",
+    "10%",
+    "rachar a conta",
+    "quanto deixar"
+  ],
+  "title": "Calculadora de gorjeta: dividir a conta por pessoa",
+  "description": "Some a gorjeta à conta do restaurante ou do serviço e divida entre quantas pessoas quiser, com a opção de arredondar cada parte para cima.",
+  "h1": "Calculadora de gorjeta",
+  "lede": "Informe o valor da conta, escolha a gorjeta e veja quanto cada pessoa da mesa precisa pagar.",
+  "labels": {
+    "field.bill": "Valor da conta",
+    "field.tip": "Gorjeta",
+    "field.people": "Pessoas",
+    "field.round": "Arredondamento",
+    "opt.round.none": "Sem arredondar",
+    "opt.round.up": "Arredondar cada parte para cima",
+    "out.each": "Total por pessoa",
+    "out.tipEach": "Gorjeta por pessoa",
+    "out.totalTip": "Gorjeta total",
+    "out.total": "Conta com gorjeta",
+    "cap.each": "Conta: {bill}; gorjeta: {tip}; pessoas: {people}; cada uma paga {each}",
+    "step.share": "Some a gorjeta à conta e divida pelo número de pessoas.",
+    "step.up": "Arredonde a parte para cima até um valor inteiro.",
+    "step.total": "Multiplique a parte pelo número de pessoas.",
+    "step.totalTip": "Tudo o que passa do valor da conta é gorjeta.",
+    "note.rounded": "O arredondamento para cima aumentou a gorjeta, que agora é maior que a porcentagem informada."
+  },
+  "how": {
+    "text": [
+      "B é o valor da conta, t é a porcentagem da gorjeta, n é o número de pessoas e A é a parte de cada uma.",
+      "Com o arredondamento ativado, cada parte sobe até a próxima unidade inteira de dinheiro. Uma parte que já é inteira fica como está.",
+      "T é a gorjeta que de fato fica depois do arredondamento: o total pago pelo grupo menos a conta. As partes são iguais, então divida separadamente os pedidos de valores diferentes."
+    ]
+  },
+  "example": {
+    "text": [
+      "Um jantar fica em {bill}, a gorjeta é de {tip} e o número de pessoas que dividem a conta é {people}.",
+      "A gorjeta total é de {totalTip}, o total é de {total} e cada pessoa paga {each}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Quanto devo dar de gorjeta?",
+      "a": "Os costumes variam muito entre países e entre tipos de serviço. Em alguns lugares a gorjeta é esperada; em outros, é opcional ou incomum. Na dúvida, pergunte no local."
+    },
+    {
+      "q": "A gorjeta já está incluída na conta?",
+      "a": "Às vezes. Procure uma linha como taxa de serviço ou gorjeta. Se ela estiver lá, talvez você não precise acrescentar nada, ou apenas um pequeno valor extra."
+    },
+    {
+      "q": "A gorjeta deve ser calculada antes ou depois dos impostos?",
+      "a": "Usam-se as duas formas. Para calcular sobre o valor sem impostos, informe esse valor como a conta e depois some os impostos ao total por conta própria."
+    },
+    {
+      "q": "Como estimar uma gorjeta de [[15]]% de cabeça?",
+      "a": "Calcule [[10]]% movendo a vírgula decimal uma casa para a esquerda e depois some mais a metade disso. Em [[50]], são [[5]] mais [[2.5]], uma gorjeta de [[7.5]]."
+    }
+  ]
+}

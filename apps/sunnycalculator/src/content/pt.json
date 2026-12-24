@@ -1,0 +1,159 @@
+{
+  "home": {
+    "title": "SunnyCalculator: 31 calculadoras online grátis",
+    "description": "Calculadoras grátis de matemática, dinheiro, saúde e dia a dia. A resposta aparece enquanto você digita, com a resolução. Sem conta: o que você digita não é enviado.",
+    "h1": "O que você quer calcular?",
+    "lede": "Trinta e uma calculadoras que respondem enquanto você digita e mostram como chegaram ao resultado. O que você digita fica no seu navegador."
+  },
+  "legal": {
+    "privacy": {
+      "slug": "privacidade",
+      "title": "Privacidade",
+      "description": "O que o {site} armazena no seu navegador, o que é medido e o que nunca é enviado.",
+      "h1": "Política de privacidade",
+      "sections": [
+        {
+          "h": "Quem administra este site",
+          "p": [
+            "O {site} é administrado por {owner}. Para qualquer dúvida sobre privacidade, escreva para {email}."
+          ]
+        },
+        {
+          "h": "O que você digita fica com você",
+          "p": [
+            "Todos os cálculos são feitos no seu navegador. Os números, datas, nomes e notas que você digita, assim como os resultados, nunca são enviados a nós nem a mais ninguém.",
+            "Configurações, favoritos, ordem dos cartões, histórico e últimos valores são armazenados apenas no seu navegador. Você pode excluí-los no painel de configurações ou limpando os dados do site no navegador. As calculadoras de saúde nunca são salvas."
+          ]
+        },
+        {
+          "h": "Links compartilhados",
+          "p": [
+            "Um link criado com “Compartilhar” contém os valores que você digitou. Eles são colocados depois do sinal #, uma parte do endereço que os navegadores não enviam a nenhum servidor. Qualquer pessoa que tenha o link pode lê-los."
+          ]
+        },
+        {
+          "h": "O que é medido",
+          "p": [
+            "O site pode usar o Google Analytics para contar visitas, países e quais calculadoras são usadas, e o Cloudflare Web Analytics para contar visitas e medir a velocidade das páginas sem cookies. Apenas os nomes da calculadora, do idioma, do tema e das configurações são enviados, nunca valores ou resultados.",
+            "Se algo falhar em uma página, o site também envia o tipo de erro e a família do navegador (como Chrome ou Safari), nunca o que você digitou.",
+            "No Espaço Econômico Europeu, no Reino Unido e na Suíça, o Google Analytics só é iniciado depois que você concorda."
+          ]
+        },
+        {
+          "h": "Publicidade",
+          "p": [
+            "O site é financiado por anúncios. As redes de publicidade podem usar cookies ou identificadores semelhantes. No Espaço Econômico Europeu, no Reino Unido e na Suíça, nenhum script de anúncios é carregado antes que você concorde.",
+            "Um sinal de Global Privacy Control do seu navegador é tratado como recusa da venda de dados e de anúncios personalizados."
+          ]
+        },
+        {
+          "h": "Hospedagem",
+          "p": [
+            "O site é distribuído pela Cloudflare, que processa dados técnicos, como o endereço IP, para entregar as páginas e protegê-las."
+          ]
+        },
+        {
+          "h": "Seus direitos",
+          "p": [
+            "Você pode mudar sua escolha a qualquer momento em “Opções de privacidade”, no rodapé de todas as páginas. Dependendo de onde você mora, também pode solicitar acesso aos seus dados, sua correção ou exclusão, e apresentar uma reclamação à autoridade de proteção de dados."
+          ]
+        },
+        {
+          "h": "Crianças",
+          "p": [
+            "O site não é direcionado a crianças, e não coletamos conscientemente dados sobre elas."
+          ]
+        },
+        {
+          "h": "Alterações",
+          "p": [
+            "Se esta política mudar, a nova versão será publicada nesta página."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "slug": "cookies",
+      "title": "Cookies",
+      "description": "Quais cookies e armazenamento do navegador o {site} usa e como recusá-los.",
+      "h1": "Cookies e armazenamento do navegador",
+      "sections": [
+        {
+          "h": "Armazenamento de que o site precisa",
+          "p": [
+            "O site mantém suas configurações, favoritos, ordem dos cartões, histórico, últimos valores e escolha de privacidade no armazenamento local do navegador. Eles não são cookies, não são enviados a nenhum servidor e não são usados para rastreamento."
+          ]
+        },
+        {
+          "h": "Cópia offline",
+          "p": [
+            "As páginas são mantidas no cache do navegador para que as calculadoras funcionem sem conexão."
+          ]
+        },
+        {
+          "h": "Estatísticas",
+          "p": [
+            "Se o Google Analytics for permitido, ele grava cookies cujos nomes começam com _ga. Eles duram até dois anos e permitem distinguir as visitas. O Cloudflare Web Analytics não usa cookies."
+          ]
+        },
+        {
+          "h": "Publicidade",
+          "p": [
+            "Se a publicidade for permitida, as redes de publicidade podem gravar seus próprios cookies. O uso deles é descrito na política de cada rede."
+          ]
+        },
+        {
+          "h": "Como recusar",
+          "p": [
+            "Escolha “Opções de privacidade” no rodapé de qualquer página. Recusar é tão fácil quanto aceitar, e todas as calculadoras continuam funcionando. Você também pode excluir os cookies e os dados do site no navegador."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "slug": "termos",
+      "title": "Termos",
+      "description": "As regras para usar o {site}: uso gratuito, apenas informação, sem garantia.",
+      "h1": "Termos de uso",
+      "sections": [
+        {
+          "h": "Uso do site",
+          "p": [
+            "O {site} é administrado por {owner}. As calculadoras são gratuitas e não exigem conta. Ao usar o site, você aceita estes termos."
+          ]
+        },
+        {
+          "h": "Apenas informação",
+          "p": [
+            "Os resultados são informativos. Testamos as fórmulas, mas não podemos prometer que todo resultado seja correto para a sua situação. Confira os números importantes antes de confiar neles.",
+            "As calculadoras financeiras não constituem aconselhamento financeiro, tributário ou jurídico. As calculadoras de saúde fornecem estimativas e não são orientação médica. Converse com um profissional antes de tomar uma decisão."
+          ]
+        },
+        {
+          "h": "Incorporação",
+          "p": [
+            "Você pode exibir uma calculadora no seu próprio site com o código da página da calculadora, desde que o link para o {site} permaneça visível."
+          ]
+        },
+        {
+          "h": "O que não é permitido",
+          "p": [
+            "Não copie o site como um todo, não perturbe o seu funcionamento nem o apresente como seu."
+          ]
+        },
+        {
+          "h": "Responsabilidade",
+          "p": [
+            "O site é fornecido no estado em que se encontra. Na medida permitida por lei, não nos responsabilizamos por perdas causadas pelo uso do site ou pela impossibilidade de usá-lo."
+          ]
+        },
+        {
+          "h": "Contato",
+          "p": [
+            "Dúvidas e avisos de erros: {email}."
+          ]
+        }
+      ]
+    }
+  }
+}

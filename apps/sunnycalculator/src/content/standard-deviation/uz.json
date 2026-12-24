@@ -1,0 +1,68 @@
+{
+  "slug": "standart-ogish-kalkulyatori",
+  "name": "Standart ogʻish",
+  "tag": "Tarqoqlik, dispersiya va oʻrtacha",
+  "search": [
+    "dispersiya",
+    "oʻrtacha kvadratik chetlanish",
+    "statistika",
+    "tarqoqlik",
+    "sigma",
+    "sd"
+  ],
+  "title": "Standart ogʻish kalkulyatori: tanlanma va bosh toʻplam",
+  "description": "Sonlar roʻyxati boʻyicha tanlanma yoki bosh toʻplamning standart ogʻishi, dispersiya, oʻrtacha, kvadratlar yigʻindisi va standart xatoni qadamlari bilan hisoblang.",
+  "h1": "Standart ogʻish kalkulyatori",
+  "lede": "Sonlarni probel, nuqtali vergul yoki yangi qator bilan ajratib kiriting va ular oʻrtacha qiymat atrofida qanchalik tarqoqligini koʻring.",
+  "labels": {
+    "mode.sample": "Tanlanma",
+    "mode.population": "Bosh toʻplam",
+    "field.values": "Qiymatlar",
+    "out.sd": "Standart ogʻish",
+    "out.variance": "Dispersiya",
+    "out.mean": "Oʻrtacha arifmetik",
+    "out.ss": "Kvadratlar yigʻindisi",
+    "out.count": "Qiymatlar soni",
+    "out.se": "Oʻrtachaning standart xatosi",
+    "cap.sample": "Tanlanmadagi qiymatlar soni: {count}, oʻrtacha: {mean}, standart ogʻish: {sd}",
+    "cap.population": "Bosh toʻplamdagi qiymatlar soni: {count}, oʻrtacha: {mean}, standart ogʻish: {sd}",
+    "step.mean": "Qiymatlarni qoʻshib, ularning soniga boʻling.",
+    "step.squares": "Har bir qiymatdan oʻrtachani ayiring, ayirmalarni kvadratga koʻtarib qoʻshing.",
+    "step.sample": "Tanlanma uchun qiymatlar sonidan bitta kam songa boʻling.",
+    "step.population": "Butun bosh toʻplam uchun qiymatlar soniga boʻling.",
+    "step.root": "Dispersiyaning kvadrat ildizi standart ogʻishdir.",
+    "step.se": "Standart xatoni topish uchun qiymatlar sonining kvadrat ildiziga boʻling."
+  },
+  "how": {
+    "text": [
+      "Har bir qiymat indeksli x bilan belgilanadi. Tanlanmaning oʻrtachasi x̄, qiymatlar soni n. Bosh toʻplam uchun oʻrtacha μ, hajmi N.",
+      "Tanlanmaning standart ogʻishi s hisoblanganda n − 1 ga boʻlinadi. Tanlanmaning oʻz oʻrtachasi uning qiymatlariga haqiqiy oʻrtachadan koʻra yaqinroq turadi, kichikroq boʻluvchi shuni tuzatadi.",
+      "Bosh toʻplam ogʻishi σ roʻyxatda sizni qiziqtirgan guruhning barcha aʼzolari boʻlganda qoʻllanadi.",
+      "Standart xato SE takroriy tanlanmalarda tanlanma oʻrtachasi qanchalik oʻzgarib turishini baholaydi."
+    ]
+  },
+  "example": {
+    "text": [
+      "Sakkizta oʻlchov natijasi: {values}. Ularning oʻrtachasi: {mean}.",
+      "Oʻrtachadan ogʻishlar kvadratlarining yigʻindisi {ss}. Uni qiymatlar sonidan bitta kam songa boʻlsak, dispersiya {variance} chiqadi, uning kvadrat ildizi esa {sd}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Tanlanmani tanlaymi yoki bosh toʻplamnimi?",
+      "a": "Roʻyxatda guruhning hammasi boʻlsagina bosh toʻplamni tanlang, masalan, bir sinfning oʻzini tavsiflamoqchi boʻlsangiz va barcha oʻquvchilarning baholari bor boʻlsa. Sonlar kattaroq guruhning bir qismi boʻlsa, tanlanmani tanlang."
+    },
+    {
+      "q": "Standart ogʻish nolga teng boʻlsa, bu nimani bildiradi?",
+      "a": "Barcha qiymatlar bir xil, shuning uchun hech biri oʻrtachadan farq qilmaydi."
+    },
+    {
+      "q": "Nega ayirmalar kvadratga koʻtariladi?",
+      "a": "Kvadratga koʻtarilmasa, oʻrtachadan yuqori va past ogʻishlar bir-birini yoʻqqa chiqarib, yigʻindi nolga teng boʻlardi. Bundan tashqari, kvadrat oʻrtachadan uzoqdagi qiymatlarga koʻproq vazn beradi."
+    },
+    {
+      "q": "Dispersiya va standart ogʻish nimasi bilan farq qiladi?",
+      "a": "Dispersiya ogʻishlar kvadratlarining oʻrtachasi boʻlib, birligi ham kvadratda. Standart ogʻish uning kvadrat ildizi, shuning uchun maʼlumotlar bilan bir xil birlikda oʻlchanadi."
+    }
+  ]
+}

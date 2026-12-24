@@ -1,0 +1,59 @@
+{
+  "source": {
+    "name": "Wikipedia: Exponentiation",
+    "url": "https://en.wikipedia.org/wiki/Exponentiation",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "power",
+        "base": "2",
+        "exp": "10"
+      },
+      "expect": {
+        "result": "1024"
+      }
+    },
+    {
+      "raw": {
+        "mode": "power",
+        "base": "2",
+        "exp": "-3"
+      },
+      "expect": {
+        "result": "0.125"
+      }
+    },
+    {
+      "raw": {
+        "mode": "root",
+        "x": "-27",
+        "degree": "3"
+      },
+      "expect": {
+        "result": "-3"
+      }
+    },
+    {
+      "raw": {
+        "mode": "log",
+        "arg": "500",
+        "logBase": "10"
+      },
+      "expect": {
+        "result": "2.69897"
+      }
+    },
+    {
+      "raw": {
+        "mode": "log",
+        "arg": "8",
+        "logBase": "2"
+      },
+      "expect": {
+        "result": "3"
+      }
+    }
+  ]
+}

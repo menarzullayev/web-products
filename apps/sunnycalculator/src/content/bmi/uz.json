@@ -1,0 +1,74 @@
+{
+  "slug": "tana-vazni-indeksi-kalkulyatori",
+  "name": "BMI",
+  "tag": "Boʻy va vazndan tana vazni indeksi",
+  "search": [
+    "tana massasi indeksi",
+    "vazn hisoblash",
+    "ortiqcha vazn",
+    "ideal vazn",
+    "semizlik",
+    "boʻy va vazn",
+    "imt"
+  ],
+  "title": "BMI kalkulyatori: kattalar uchun tana vazni indeksi",
+  "description": "Boʻy va vazndan tana vazni indeksini metrik yoki imperial birliklarda hisoblang. JSSTning kattalar toifasi va unga mos vazn oraligʻi koʻrsatiladi.",
+  "h1": "BMI kalkulyatori",
+  "lede": "Boʻy, vazn va yoshni kiriting: tana vazni indeksini, kattalar uchun esa JSST tasnifidagi oʻrnini koʻrasiz.",
+  "labels": {
+    "field.height": "Boʻy",
+    "field.weight": "Vazn",
+    "field.age": "Yosh",
+    "out.bmi": "BMI",
+    "out.category": "JSST toifasi (kattalar)",
+    "out.rangeLow": "BMI 18,5 boʻlgandagi vazn",
+    "out.rangeHigh": "BMI 25 boʻlgandagi vazn",
+    "txt.underweight": "Vazn yetishmasligi",
+    "txt.normal": "Meʼyor",
+    "txt.overweight": "Ortiqcha vazn",
+    "txt.obesity1": "I darajali semizlik",
+    "txt.obesity2": "II darajali semizlik",
+    "txt.obesity3": "III darajali semizlik",
+    "band.underweight": "Vazn yetishmasligi",
+    "band.normal": "Meʼyor",
+    "band.overweight": "Ortiqcha vazn",
+    "band.obesity1": "I darajali semizlik",
+    "band.obesity2": "II darajali semizlik",
+    "band.obesity3": "III darajali semizlik",
+    "cap.bmi": "Boʻy {height}, vazn {weight}: BMI {bmi}",
+    "step.bmi": "Kilogrammdagi vaznni metrdagi boʻyning kvadratiga boʻling.",
+    "note.under20": "Kattalar toifalari 20 yoshdan boshlanadi, shuning uchun faqat son koʻrsatiladi. Bola yoki oʻsmirda bu BMI nimani anglatishini shifokordan soʻrang: bu yosh va jinsga bogʻliq.",
+    "note.scale": "Kattalar uchun JSST toifalari. BMI oʻz holicha tana yogʻini ham, salomatlikni ham oʻlchamaydi."
+  },
+  "how": {
+    "text": [
+      "Tana vazni indeksi B kilogrammdagi w vaznni metrdagi h boʻyning kvadratiga boʻlib topiladi. Imperial birliklarda kiritilgan qiymatlar avval shu birliklarga oʻgiriladi.",
+      "Kattalar uchun Jahon sogʻliqni saqlash tashkiloti uni shunday talqin qiladi: [[18.5]] dan past boʻlsa vazn yetishmasligi, [[18.5]] dan 25 gacha meʼyor, 25 dan 30 gacha ortiqcha vazn, 30 va undan yuqori boʻlsa semizlik. Semizlikning 30, 35 va 40 dan boshlanadigan uch darajasi bor. Toifa yaxlitlanmagan qiymat boʻyicha tanlanadi.",
+      "Koʻrsatilgan vazn oraligʻi kiritilgan boʻyda BMI [[18.5]] bilan 25 orasida boʻladigan vazndir."
+    ]
+  },
+  "example": {
+    "text": [
+      "Boʻy {height}, vazn {weight} deb olaylik.",
+      "Vaznni boʻy kvadratiga boʻlsak, BMI {bmi} chiqadi, toifa: {category}. Shu boʻyda [[18.5]] dan 25 gacha BMI {rangeLow} va {rangeHigh} orasidagi vaznga toʻgʻri keladi."
+    ]
+  },
+  "faq": [
+    {
+      "q": "BMI tanadagi yogʻni oʻlchaydimi?",
+      "a": "Yoʻq. U faqat boʻy va vazndan foydalanadi, shuning uchun mushakni yogʻdan ajrata olmaydi va yogʻ qayerda toʻplanganini koʻrsatmaydi. Mushakdor odamda tana yogʻi kam boʻlsa ham, BMI yuqori chiqishi mumkin."
+    },
+    {
+      "q": "Nega 20 yoshga toʻlmaganlar uchun toifa yoʻq?",
+      "a": "Oʻsish davrida tana mutanosibliklari oʻzgaradi. Tibbiyot xizmatlari bola yoki oʻsmirning BMI qiymatini kattalarning qatʼiy chegaralari bilan emas, shu yosh va jinsga mos oʻsish grafiklari bilan solishtiradi."
+    },
+    {
+      "q": "Chegaralar barcha aholi guruhlari uchun bir xilmi?",
+      "a": "Bu yerdagi raqamlar JSSTning kattalar uchun umumiy chegaralari. Bir xil BMI da sogʻliq uchun xavf turli aholi guruhlarida har xil boʻladi va ayrim davlatlar pastroq chegaralarni qoʻllaydi, masalan kelib chiqishi osiyolik odamlar uchun."
+    },
+    {
+      "q": "Homiladorlik paytida BMI foydalimi?",
+      "a": "Homiladorlikda vazn ortishi tufayli hozirgi BMI ni talqin qilish qiyin. Shifokorlar odatda homiladorlikdan oldingi yoki birinchi koʻrikdagi vaznga tayanadi."
+    }
+  ]
+}

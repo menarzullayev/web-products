@@ -1,0 +1,66 @@
+{
+  "slug": "calculadora-de-propinas",
+  "name": "Propina",
+  "tag": "Propina y cuenta dividida",
+  "search": [
+    "propinas",
+    "cuenta del restaurante",
+    "dividir la cuenta",
+    "cargo por servicio",
+    "cuánto dejar",
+    "pagar entre amigos"
+  ],
+  "title": "Calculadora de propinas: dividir la cuenta por persona",
+  "description": "Añadir la propina a la cuenta de un restaurante o servicio y dividirla entre cualquier número de personas, con opción de redondear cada parte.",
+  "h1": "Calculadora de propinas",
+  "lede": "Con el importe de la cuenta y la propina elegida se ve cuánto debe pagar cada persona de la mesa.",
+  "labels": {
+    "field.bill": "Cuenta",
+    "field.tip": "Propina",
+    "field.people": "Personas",
+    "field.round": "Redondeo",
+    "opt.round.none": "Sin redondeo",
+    "opt.round.up": "Redondear cada parte hacia arriba",
+    "out.each": "Total por persona",
+    "out.tipEach": "Propina por persona",
+    "out.totalTip": "Propina total",
+    "out.total": "Cuenta con propina",
+    "cap.each": "{bill} con un {tip} de propina, entre {people}: {each} por persona",
+    "step.share": "Sumar la propina a la cuenta y dividir entre el número de personas.",
+    "step.up": "Redondear la parte hacia arriba a una cantidad entera.",
+    "step.total": "Multiplicar la parte por el número de personas.",
+    "step.totalTip": "Todo lo que supera la cuenta es propina.",
+    "note.rounded": "El redondeo ha aumentado la propina, que ahora es mayor que el porcentaje introducido."
+  },
+  "how": {
+    "text": [
+      "B es la cuenta, t es el porcentaje de propina, n es el número de personas y A es la parte de cada una.",
+      "Con el redondeo activado, cada parte sube hasta la siguiente unidad entera de la moneda. Una parte que ya es entera se queda igual.",
+      "T es la propina que se deja realmente tras el redondeo: lo que paga el grupo en total menos la cuenta. Las partes son iguales, así que si los pedidos son desiguales conviene dividirlos por separado."
+    ]
+  },
+  "example": {
+    "text": [
+      "Una cena cuesta {bill}, la propina es del {tip} y la cuenta se divide entre {people}.",
+      "La propina total es de {totalTip}, el total es {total} y cada persona paga {each}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Cuánto se deja de propina?",
+      "a": "Las costumbres varían mucho según el país y el tipo de servicio. En algunos lugares se espera propina; en otros es opcional o poco habitual. En caso de duda, conviene preguntar allí mismo."
+    },
+    {
+      "q": "¿La propina ya está incluida en la cuenta?",
+      "a": "A veces. Hay que buscar una línea como «servicio» o «propina». Si aparece, puede que no haga falta añadir nada, o solo una pequeña cantidad."
+    },
+    {
+      "q": "¿La propina se calcula antes o después de impuestos?",
+      "a": "Se usan las dos formas. Para calcularla sobre el importe sin impuestos, se introduce esa cifra como cuenta y luego se suma el impuesto al total por separado."
+    },
+    {
+      "q": "¿Cómo calcular mentalmente un [[15]]% de propina?",
+      "a": "Se calcula el [[10]]% moviendo la coma decimal un lugar a la izquierda y se le suma la mitad de ese resultado. Sobre [[50]] son [[5]] más [[2.5]], una propina de [[7.5]]."
+    }
+  ]
+}

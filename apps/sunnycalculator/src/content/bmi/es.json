@@ -1,0 +1,74 @@
+{
+  "slug": "calculadora-de-imc",
+  "name": "IMC",
+  "tag": "Índice de masa corporal por altura y peso",
+  "search": [
+    "índice de masa corporal",
+    "peso ideal",
+    "sobrepeso",
+    "obesidad",
+    "mi peso es normal",
+    "bmi",
+    "peso y altura"
+  ],
+  "title": "Calculadora de IMC: índice de masa corporal en adultos",
+  "description": "Calcular el índice de masa corporal con altura y peso en unidades métricas o imperiales, con la categoría de la OMS y el rango de peso correspondiente.",
+  "h1": "Calculadora de IMC",
+  "lede": "Con la altura, el peso y la edad se obtiene el índice de masa corporal y, en adultos, su lugar en la clasificación de la OMS.",
+  "labels": {
+    "field.height": "Altura",
+    "field.weight": "Peso",
+    "field.age": "Edad (años)",
+    "out.bmi": "IMC",
+    "out.category": "Categoría OMS (adultos)",
+    "out.rangeLow": "Peso con IMC 18,5",
+    "out.rangeHigh": "Peso con IMC 25",
+    "txt.underweight": "Bajo peso",
+    "txt.normal": "Peso normal",
+    "txt.overweight": "Sobrepeso",
+    "txt.obesity1": "Obesidad de clase I",
+    "txt.obesity2": "Obesidad de clase II",
+    "txt.obesity3": "Obesidad de clase III",
+    "band.underweight": "Bajo peso",
+    "band.normal": "Peso normal",
+    "band.overweight": "Sobrepeso",
+    "band.obesity1": "Obesidad de clase I",
+    "band.obesity2": "Obesidad de clase II",
+    "band.obesity3": "Obesidad de clase III",
+    "cap.bmi": "Altura {height}, peso {weight}: IMC {bmi}",
+    "step.bmi": "Dividir el peso en kilogramos entre el cuadrado de la altura en metros.",
+    "note.under20": "Las categorías de adultos empiezan a los 20 años, así que solo se muestra la cifra. En niños y adolescentes, conviene preguntar a un médico qué significa este IMC: depende de la edad y el sexo.",
+    "note.scale": "Categorías de la OMS para adultos. El IMC no mide por sí solo la grasa corporal ni la salud."
+  },
+  "how": {
+    "text": [
+      "El índice de masa corporal B es el peso w en kilogramos dividido entre el cuadrado de la altura h en metros. Los datos en unidades imperiales se convierten antes a estas unidades.",
+      "En adultos, la Organización Mundial de la Salud lo interpreta así: menos de [[18.5]], bajo peso; desde [[18.5]] hasta menos de 25, peso normal; desde 25 hasta menos de 30, sobrepeso; y 30 o más, obesidad, en tres clases que empiezan en 30, 35 y 40. La categoría se elige con el valor sin redondear.",
+      "El rango de peso mostrado es el que da un IMC entre [[18.5]] y 25 con la altura introducida."
+    ]
+  },
+  "example": {
+    "text": [
+      "Se toma una altura de {height} y un peso de {weight}.",
+      "Al dividir el peso entre el cuadrado de la altura se obtiene un IMC de {bmi}, en la categoría: {category}. Con esta altura, un IMC de [[18.5]] a 25 corresponde a pesos de {rangeLow} a {rangeHigh}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿El IMC mide la grasa corporal?",
+      "a": "No. Solo usa la altura y el peso, así que no distingue el músculo de la grasa ni muestra dónde se acumula la grasa. Una persona musculosa puede tener un IMC alto con poca grasa corporal."
+    },
+    {
+      "q": "¿Por qué no hay categoría para menores de 20 años?",
+      "a": "Las proporciones del cuerpo cambian durante el crecimiento. Los servicios de salud comparan el IMC de un niño o adolescente con tablas de crecimiento para su edad y sexo en lugar de usar límites fijos de adultos."
+    },
+    {
+      "q": "¿Los límites son iguales para todas las poblaciones?",
+      "a": "Las cifras que se muestran son los límites generales de la OMS para adultos. El riesgo para la salud con un mismo IMC varía entre poblaciones, y algunos países usan límites más bajos, por ejemplo para personas de origen asiático."
+    },
+    {
+      "q": "¿Sirve el IMC durante el embarazo?",
+      "a": "El aumento de peso del embarazo dificulta la interpretación del IMC actual. Los profesionales sanitarios suelen partir del peso anterior al embarazo o del registrado en la primera visita prenatal."
+    }
+  ]
+}

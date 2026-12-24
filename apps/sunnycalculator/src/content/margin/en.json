@@ -1,0 +1,78 @@
+{
+  "slug": "margin-calculator",
+  "name": "Margin",
+  "tag": "Profit margin, markup, price",
+  "search": [
+    "markup",
+    "profit",
+    "selling price",
+    "gross margin",
+    "cost price"
+  ],
+  "title": "Margin Calculator: Profit Margin and Markup",
+  "description": "Calculate profit margin and markup from cost and price, or find the selling price that gives the margin or markup you want. Every step is shown.",
+  "h1": "Profit Margin Calculator",
+  "lede": "Check what a sale earns, or set a price from the margin or markup you need.",
+  "labels": {
+    "mode.margin": "Margin",
+    "mode.price": "Price from margin",
+    "mode.markup": "Price from markup",
+    "field.cost": "Cost",
+    "field.price": "Selling price",
+    "field.margin": "Wanted margin",
+    "field.markup": "Markup",
+    "out.margin": "Margin",
+    "out.price": "Selling price",
+    "out.profit": "Profit",
+    "out.markup": "Markup",
+    "cap.margin": "Cost {cost}, price {price}: the margin is {margin}",
+    "cap.price": "For a margin of {margin} on a cost of {cost}, charge {price}",
+    "cap.markup": "A markup of {markup} on {cost} gives a price of {price}",
+    "step.profit": "Subtract the cost from the price.",
+    "step.margin": "Divide the profit by the price and multiply by 100.",
+    "step.markup": "Divide the profit by the cost and multiply by 100.",
+    "step.fromMargin": "Divide the cost by the share of the price that is not profit.",
+    "step.fromMarkup": "Add the markup share to the cost.",
+    "err.marginMax": "The margin must be below 100%.",
+    "note.loss": "The price is below the cost, so this sale makes a loss.",
+    "note.noMarkup": "Markup is measured against the cost, so it is undefined when the cost is 0.",
+    "note.noMargin": "Margin is measured against the price, so it is undefined when the price is 0."
+  },
+  "how": {
+    "tex": [
+      "m = \\frac{P - C}{P} \\cdot 100\\%",
+      "k = \\frac{P - C}{C} \\cdot 100\\%",
+      "P = \\frac{C}{1 - m / 100}",
+      "P = C \\left(1 + \\frac{k}{100}\\right)"
+    ],
+    "text": [
+      "C is the cost, P is the selling price, m is the margin and k is the markup. The profit P − C is the same in both measures.",
+      "What differs is the base. Margin is the part of the selling price that is profit. Markup is the profit as a part of the cost. With a profit, markup is the larger of the two numbers.",
+      "To price from a margin, divide the cost by the share of the price that the cost takes. To price from a markup, add that percentage of the cost on top."
+    ]
+  },
+  "example": {
+    "text": [
+      "An item costs {cost} to buy and sells for {price}.",
+      "The profit is {profit}. That is a margin of {margin} and a markup of {markup}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "What is the difference between margin and markup?",
+      "a": "Both use the same profit. Margin divides it by the selling price, markup divides it by the cost. Buying at [[60]] and selling at [[100]] is a [[40]]% margin and a markup of about [[66.7]]%."
+    },
+    {
+      "q": "How do I convert markup to margin?",
+      "a": "Divide the markup by [[100]] plus the markup, then multiply by [[100]]. A [[50]]% markup is [[50]] divided by [[150]], a margin of about [[33.3]]%."
+    },
+    {
+      "q": "Why can a margin not reach [[100]]%?",
+      "a": "A margin of [[100]]% means the whole price is profit, which is only possible when the item costs nothing. With any cost above zero, the margin stays below [[100]]%."
+    },
+    {
+      "q": "Is this gross margin or net margin?",
+      "a": "It depends on what you count as cost. With only the purchase or production cost, it is a gross margin. Include rent, wages, fees and other expenses to get closer to a net margin."
+    }
+  ]
+}

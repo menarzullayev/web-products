@@ -1,0 +1,94 @@
+{
+  "slug": "yuza-kalkulyatori",
+  "name": "Yuza",
+  "tag": "Toʻgʻri toʻrtburchak, doira va boshqalar",
+  "search": [
+    "kvadrat metr",
+    "maydon hisoblash",
+    "xona maydoni",
+    "doira yuzi",
+    "yuzani hisoblash",
+    "kvadratura"
+  ],
+  "title": "Yuza kalkulyatori: toʻrtburchak, doira, uchburchak yuzasi",
+  "description": "Toʻgʻri toʻrtburchak, kvadrat, uchburchak, doira, ellips, trapetsiya, parallelogramm yoki sektor yuzasini formulasi bilan metrik yoki imperial birliklarda hisoblang.",
+  "h1": "Yuza kalkulyatori",
+  "lede": "Shaklni tanlang, oʻlchamlarini kiriting va yuzasini kvadrat metr yoki kvadrat futda oling.",
+  "labels": {
+    "field.shape": "Shakl",
+    "opt.shape.rectangle": "Toʻgʻri toʻrtburchak",
+    "opt.shape.square": "Kvadrat",
+    "opt.shape.triangle": "Uchburchak",
+    "opt.shape.circle": "Doira",
+    "opt.shape.ellipse": "Ellips",
+    "opt.shape.trapezoid": "Trapetsiya",
+    "opt.shape.parallelogram": "Parallelogramm",
+    "opt.shape.sector": "Doira sektori",
+    "field.length": "Boʻyi",
+    "field.width": "Eni",
+    "field.side": "Tomoni",
+    "field.base": "Asosi",
+    "field.baseA": "Birinchi asos",
+    "field.baseB": "Ikkinchi asos",
+    "field.height": "Balandligi",
+    "field.radius": "Radiusi",
+    "field.angle": "Markaziy burchak",
+    "field.axisA": "Katta yarim oʻq",
+    "field.axisB": "Kichik yarim oʻq",
+    "out.area": "Yuzasi",
+    "out.perimeter": "Perimetri",
+    "out.circumference": "Aylana uzunligi",
+    "out.arc": "Yoy uzunligi",
+    "cap.rectangle": "Oʻlchami {length} × {width} boʻlgan toʻgʻri toʻrtburchak yuzasi: {area}",
+    "cap.square": "Tomoni {side} boʻlgan kvadrat yuzasi: {area}",
+    "cap.triangle": "Asosi {base}, balandligi {height} boʻlgan uchburchak yuzasi: {area}",
+    "cap.circle": "Radiusi {radius} boʻlgan doira yuzasi: {area}",
+    "cap.ellipse": "Yarim oʻqlari {axisA} va {axisB} boʻlgan ellips yuzasi: {area}",
+    "cap.trapezoid": "Trapetsiya yuzasi: {area}",
+    "cap.parallelogram": "Asosi {base}, balandligi {height} boʻlgan parallelogramm yuzasi: {area}",
+    "cap.sector": "Burchagi {angle}, radiusi {radius} boʻlgan sektor yuzasi: {area}",
+    "step.rectangle": "Boʻyini eniga koʻpaytiring.",
+    "step.rectanglePerimeter": "Perimetr uchun boʻyi va eni yigʻindisini ikkiga koʻpaytiring.",
+    "step.square": "Tomonini oʻziga koʻpaytiring.",
+    "step.squarePerimeter": "Kvadratning toʻrtta tomoni teng.",
+    "step.triangle": "Asos va balandlik koʻpaytmasining yarmini oling.",
+    "step.circle": "π ni radius kvadratiga koʻpaytiring.",
+    "step.circumference": "Aylana uzunligi 2 × π × radiusga teng.",
+    "step.ellipse": "π ni ikkala yarim oʻqqa koʻpaytiring.",
+    "step.trapezoid": "Ikki asos yigʻindisining yarmini balandlikka koʻpaytiring.",
+    "step.parallelogram": "Asosni unga tushirilgan balandlikka koʻpaytiring.",
+    "step.sector": "Toʻliq doiradan burchakka mos ulushni oling.",
+    "step.arc": "Aylana uzunligining xuddi shu ulushi yoy uzunligidir."
+  },
+  "how": {
+    "text": [
+      "A yuza. Toʻgʻri toʻrtburchakning boʻyi l, eni w, kvadratning tomoni esa a.",
+      "Uchburchak va parallelogrammda b asos, h esa unga tik oʻlchanadigan balandlik. Trapetsiyaning asoslari, yaʼni parallel tomonlari a va c.",
+      "Doiraning radiusi r. Ellipsning yarim oʻqlari p va q eng uzun va eng qisqa kengligining yarmiga teng. Sektor markaziy burchagi θ gradus boʻlgan doira boʻlagidir."
+    ]
+  },
+  "example": {
+    "text": [
+      "Xonaning boʻyi {length}, eni {width}. Polga qancha qoplama kerak?",
+      "{length} ni {width} ga koʻpaytirsak, {area} chiqadi. Eshikni hisobga olmaganda, toʻrt devor boʻylab plintus uzunligi: {perimeter}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Bir kvadrat metrda necha kvadrat fut bor?",
+      "a": "Bir kvadrat metr taxminan [[10.764]] kvadrat futga teng. Bir fut roppa-rosa [[0.3048]] metr, yuza uchun koʻpaytuvchi esa shu sonning kvadratidan kelib chiqadi."
+    },
+    {
+      "q": "L shaklidagi xonani qanday oʻlchash kerak?",
+      "a": "Uni ikkita toʻgʻri toʻrtburchakka boʻling, har birining yuzasini hisoblab, natijalarni qoʻshing. Ikki qism bir-birining ustiga tushmasligini tekshiring."
+    },
+    {
+      "q": "Tomonlar ikki barobar oshsa, yuza ham ikki barobar oshadimi?",
+      "a": "Yoʻq, yuza toʻrt barobar kattalashadi, chunki ikkala oʻlcham ham oʻsadi. Doira radiusi uchun ham shunday."
+    },
+    {
+      "q": "Faqat doiraning diametri maʼlum. Nimani kiritish kerak?",
+      "a": "Diametrni ikkiga boʻlib, radius sifatida kiriting. Diametri [[1.2]] metr boʻlgan stolning radiusi [[0.6]] metr."
+    }
+  ]
+}

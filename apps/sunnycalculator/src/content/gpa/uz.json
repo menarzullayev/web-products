@@ -1,0 +1,84 @@
+{
+  "slug": "gpa-kalkulyatori",
+  "name": "GPA",
+  "tag": "Kreditlar boʻyicha oʻrtacha baho",
+  "search": [
+    "oʻrtacha ball",
+    "talaba bahosi",
+    "universitet",
+    "kredit soati",
+    "semestr",
+    "institut"
+  ],
+  "title": "GPA kalkulyatori: semestr va umumiy GPA",
+  "description": "Harfli baholar va kredit soatlaridan 4 ballik shkalada oʻrtacha bahoni hisoblang, oldingi semestrlarni qoʻshib umumiy GPA ni toping.",
+  "h1": "GPA kalkulyatori",
+  "lede": "Har bir fan uchun harfli baho va kreditlarni kiriting. Oldingi natijalar ixtiyoriy.",
+  "labels": {
+    "field.name": "Fan (ixtiyoriy)",
+    "field.grade": "Baho",
+    "field.credits": "Kredit",
+    "field.prevGpa": "Oldingi GPA",
+    "field.prevCredits": "Oldingi kreditlar",
+    "hint.prevGpa": "Faqat bitta semestr uchun ikkala maydonni boʻsh qoldiring.",
+    "opt.grade.aPlus": "A+ (4,0)",
+    "opt.grade.a": "A (4,0)",
+    "opt.grade.aMinus": "A− (3,7)",
+    "opt.grade.bPlus": "B+ (3,3)",
+    "opt.grade.b": "B (3,0)",
+    "opt.grade.bMinus": "B− (2,7)",
+    "opt.grade.cPlus": "C+ (2,3)",
+    "opt.grade.c": "C (2,0)",
+    "opt.grade.cMinus": "C− (1,7)",
+    "opt.grade.dPlus": "D+ (1,3)",
+    "opt.grade.d": "D (1,0)",
+    "opt.grade.dMinus": "D− (0,7)",
+    "opt.grade.f": "F (0)",
+    "out.gpa": "GPA",
+    "out.credits": "Jami kredit",
+    "out.points": "Baho ballari",
+    "out.cumulative": "Umumiy GPA",
+    "band.f": "F oraligʻi",
+    "band.d": "D oraligʻi",
+    "band.c": "C oraligʻi",
+    "band.b": "B oraligʻi",
+    "band.a": "A oraligʻi",
+    "step.points": "Har bir fanda harfli baho ballini kreditga koʻpaytirib, natijalarni qoʻshing.",
+    "step.gpa": "Baho ballarini jami kreditga boʻling.",
+    "step.cumulative": "Oldingi semestrlarning ballari va kreditlarini qoʻshib, yana boʻling.",
+    "err.both": "Oldingi GPA va oldingi kreditlarning ikkalasini ham toʻldiring yoki ikkalasini boʻsh qoldiring.",
+    "err.divzero": "Fanlarning jami krediti 0, shuning uchun oʻrtacha yoʻq.",
+    "note.scale": "4 ballik shkala boʻyicha. Oʻquv yurtlari chegaralarni oʻzi belgilaydi, shuning uchun oʻzingiznikining qoidalarini tekshiring."
+  },
+  "how": {
+    "text": [
+      "GPA katta fanlar koʻproq salmoqqa ega boʻlgan oʻrtacha qiymat. Har bir harfli bahoning p balli, har bir fanning esa c krediti bor. G roʻyxatdagi fanlar boʻyicha oʻrtacha.",
+      "Umumiy natija, yaʼni t indeksli G uchun avvalgi oʻrtacha oldingi kreditlarga koʻpaytirilib, yana ballga aylantiriladi. 0 indeksli G va c oldingi GPA va kreditlardir.",
+      "Bu sahifada A [[4]] ball, B [[3]], C [[2]], D [[1]], F esa nol ball, plyus yoki minus qiymatni taxminan uchdan birga oʻzgartiradi. Shkalalar oʻquv yurtlarida har xil: ayrimlarida A+ uchun [[4.3]] beriladi, shuning uchun oʻzingiznikining qoidalarini tekshiring."
+    ]
+  },
+  "example": {
+    "text": [
+      "Talaba uchta fan oʻqiydi: [[3]] kreditli fandan A, [[4]] kreditlisidan B+ va [[3]] kreditlisidan A− olgan.",
+      "Baho ballari yigʻindisi {points}, jami kredit {credits}, demak GPA {gpa}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "“Oʻtdi” yoki “oʻtmadi” bilan baholanadigan fanlar GPA ga kiradimi?",
+      "a": "Koʻp oʻquv yurtlarida oʻtilgan fan kredit beradi, lekin ball bermaydi va oʻrtachaga kirmaydi. Oʻtilmagan fan nol ball deb hisoblanishi mumkin. Oʻtgan fanni roʻyxatga qoʻshmang, oʻtilmaganlari uchun esa oʻquv yurtingiz qoidasini tekshiring."
+    },
+    {
+      "q": "Vaznli va vaznsiz GPA nimasi bilan farq qiladi?",
+      "a": "Vaznsiz GPA da barcha fanlarga bir xil shkala qoʻllanadi. Vaznli GPA da murakkabroq darslarga qoʻshimcha ball beriladi, shuning uchun u [[4]] dan oshishi mumkin. Bu kalkulyator fanning murakkabligiga vazn bermaydi, faqat kreditlarni hisobga oladi."
+    },
+    {
+      "q": "Bitta yaxshi semestr GPA ni sezilarli koʻtara oladimi?",
+      "a": "Bu sizda qancha kredit toʻplanganiga bogʻliq. Oʻrtachasi [[3]] boʻlgan [[15]] kreditdan keyin oʻrtachasi [[4]] boʻlgan [[15]] kreditlik semestr natijani [[3.5]] qiladi. [[90]] kreditdan keyin xuddi shu semestr oʻrtachani ancha kam siljitadi."
+    },
+    {
+      "q": "Fanni qayta oʻqisam-chi?",
+      "a": "Oʻquv yurtlari qayta oʻqishni turlicha hisoblaydi. Ayrimlari eski bahoni yangisiga almashtiradi, boshqalari ikkalasini ham saqlaydi. Fanlarni oʻquv yurtingiz qanday hisoblasa, shunday kiriting."
+    }
+  ]
+}

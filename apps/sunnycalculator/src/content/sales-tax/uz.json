@@ -1,0 +1,66 @@
+{
+  "slug": "qqs-kalkulyatori",
+  "name": "QQS",
+  "tag": "QQS yoki savdo soligʻini qoʻshish va ajratish",
+  "search": [
+    "qoʻshilgan qiymat soligʻi",
+    "nds",
+    "soliq",
+    "qqssiz narx",
+    "qqs bilan narx",
+    "vat"
+  ],
+  "title": "QQS kalkulyatori: soliqni qoʻshish yoki ajratib olish",
+  "description": "Narxga QQS yoki savdo soligʻini qoʻshing yoxud soliqli summadan uni ajratib oling. Stavkani oʻzingiz kiriting, soliq summasi alohida koʻrsatiladi.",
+  "h1": "QQS va savdo soligʻi kalkulyatori",
+  "lede": "Oʻzingizga tegishli stavkani kiriting, soʻng narxga soliqni qoʻshing yoki jami summadan ajratib oling.",
+  "labels": {
+    "mode.add": "Soliq qoʻshish",
+    "mode.remove": "Soliqni ajratish",
+    "field.net": "Soliqsiz narx",
+    "field.gross": "Soliqli summa",
+    "field.rate": "Soliq stavkasi",
+    "hint.rate": "Xarid yoki savdo joyidagi amaldagi stavkani tekshiring.",
+    "out.total": "Soliq bilan jami",
+    "out.net": "Soliqsiz narx",
+    "out.tax": "Soliq summasi",
+    "cap.add": "Narx {net}, soliq {rate}: jami {total}",
+    "cap.remove": "Jami {gross}, soliq {rate}: soliqsiz narx {net}",
+    "step.tax": "Narxni stavkaga koʻpaytirib, 100 ga boʻling.",
+    "step.total": "Soliqni narxga qoʻshing.",
+    "step.net": "Jami summani bir va stavka ulushining yigʻindisiga boʻling.",
+    "step.included": "Jami summaning qolgani soliqdir."
+  },
+  "how": {
+    "text": [
+      "N soliqsiz narx, G soliqli jami summa, r foizdagi stavka, T esa soliqning oʻzi.",
+      "Qoʻshilgan qiymat soligʻi (QQS), savdo soligʻi va tovarlar hamda xizmatlar soligʻi (GST) turlicha yigʻiladi, lekin bitta narx uchun hisob-kitob bir xil.",
+      "Soliqni ajratib olish jami summadan stavkani ayirish emas, balki boʻlishdir. Stavka N ga qoʻllangan, shuning uchun kattaroq G sonidan oʻsha foizni olsangiz, ortiqcha ayirib yuborasiz.",
+      "Stavka joyga, tovar turiga va sanaga bogʻliq. Natijaga tayanishdan oldin joyingizdagi amaldagi stavkani tekshiring. Haqiqiy cheklarda soliq har bir qator yoki butun chek boʻyicha yaxlitlanishi ham mumkin."
+    ]
+  },
+  "example": {
+    "text": [
+      "Stolning soliqsiz narxi {net}, stavka {rate}.",
+      "Soliq {tax} boʻladi, demak toʻlanadigan summa {total}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Jami summadan soliqni qanday ajratib olaman?",
+      "a": "Jami summani bir va stavka ulushining yigʻindisiga boʻling. Stavka [[20]]% boʻlsa, [[120]] ni [[1.2]] ga boʻlib, soliqsiz [[100]] ni olasiz."
+    },
+    {
+      "q": "Nega [[20]]% soliqni ajratish [[20]]% ni ayirish bilan bir xil emas?",
+      "a": "Soliq pastroq narxdan hisoblangan. [[120]] dan [[20]]% ayirilsa [[96]] qoladi, soliqsiz narx esa [[100]] edi."
+    },
+    {
+      "q": "Qaysi soliq stavkasini kiritishim kerak?",
+      "a": "Joyingiz va tovar turi uchun hozir amalda boʻlgan, soliq organi eʼlon qilgan stavkani kiriting. Bitta narxga bir nechta soliq qoʻllansa, ularning yigʻindisini faqat har biri soliqsiz narxdan hisoblanganda kiriting."
+    },
+    {
+      "q": "QQS savdo soligʻidan farq qiladimi?",
+      "a": "Savdo soligʻi odatda bir marta, yakuniy sotuvda olinadi. QQS va GST taʼminotning har bir bosqichida yigʻiladi, korxonalar esa oʻzlari toʻlagan soliqni qaytarib oladi. Xaridor uchun ikkala holda ham bitta stavka koʻrinadi."
+    }
+  ]
+}

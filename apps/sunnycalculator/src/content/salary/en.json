@@ -1,0 +1,82 @@
+{
+  "slug": "salary-calculator",
+  "name": "Salary",
+  "tag": "Hourly, weekly, monthly, yearly pay",
+  "search": [
+    "wage",
+    "pay",
+    "hourly rate",
+    "yearly income",
+    "paycheck"
+  ],
+  "title": "Salary Calculator: Hourly, Monthly and Yearly Pay",
+  "description": "Convert pay between hourly, daily, weekly, two-week, monthly and yearly amounts using your own working hours, days and paid weeks. Gross pay only.",
+  "h1": "Salary Calculator",
+  "lede": "Type one pay figure and the period it covers to see the same pay for every other period. Amounts are gross: taxes are not included.",
+  "labels": {
+    "field.amount": "Pay amount",
+    "field.per": "Paid per",
+    "field.hours": "Hours per week",
+    "field.days": "Days per week",
+    "field.weeks": "Paid weeks per year",
+    "hint.weeks": "Include paid holidays, leave out unpaid time off",
+    "opt.per.hour": "Hour",
+    "opt.per.day": "Day",
+    "opt.per.week": "Week",
+    "opt.per.month": "Month",
+    "opt.per.year": "Year",
+    "out.year": "Per year",
+    "out.month": "Per month",
+    "out.fortnight": "Every two weeks",
+    "out.week": "Per week",
+    "out.day": "Per day",
+    "out.hour": "Per hour",
+    "cap.year": "Gross pay per year, before taxes",
+    "step.year": "Turn your figure into pay for a whole year.",
+    "step.month": "Divide the year into 12 months.",
+    "step.fortnight": "Divide the year into 26 two-week periods.",
+    "step.week": "Divide the year by the number of paid weeks.",
+    "step.day": "Divide the weekly pay by the days you work in a week.",
+    "step.hour": "Divide the weekly pay by the hours you work in a week."
+  },
+  "how": {
+    "tex": [
+      "Y = h \\cdot H \\cdot W",
+      "M = \\frac{Y}{12}, \\quad F = \\frac{Y}{26}",
+      "w = \\frac{Y}{W}, \\quad D = \\frac{w}{N}, \\quad h = \\frac{w}{H}"
+    ],
+    "text": [
+      "Every conversion goes through the yearly pay Y. From an hourly rate h, multiply by the hours per week H and the paid weeks per year W. A daily rate is multiplied by the days per week and by W, a weekly rate by W and a monthly salary by twelve.",
+      "The monthly amount M and the two-week amount F spread the year evenly over twelve months or twenty-six pay periods, even though months differ in length.",
+      "The weekly pay w belongs to one paid week. N is the number of working days in a week, so D is the pay for one day and h the pay for one hour. All figures are gross, before income tax and other deductions."
+    ]
+  },
+  "example": {
+    "text": [
+      "A job pays {amount} an hour for {hours} hours a week, {weeks} weeks a year.",
+      "That is {year} a year, or {month} a month and {week} a week, before taxes."
+    ]
+  },
+  "faq": [
+    {
+      "q": "How many working hours are there in a year?",
+      "a": "A full-time week of [[40]] hours over [[52]] weeks gives [[2080]] hours, or about [[173.33]] hours a month. Your own total is lower if some weeks are unpaid."
+    },
+    {
+      "q": "How do I turn an hourly wage into a yearly salary quickly?",
+      "a": "For [[40]] hours a week, double the hourly figure and add three zeros for a rough answer. The exact factor is [[2080]], so [[$25]] an hour is [[$52000]] a year."
+    },
+    {
+      "q": "Is being paid every two weeks the same as twice a month?",
+      "a": "No. Every two weeks means [[26]] payments a year, twice a month means [[24]]. On [[$52000]] a year that is [[$2000]] against [[$2166.67]] per payment."
+    },
+    {
+      "q": "How much of this will I take home?",
+      "a": "Less than shown. Income tax, social contributions and other deductions depend on your country and personal situation, and this calculator does not subtract them."
+    },
+    {
+      "q": "Do holidays change the result?",
+      "a": "Paid holidays do not: keep them in the paid weeks. Unpaid weeks should be taken out, which lowers the yearly total for an hourly, daily or weekly rate."
+    }
+  ]
+}

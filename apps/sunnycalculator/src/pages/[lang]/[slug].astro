@@ -1,0 +1,9 @@
+---
+import CalcPage from '../../components/CalcPage.astro';
+import LegalPage from '../../components/LegalPage.astro';
+import { OTHER_LANGS, slugs } from '../../routes.ts';
+export const getStaticPaths = () => OTHER_LANGS.flatMap((lang) => slugs(lang).map(({ slug, ...props }) => ({ params: { lang, slug }, props })));
+const { id, legal } = Astro.props;
+const { lang } = Astro.params;
+---
+{legal ? <LegalPage id={id} lang={lang} /> : <CalcPage id={id} lang={lang} />}

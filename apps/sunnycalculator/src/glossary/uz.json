@@ -1,0 +1,1137 @@
+[
+  {
+    "en": "fraction",
+    "term": "kasr",
+    "also": [],
+    "banned": [
+      "drob"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Kasr",
+    "note": ""
+  },
+  {
+    "en": "numerator",
+    "term": "surat",
+    "also": [],
+    "banned": [
+      "chislitel"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Oddiy_kasr",
+    "note": ""
+  },
+  {
+    "en": "denominator",
+    "term": "maxraj",
+    "also": [],
+    "banned": [
+      "znamenatel"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Oddiy_kasr",
+    "note": ""
+  },
+  {
+    "en": "mixed number",
+    "term": "aralash son",
+    "also": [
+      "aralash kasr"
+    ],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Aralash_son",
+    "note": ""
+  },
+  {
+    "en": "lowest terms (irreducible fraction)",
+    "term": "qisqarmas kasr",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Oddiy_kasr",
+    "note": ""
+  },
+  {
+    "en": "ratio",
+    "term": "nisbat",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Nisbat",
+    "note": ""
+  },
+  {
+    "en": "proportion",
+    "term": "proporsiya",
+    "also": [],
+    "banned": [
+      "proportsiya"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Proporsiya",
+    "note": ""
+  },
+  {
+    "en": "percentage",
+    "term": "foiz",
+    "also": [],
+    "banned": [
+      "protsent"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Foiz",
+    "note": ""
+  },
+  {
+    "en": "percentage point",
+    "term": "foiz punkti",
+    "also": [],
+    "banned": [],
+    "source": "",
+    "note": "No native page with this term was found among those opened."
+  },
+  {
+    "en": "power",
+    "term": "daraja",
+    "also": [],
+    "banned": [
+      "stepen"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Darajaga_ko%CA%BBtarish",
+    "note": ""
+  },
+  {
+    "en": "exponent",
+    "term": "daraja koʻrsatkichi",
+    "also": [],
+    "banned": [
+      "eksponenta"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Logarifm",
+    "note": "eksponenta means the exponential function, not an exponent."
+  },
+  {
+    "en": "base (of a power or logarithm)",
+    "term": "asos",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Darajaga_ko%CA%BBtarish",
+    "note": ""
+  },
+  {
+    "en": "root (radical)",
+    "term": "ildiz",
+    "also": [],
+    "banned": [
+      "koren"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Ildiz_(matematika)",
+    "note": ""
+  },
+  {
+    "en": "square root",
+    "term": "kvadrat ildiz",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Kvadrat_ildiz",
+    "note": ""
+  },
+  {
+    "en": "cube root",
+    "term": "kub ildiz",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Ildiz_(matematika)",
+    "note": ""
+  },
+  {
+    "en": "logarithm",
+    "term": "logarifm",
+    "also": [],
+    "banned": [
+      "logarifim"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Logarifm",
+    "note": ""
+  },
+  {
+    "en": "natural logarithm",
+    "term": "natural logarifm",
+    "also": [],
+    "banned": [
+      "tabiiy logarifm"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Natural_logarifm",
+    "note": ""
+  },
+  {
+    "en": "factorial",
+    "term": "faktorial",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Faktorial",
+    "note": ""
+  },
+  {
+    "en": "absolute value",
+    "term": "modul",
+    "also": [
+      "absolyut qiymat"
+    ],
+    "banned": [
+      "mutlaq qiymat"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Kasr",
+    "note": "absolyut qiymat is used in https://lib.bimm.uz/items/download/10491"
+  },
+  {
+    "en": "brackets (parentheses)",
+    "term": "qavs",
+    "also": [],
+    "banned": [
+      "skobka",
+      "oval qavs"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Qavs",
+    "note": "Page describes the punctuation mark."
+  },
+  {
+    "en": "square brackets",
+    "term": "kvadrat qavs",
+    "also": [],
+    "banned": [],
+    "source": "",
+    "note": "No native page with this term was found among those opened."
+  },
+  {
+    "en": "expression",
+    "term": "ifoda",
+    "also": [],
+    "banned": [],
+    "source": "https://n.ziyouz.com/books/darsliklar/yangi/9-sinf/Algebra.%209-sinf%20(2014,%20Sh.Alimov,%20O.Xolmuhamedov).pdf",
+    "note": ""
+  },
+  {
+    "en": "equation",
+    "term": "tenglama",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Tenglama",
+    "note": ""
+  },
+  {
+    "en": "function",
+    "term": "funksiya",
+    "also": [],
+    "banned": [
+      "funktsiya"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Funksiya_(matematika)",
+    "note": ""
+  },
+  {
+    "en": "graph",
+    "term": "grafik",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Grafik",
+    "note": ""
+  },
+  {
+    "en": "axis",
+    "term": "koordinata oʻqi",
+    "also": [
+      "oʻq"
+    ],
+    "banned": [],
+    "source": "https://n.ziyouz.com/books/darsliklar/yangi/9-sinf/Algebra.%209-sinf%20(2014,%20Sh.Alimov,%20O.Xolmuhamedov).pdf",
+    "note": ""
+  },
+  {
+    "en": "slope",
+    "term": "burchak koeffitsiyenti",
+    "also": [],
+    "banned": [
+      "nishablik"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Burchak_koeffitsiyenti",
+    "note": ""
+  },
+  {
+    "en": "asymptote",
+    "term": "asimptota",
+    "also": [],
+    "banned": [
+      "asimtota"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Asimptota",
+    "note": ""
+  },
+  {
+    "en": "root (zero) of a function",
+    "term": "funksiyaning noli",
+    "also": [],
+    "banned": [],
+    "source": "https://n.ziyouz.com/books/darsliklar/yangi/9-sinf/Algebra.%209-sinf%20(2014,%20Sh.Alimov,%20O.Xolmuhamedov).pdf",
+    "note": ""
+  },
+  {
+    "en": "intersection point",
+    "term": "kesishish nuqtasi",
+    "also": [],
+    "banned": [],
+    "source": "https://n.ziyouz.com/books/darsliklar/yangi/9-sinf/Algebra.%209-sinf%20(2014,%20Sh.Alimov,%20O.Xolmuhamedov).pdf",
+    "note": ""
+  },
+  {
+    "en": "maximum",
+    "term": "maksimum",
+    "also": [
+      "eng katta qiymat"
+    ],
+    "banned": [],
+    "source": "https://api.ziyonet.uz/uploads/books/652/5afa6e9a2a802.pdf",
+    "note": ""
+  },
+  {
+    "en": "minimum",
+    "term": "minimum",
+    "also": [
+      "eng kichik qiymat"
+    ],
+    "banned": [],
+    "source": "https://api.ziyonet.uz/uploads/books/652/5afa6e9a2a802.pdf",
+    "note": ""
+  },
+  {
+    "en": "table of values",
+    "term": "qiymatlar jadvali",
+    "also": [],
+    "banned": [],
+    "source": "https://n.ziyouz.com/books/darsliklar/yangi/9-sinf/Algebra.%209-sinf%20(2014,%20Sh.Alimov,%20O.Xolmuhamedov).pdf",
+    "note": ""
+  },
+  {
+    "en": "derivative",
+    "term": "hosila",
+    "also": [],
+    "banned": [
+      "proizvodnaya"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Hosila",
+    "note": ""
+  },
+  {
+    "en": "antiderivative",
+    "term": "boshlangʻich funksiya",
+    "also": [],
+    "banned": [
+      "antihosila",
+      "birinchi darajali funksiya"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Boshlang%CA%BBich_funksiya",
+    "note": ""
+  },
+  {
+    "en": "integral",
+    "term": "integral",
+    "also": [],
+    "banned": [
+      "integralllar"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Integral",
+    "note": ""
+  },
+  {
+    "en": "limit",
+    "term": "limit",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Limit",
+    "note": ""
+  },
+  {
+    "en": "sine",
+    "term": "sinus",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Sinus",
+    "note": ""
+  },
+  {
+    "en": "cosine",
+    "term": "kosinus",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Kosinus",
+    "note": ""
+  },
+  {
+    "en": "tangent (trigonometric)",
+    "term": "tangens",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Tangens",
+    "note": "A tangent line is urinma, a different concept."
+  },
+  {
+    "en": "inverse function",
+    "term": "teskari funksiya",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Teskari_funksiya",
+    "note": ""
+  },
+  {
+    "en": "degree (angle)",
+    "term": "gradus",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Radian",
+    "note": ""
+  },
+  {
+    "en": "radian",
+    "term": "radian",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Radian",
+    "note": ""
+  },
+  {
+    "en": "area",
+    "term": "yuza",
+    "also": [
+      "yuz"
+    ],
+    "banned": [
+      "ploshchad"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Yuza",
+    "note": ""
+  },
+  {
+    "en": "volume",
+    "term": "hajm",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Hajm",
+    "note": ""
+  },
+  {
+    "en": "perimeter",
+    "term": "perimetr",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Perimetr",
+    "note": ""
+  },
+  {
+    "en": "circumference",
+    "term": "aylana uzunligi",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Aylana",
+    "note": ""
+  },
+  {
+    "en": "radius",
+    "term": "radius",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Radius",
+    "note": ""
+  },
+  {
+    "en": "diameter",
+    "term": "diametr",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Diametr",
+    "note": ""
+  },
+  {
+    "en": "height (of a figure or person)",
+    "term": "balandlik",
+    "also": [
+      "boʻy"
+    ],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Balandlik",
+    "note": "boʻy is a person's height."
+  },
+  {
+    "en": "base side",
+    "term": "asos tomoni",
+    "also": [
+      "asos"
+    ],
+    "banned": [],
+    "source": "",
+    "note": "No opened page uses the exact phrase; the Konus page uses asos for a base: https://uz.wikipedia.org/wiki/Konus"
+  },
+  {
+    "en": "hypotenuse",
+    "term": "gipotenuza",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Gipotenuza",
+    "note": ""
+  },
+  {
+    "en": "leg (of a right triangle)",
+    "term": "katet",
+    "also": [],
+    "banned": [
+      "katetus"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Katet",
+    "note": ""
+  },
+  {
+    "en": "angle",
+    "term": "burchak",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Burchak",
+    "note": ""
+  },
+  {
+    "en": "right triangle",
+    "term": "toʻgʻri burchakli uchburchak",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/To%CA%BBg%CA%BBri_burchakli_uchburchak",
+    "note": ""
+  },
+  {
+    "en": "sphere",
+    "term": "shar",
+    "also": [
+      "sfera"
+    ],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Shar",
+    "note": "shar is the solid, sfera the surface: https://uz.wikipedia.org/wiki/Sfera"
+  },
+  {
+    "en": "cylinder",
+    "term": "silindr",
+    "also": [],
+    "banned": [
+      "tsilindr",
+      "silindir"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Silindr",
+    "note": ""
+  },
+  {
+    "en": "cone",
+    "term": "konus",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Konus",
+    "note": ""
+  },
+  {
+    "en": "pyramid",
+    "term": "piramida",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Hajm",
+    "note": ""
+  },
+  {
+    "en": "ellipse",
+    "term": "ellips",
+    "also": [],
+    "banned": [],
+    "source": "https://lib.bimm.uz/items/download/10491",
+    "note": ""
+  },
+  {
+    "en": "trapezoid",
+    "term": "trapetsiya",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Trapetsiya",
+    "note": ""
+  },
+  {
+    "en": "parallelogram",
+    "term": "parallelogramm",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Parallelogramm",
+    "note": ""
+  },
+  {
+    "en": "mean",
+    "term": "oʻrta arifmetik",
+    "also": [
+      "oʻrtacha",
+      "oʻrtacha qiymat"
+    ],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/O%CA%BBrta_arifmetik",
+    "note": ""
+  },
+  {
+    "en": "median",
+    "term": "mediana",
+    "also": [],
+    "banned": [],
+    "source": "https://arxiv.uz/uz/documents/slaydlar/iqtisodiyot/statistikada-variatsiyani-baholash-usullariva-dispersion-tahlil-asoslari",
+    "note": ""
+  },
+  {
+    "en": "mode (statistics)",
+    "term": "moda",
+    "also": [],
+    "banned": [],
+    "source": "https://arxiv.uz/uz/documents/slaydlar/iqtisodiyot/statistikada-variatsiyani-baholash-usullariva-dispersion-tahlil-asoslari",
+    "note": ""
+  },
+  {
+    "en": "range (statistics)",
+    "term": "variatsiya kengligi",
+    "also": [],
+    "banned": [],
+    "source": "https://ebook.tsue.uz/public/ebooks/statistika-nazariyasi-Wd80WU2O/download/4d5451304e413d3d",
+    "note": ""
+  },
+  {
+    "en": "variance",
+    "term": "dispersiya",
+    "also": [],
+    "banned": [],
+    "source": "https://arxiv.uz/uz/documents/slaydlar/iqtisodiyot/statistikada-variatsiyani-baholash-usullariva-dispersion-tahlil-asoslari",
+    "note": ""
+  },
+  {
+    "en": "standard deviation",
+    "term": "oʻrtacha kvadratik chetlanish",
+    "also": [
+      "standart ogʻish",
+      "oʻrtacha kvadratik tafovut"
+    ],
+    "banned": [
+      "standart deviatsiya"
+    ],
+    "source": "https://arxiv.uz/uz/documents/slaydlar/iqtisodiyot/statistikada-variatsiyani-baholash-usullariva-dispersion-tahlil-asoslari",
+    "note": "standart ogʻish (used on the site) was not found in any opened page."
+  },
+  {
+    "en": "sample",
+    "term": "tanlanma",
+    "also": [
+      "tanlanma toʻplam"
+    ],
+    "banned": [
+      "viborka"
+    ],
+    "source": "https://ebook.tsue.uz/public/ebooks/statistika-nazariyasi-Wd80WU2O/download/4d5451304e413d3d",
+    "note": ""
+  },
+  {
+    "en": "population (statistics)",
+    "term": "bosh toʻplam",
+    "also": [],
+    "banned": [],
+    "source": "https://ebook.tsue.uz/public/ebooks/statistika-nazariyasi-Wd80WU2O/download/4d5451304e413d3d",
+    "note": ""
+  },
+  {
+    "en": "standard error",
+    "term": "standart xato",
+    "also": [
+      "oʻrtacha xato"
+    ],
+    "banned": [],
+    "source": "https://ebook.tsue.uz/public/ebooks/statistika-nazariyasi-Wd80WU2O/download/4d5451304e413d3d",
+    "note": ""
+  },
+  {
+    "en": "rounding",
+    "term": "yaxlitlash",
+    "also": [],
+    "banned": [
+      "okruglenie"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Yaxlitlash",
+    "note": ""
+  },
+  {
+    "en": "decimal places",
+    "term": "verguldan keyingi xonalar",
+    "also": [
+      "kasr xonalari",
+      "verguldan keyingi raqamlar"
+    ],
+    "banned": [],
+    "source": "https://n.ziyouz.com/books/darsliklar/yangi/9-sinf/Algebra.%209-sinf%20(2014,%20Sh.Alimov,%20O.Xolmuhamedov).pdf",
+    "note": "Source says verguldan keyingi belgi (raqam). Also covers the interface setting."
+  },
+  {
+    "en": "loan",
+    "term": "kredit",
+    "also": [
+      "qarz"
+    ],
+    "banned": [
+      "zayom"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Kredit",
+    "note": ""
+  },
+  {
+    "en": "principal",
+    "term": "asosiy qarz",
+    "also": [
+      "kreditning asosiy summasi"
+    ],
+    "banned": [],
+    "source": "https://lex.uz/docs/-5266510",
+    "note": ""
+  },
+  {
+    "en": "interest",
+    "term": "foiz",
+    "also": [],
+    "banned": [
+      "protsent"
+    ],
+    "source": "https://lex.uz/docs/-5266510",
+    "note": ""
+  },
+  {
+    "en": "interest rate",
+    "term": "foiz stavkasi",
+    "also": [],
+    "banned": [],
+    "source": "https://lex.uz/docs/-3804290",
+    "note": ""
+  },
+  {
+    "en": "compound interest",
+    "term": "murakkab foiz",
+    "also": [],
+    "banned": [
+      "murakkab protsent"
+    ],
+    "source": "https://www.spot.uz/oz/2021/06/30/deposit/",
+    "note": ""
+  },
+  {
+    "en": "monthly payment",
+    "term": "oylik toʻlov",
+    "also": [],
+    "banned": [],
+    "source": "https://lex.uz/docs/-7491592",
+    "note": ""
+  },
+  {
+    "en": "repayment schedule",
+    "term": "toʻlovlar jadvali",
+    "also": [
+      "toʻlov jadvali"
+    ],
+    "banned": [],
+    "source": "https://lex.uz/docs/-3804290",
+    "note": ""
+  },
+  {
+    "en": "balance (outstanding debt)",
+    "term": "qarz qoldigʻi",
+    "also": [
+      "kredit qoldigʻi",
+      "qoldiq"
+    ],
+    "banned": [],
+    "source": "https://lex.uz/docs/-3804290",
+    "note": ""
+  },
+  {
+    "en": "down payment",
+    "term": "boshlangʻich badal",
+    "also": [
+      "boshlangʻich toʻlov"
+    ],
+    "banned": [
+      "vznos"
+    ],
+    "source": "https://lex.uz/docs/-5266510",
+    "note": ""
+  },
+  {
+    "en": "mortgage",
+    "term": "ipoteka",
+    "also": [
+      "ipoteka krediti"
+    ],
+    "banned": [],
+    "source": "https://lex.uz/docs/-5266510",
+    "note": ""
+  },
+  {
+    "en": "property tax",
+    "term": "mol-mulk soligʻi",
+    "also": [],
+    "banned": [
+      "mulk soligʻi"
+    ],
+    "source": "https://lex.uz/docs/-4674902",
+    "note": ""
+  },
+  {
+    "en": "insurance",
+    "term": "sugʻurta",
+    "also": [],
+    "banned": [
+      "straxovka"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Sug%CA%BBurta",
+    "note": ""
+  },
+  {
+    "en": "fee",
+    "term": "vositachilik haqi",
+    "also": [
+      "komissiya"
+    ],
+    "banned": [],
+    "source": "https://lex.uz/docs/-3804290",
+    "note": ""
+  },
+  {
+    "en": "service fee",
+    "term": "xizmat haqi",
+    "also": [],
+    "banned": [],
+    "source": "",
+    "note": "No opened page uses the phrase in the sense of a service charge."
+  },
+  {
+    "en": "deposit (bank)",
+    "term": "omonat",
+    "also": [
+      "depozit"
+    ],
+    "banned": [
+      "vklad"
+    ],
+    "source": "https://lex.uz/docs/-3804290",
+    "note": ""
+  },
+  {
+    "en": "savings",
+    "term": "jamgʻarma",
+    "also": [],
+    "banned": [
+      "sberejeniya"
+    ],
+    "source": "https://lex.uz/docs/-3804290",
+    "note": ""
+  },
+  {
+    "en": "margin",
+    "term": "marja",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Marja",
+    "note": ""
+  },
+  {
+    "en": "markup",
+    "term": "ustama",
+    "also": [
+      "savdo ustamasi"
+    ],
+    "banned": [
+      "nadbavka"
+    ],
+    "source": "https://ebook.tsue.uz/public/ebooks/statistika-nazariyasi-Wd80WU2O/download/4d5451304e413d3d",
+    "note": ""
+  },
+  {
+    "en": "cost price",
+    "term": "tannarx",
+    "also": [],
+    "banned": [
+      "sebestoimost"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Tannarx",
+    "note": ""
+  },
+  {
+    "en": "profit",
+    "term": "foyda",
+    "also": [],
+    "banned": [
+      "pribil"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Foyda",
+    "note": ""
+  },
+  {
+    "en": "discount",
+    "term": "chegirma",
+    "also": [],
+    "banned": [
+      "skidka"
+    ],
+    "source": "https://lex.uz/docs/-4674902",
+    "note": ""
+  },
+  {
+    "en": "value added tax",
+    "term": "qoʻshilgan qiymat soligʻi",
+    "also": [
+      "QQS"
+    ],
+    "banned": [
+      "qoʻshimcha qiymat soligʻi"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Qo%CA%BBshilgan_qiymat_solig%CA%BBi",
+    "note": ""
+  },
+  {
+    "en": "tip (gratuity)",
+    "term": "choychaqa",
+    "also": [],
+    "banned": [
+      "chayovoy"
+    ],
+    "source": "",
+    "note": "No native page with this term was opened."
+  },
+  {
+    "en": "gross pay",
+    "term": "hisoblangan ish haqi",
+    "also": [
+      "yalpi ish haqi"
+    ],
+    "banned": [],
+    "source": "https://stat.uz/images/uploads/reliz-2023/press-reliz-uzb_ishhaqi_27042023.pdf",
+    "note": ""
+  },
+  {
+    "en": "inflation",
+    "term": "inflyatsiya",
+    "also": [],
+    "banned": [
+      "inflatsiya"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Inflyatsiya",
+    "note": ""
+  },
+  {
+    "en": "body mass index",
+    "term": "tana vazni indeksi",
+    "also": [
+      "tana massasi indeksi",
+      "TVI",
+      "BMI"
+    ],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Tana_vazni_indeksi",
+    "note": "tana massasi indeksi (TMI) is used by the Health Ministry document https://api-portal.gov.uz/uploads/10/2025/05/26/13881904-576b-4a49-88d1-45deaada22c9_media_.pdf"
+  },
+  {
+    "en": "overweight",
+    "term": "ortiqcha vazn",
+    "also": [],
+    "banned": [
+      "ortiqcha ogʻirlik"
+    ],
+    "source": "https://api-portal.gov.uz/uploads/10/2025/05/26/13881904-576b-4a49-88d1-45deaada22c9_media_.pdf",
+    "note": ""
+  },
+  {
+    "en": "underweight",
+    "term": "vazn yetishmasligi",
+    "also": [
+      "tana vazni yetishmasligi"
+    ],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Tana_vazni_indeksi",
+    "note": ""
+  },
+  {
+    "en": "resting (basal) energy",
+    "term": "asosiy modda almashinuvi",
+    "also": [
+      "tinch holatdagi energiya sarfi",
+      "BMR"
+    ],
+    "banned": [],
+    "source": "https://journal.namspi.uz/articleview/940/download.pdf",
+    "note": "The source names basal metabolism; tinch holatdagi energiya sarfi was not found."
+  },
+  {
+    "en": "maintenance calories",
+    "term": "vaznni saqlash uchun energiya",
+    "also": [],
+    "banned": [],
+    "source": "",
+    "note": "No native page with a fixed term was found."
+  },
+  {
+    "en": "calorie",
+    "term": "kaloriya",
+    "also": [
+      "kilokaloriya",
+      "kkal"
+    ],
+    "banned": [
+      "kalloriya"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Kaloriya",
+    "note": ""
+  },
+  {
+    "en": "due date",
+    "term": "tugʻruq sanasi",
+    "also": [
+      "taxminiy tugʻruq sanasi"
+    ],
+    "banned": [],
+    "source": "",
+    "note": "No opened page uses the phrase."
+  },
+  {
+    "en": "last menstrual period",
+    "term": "oxirgi hayz",
+    "also": [],
+    "banned": [],
+    "source": "",
+    "note": "hayz is attested at https://uz.wikipedia.org/wiki/Hayz; the phrase itself was not found."
+  },
+  {
+    "en": "conception",
+    "term": "urugʻlanish",
+    "also": [],
+    "banned": [
+      "zachatie"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Urug%CA%BBlanish",
+    "note": ""
+  },
+  {
+    "en": "trimester",
+    "term": "trimestr",
+    "also": [],
+    "banned": [],
+    "source": "https://www.unicef.org/uzbekistan/uz/stories/homiladorlikning-birinchi-trimestri",
+    "note": ""
+  },
+  {
+    "en": "pregnancy",
+    "term": "homiladorlik",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/Homiladorlik",
+    "note": ""
+  },
+  {
+    "en": "settings",
+    "term": "sozlamalar",
+    "also": [],
+    "banned": [
+      "nastroyka"
+    ],
+    "source": "https://www.unicef.org/uzbekistan/uz/stories/homiladorlikning-birinchi-trimestri",
+    "note": "Seen in the site footer (Cookie sozlamalari)."
+  },
+  {
+    "en": "search",
+    "term": "qidiruv",
+    "also": [
+      "qidirish"
+    ],
+    "banned": [
+      "poisk"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/MediaWiki:Search",
+    "note": ""
+  },
+  {
+    "en": "share",
+    "term": "ulashish",
+    "also": [],
+    "banned": [
+      "boʻlishish"
+    ],
+    "source": "https://oldmy.gov.uz/oz/service/716",
+    "note": ""
+  },
+  {
+    "en": "copy",
+    "term": "nusxalash",
+    "also": [
+      "nusxa olish"
+    ],
+    "banned": [],
+    "source": "https://lex.uz/docs/-3804290",
+    "note": "Source uses nusxa olish."
+  },
+  {
+    "en": "history",
+    "term": "tarix",
+    "also": [],
+    "banned": [
+      "istoriya"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/MediaWiki:History_short",
+    "note": ""
+  },
+  {
+    "en": "favourites",
+    "term": "sevimlilar",
+    "also": [],
+    "banned": [
+      "izbrannoe"
+    ],
+    "source": "",
+    "note": "No native page with this term was opened."
+  },
+  {
+    "en": "undo",
+    "term": "bekor qilish",
+    "also": [],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/MediaWiki:Editundo",
+    "note": ""
+  },
+  {
+    "en": "redo",
+    "term": "qaytarish",
+    "also": [],
+    "banned": [],
+    "source": "",
+    "note": "No native page with this interface sense was found."
+  },
+  {
+    "en": "keypad",
+    "term": "tugmalar",
+    "also": [
+      "klaviatura"
+    ],
+    "banned": [
+      "klaviyatura"
+    ],
+    "source": "https://uz.wikipedia.org/wiki/Klaviatura",
+    "note": ""
+  },
+  {
+    "en": "theme (appearance)",
+    "term": "mavzu",
+    "also": [],
+    "banned": [],
+    "source": "",
+    "note": "No native page with the appearance sense was found."
+  },
+  {
+    "en": "unit",
+    "term": "oʻlchov birligi",
+    "also": [
+      "birlik"
+    ],
+    "banned": [],
+    "source": "https://uz.wikipedia.org/wiki/O%CA%BBlchov_birligi",
+    "note": ""
+  }
+]

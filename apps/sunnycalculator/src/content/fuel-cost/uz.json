@@ -1,0 +1,68 @@
+{
+  "slug": "yoqilgi-xarajati-kalkulyatori",
+  "name": "Yoqilgʻi xarajati",
+  "tag": "Safar yoqilgʻisi qanchaga tushadi",
+  "search": [
+    "benzin",
+    "metan",
+    "propan",
+    "yoʻl xarajati",
+    "yoqilgʻi sarfi",
+    "mashina",
+    "safar narxi"
+  ],
+  "title": "Yoqilgʻi sarfi kalkulyatori: safar xarajati",
+  "description": "Masofa, yoqilgʻi sarfi va narxidan safarga qancha yoqilgʻi va pul ketishini bir tomonga yoki borib-kelishga hisoblang, xarajatni yoʻlovchilarga boʻling.",
+  "h1": "Yoqilgʻi sarfi kalkulyatori",
+  "lede": "Masofani, mashinangizning yoqilgʻi sarfini va yoqilgʻi quyish shoxobchasidagi narxni kiriting.",
+  "labels": {
+    "field.trip": "Safar",
+    "field.distance": "Bir tomonga masofa",
+    "field.consumption": "Yoqilgʻi sarfi",
+    "field.price": "Yoqilgʻi narxi",
+    "field.people": "Toʻlovchilar soni",
+    "opt.trip.oneWay": "Bir tomonga",
+    "opt.trip.return": "Borib-kelish",
+    "out.cost": "Yoqilgʻi xarajati",
+    "out.fuel": "Kerakli yoqilgʻi",
+    "out.perPerson": "Kishi boshiga",
+    "cap.oneWay": "Masofa {distance}, bir tomonga: yoqilgʻiga taxminan {cost} ketadi",
+    "cap.return": "Masofa {distance}, borib-kelish: yoqilgʻiga taxminan {cost} ketadi",
+    "step.return": "Qaytish uchun masofani ikkiga koʻpaytiring.",
+    "step.fuelMetric": "Masofani har 100 km ga sarfga koʻpaytiring.",
+    "step.fuelMpg": "Masofani bir gallonda bosib oʻtiladigan milyalar soniga boʻling.",
+    "step.cost": "Yoqilgʻi miqdorini uning bir birligi narxiga koʻpaytiring.",
+    "step.perPerson": "Xarajatni kishilar soniga boʻling."
+  },
+  "how": {
+    "text": [
+      "F sarflangan yoqilgʻi, d bosib oʻtilgan masofa. Metrik oʻlchovlarda c har [[100]] kilometrga litrda sarf, shuning uchun birinchi formula qoʻllanadi.",
+      "AQSh oʻlchovlarida m, yaʼni bir gallonda bosib oʻtiladigan milyalar beriladi, shuning uchun masofa unga boʻlinadi. m qancha katta boʻlsa, mashina shuncha tejamkor, c qancha katta boʻlsa, shuncha koʻp yoqilgʻi yeydi.",
+      "K xarajat, p esa bir litr yoki bir gallon narxi. Yoʻl toʻlovlari, avtoturargoh va mashinaning eskirishi hisobga olinmaydi."
+    ]
+  },
+  "example": {
+    "text": [
+      "Sarfi {consumption} boʻlgan mashinada {distance} yoʻl yurasiz.",
+      "Safarga {fuel} yoqilgʻi kerak. Yuqorida kiritilgan narxda bu {cost} boʻladi."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Mashinamning haqiqiy yoqilgʻi sarfini qanday bilaman?",
+      "a": "Bakni toʻldiring, kunlik yurish hisoblagichini nolga tushiring va odatdagidek yuring. Keyingi safar toʻldirganda quyilgan litr yoki gallonni va masofani yozib oling. Birini ikkinchisiga boʻling. Bir necha marta oʻlchansa, natija barqarorroq boʻladi."
+    },
+    {
+      "q": "AQShning milya/gallon (mpg) koʻrsatkichini litr/[[100]] km ga qanday oʻtkazaman?",
+      "a": "[[235.215]] ni mpg qiymatiga boʻling. [[30]] mpg koʻrsatadigan mashina har [[100]] km ga taxminan [[7.84]] litr sarflaydi. Teskari yoʻnalishda ham xuddi shu boʻlish ishlaydi."
+    },
+    {
+      "q": "Britaniya mpg koʻrsatkichi AQShnikiga tengmi?",
+      "a": "Yoʻq. Britaniya galloni kattaroq, shuning uchun ayni mashina Britaniyada kattaroq son koʻrsatadi: AQShdagi [[30]] mpg Britaniyada taxminan [[36]] mpg. Raqamingiz Britaniyaniki boʻlsa, sarf maydoni yonida “mpg (UK)” ni tanlang."
+    },
+    {
+      "q": "Nega safarda hisoblanganidan koʻp yoqilgʻi ketdi?",
+      "a": "Rasmiy koʻrsatkichlar belgilangan sharoitlarda oʻlchanadi. Katta tezlik, sovuq dvigatelda qisqa safarlar, tirbandlik, tepaliklar, tom ustidagi yukxona, ogʻir yuk va dami past shinalar sarfni oshiradi."
+    }
+  ]
+}

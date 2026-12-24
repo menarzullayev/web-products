@@ -1,0 +1,65 @@
+{
+  "source": {
+    "name": "Penn State Extension: What's the Difference Between Markup and Profit?",
+    "url": "https://extension.psu.edu/whats-the-difference-between-markup-and-profit",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "margin",
+        "cost": "5",
+        "price": "6.5"
+      },
+      "expect": {
+        "margin": "23.08",
+        "markup": "30.00",
+        "profit": "1.50"
+      }
+    },
+    {
+      "raw": {
+        "mode": "markup",
+        "cost": "5",
+        "markup": "30"
+      },
+      "expect": {
+        "price": "6.50",
+        "margin": "23.08"
+      }
+    },
+    {
+      "raw": {
+        "mode": "price",
+        "cost": "60",
+        "margin": "40"
+      },
+      "expect": {
+        "price": "100.00",
+        "profit": "40.00"
+      }
+    },
+    {
+      "raw": {
+        "mode": "margin",
+        "cost": "120",
+        "price": "100"
+      },
+      "expect": {
+        "margin": "-20.00",
+        "profit": "-20.00"
+      }
+    },
+    {
+      "raw": {
+        "mode": "markup",
+        "cost": "80",
+        "markup": "-100"
+      },
+      "expect": {
+        "price": "0.00",
+        "profit": "-80.00"
+      }
+    }
+  ]
+}

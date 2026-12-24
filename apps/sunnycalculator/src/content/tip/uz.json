@@ -1,0 +1,65 @@
+{
+  "slug": "choychaqa-kalkulyatori",
+  "name": "Choychaqa",
+  "tag": "Choychaqa va hisobni boʻlish",
+  "search": [
+    "chayevoy",
+    "restoran hisobi",
+    "hisobni boʻlish",
+    "xizmat haqi",
+    "kafe"
+  ],
+  "title": "Choychaqa kalkulyatori: hisobni kishi boshiga boʻlish",
+  "description": "Restoran yoki xizmat hisobiga choychaqa qoʻshing va uni istalgancha kishiga boʻling. Har kimning ulushini butun summagacha yaxlitlash mumkin.",
+  "h1": "Choychaqa kalkulyatori",
+  "lede": "Hisob summasini kiriting, choychaqani tanlang va davradagi har kim qancha toʻlashini bilib oling.",
+  "labels": {
+    "field.bill": "Hisob summasi",
+    "field.tip": "Choychaqa",
+    "field.people": "Kishilar soni",
+    "field.round": "Yaxlitlash",
+    "opt.round.none": "Yaxlitlamaslik",
+    "opt.round.up": "Ulushni yuqoriga yaxlitlash",
+    "out.each": "Kishi boshiga",
+    "out.tipEach": "Choychaqa, kishiga",
+    "out.totalTip": "Jami choychaqa",
+    "out.total": "Choychaqa bilan hisob",
+    "cap.each": "Hisob {bill}, choychaqa {tip}, kishilar: {people}. Har kimdan {each}",
+    "step.share": "Hisobga choychaqani qoʻshib, kishilar soniga boʻling.",
+    "step.up": "Ulushni butun summagacha yuqoriga yaxlitlang.",
+    "step.total": "Ulushni kishilar soniga koʻpaytiring.",
+    "step.totalTip": "Hisobdan ortigʻi choychaqadir.",
+    "note.rounded": "Yuqoriga yaxlitlash choychaqani koʻpaytirdi, endi u siz kiritgan foizdan katta."
+  },
+  "how": {
+    "text": [
+      "B hisob summasi, t choychaqa foizi, n kishilar soni, A har bir kishining ulushi.",
+      "Yaxlitlash yoqilsa, har bir ulush keyingi butun pul birligiga koʻtariladi. Ulush allaqachon butun boʻlsa, oʻzgarmaydi.",
+      "T yaxlitlashdan keyin amalda qoladigan choychaqa: davra jami toʻlagan puldan hisob ayiriladi. Ulushlar teng, shuning uchun buyurtmalar har xil boʻlsa, ularni alohida hisoblang."
+    ]
+  },
+  "example": {
+    "text": [
+      "Kechki ovqat hisobi {bill}, choychaqa {tip}, kishilar soni {people}.",
+      "Jami choychaqa {totalTip}, umumiy summa {total}, har bir kishi {each} toʻlaydi."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Qancha choychaqa berish kerak?",
+      "a": "Odatlar davlatdan davlatga va xizmat turiga qarab juda farq qiladi. Ayrim joylarda choychaqa kutiladi, boshqalarida ixtiyoriy yoki odat emas. Ikkilansangiz, mahalliy odamlardan soʻrang."
+    },
+    {
+      "q": "Choychaqa hisobga allaqachon qoʻshilganmi?",
+      "a": "Baʼzan shunday. Hisobda xizmat haqi yoki choychaqa degan qatorni qidiring. U bor boʻlsa, hech narsa qoʻshmasangiz ham yoki ozgina qoʻshsangiz ham boʻlishi mumkin."
+    },
+    {
+      "q": "Choychaqa soliqdan oldingi summadan hisoblanadimi yoki keyingisidanmi?",
+      "a": "Ikkala usul ham qoʻllanadi. Soliqsiz summadan hisoblash uchun hisob sifatida shu summani kiriting, soliqni esa jamiga oʻzingiz qoʻshing."
+    },
+    {
+      "q": "[[15]]% choychaqani xayolda qanday chamalayman?",
+      "a": "Vergulni bir xona chapga surib [[10]]% ni toping, keyin uning yarmini qoʻshing. [[50]] uchun bu [[5]] va [[2.5]], yaʼni choychaqa [[7.5]]."
+    }
+  ]
+}

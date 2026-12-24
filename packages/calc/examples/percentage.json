@@ -1,0 +1,73 @@
+{
+  "source": {
+    "name": "OpenStax: Prealgebra 2e, 6.2 Solve General Applications of Percent",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "of",
+        "pct": "15",
+        "num": "240"
+      },
+      "expect": {
+        "result": "36"
+      }
+    },
+    {
+      "raw": {
+        "mode": "is",
+        "part": "36",
+        "whole": "240"
+      },
+      "expect": {
+        "result": "15"
+      }
+    },
+    {
+      "raw": {
+        "mode": "whole",
+        "part": "36",
+        "pct": "15"
+      },
+      "expect": {
+        "result": "240"
+      }
+    },
+    {
+      "raw": {
+        "mode": "change",
+        "from": "80",
+        "to": "100"
+      },
+      "expect": {
+        "result": "25",
+        "diff": "20"
+      }
+    },
+    {
+      "raw": {
+        "mode": "change",
+        "from": "100",
+        "to": "0"
+      },
+      "expect": {
+        "result": "-100",
+        "diff": "-100"
+      }
+    },
+    {
+      "raw": {
+        "mode": "adjust",
+        "pct": "20",
+        "num": "50"
+      },
+      "expect": {
+        "up": "60",
+        "down": "40",
+        "part": "10"
+      }
+    }
+  ]
+}

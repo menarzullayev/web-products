@@ -1,0 +1,21 @@
+:root {
+  --font: 'Plus Jakarta Sans Variable', 'Manrope Variable', system-ui, sans-serif;
+  --font-num: 'JetBrains Mono Variable', ui-monospace, monospace;
+}
+.result { border-color: color-mix(in srgb, var(--accent) 86%, #000); }
+.result .btn-primary { background: #181714; color: #fff; }
+.result .btn:not(.btn-primary) { background: rgb(255 255 255 / 0.8); color: #181714; border-color: rgb(24 23 20 / 0.15); }
+/* Uneven cells give the bento look; every pattern of six fills whole rows */
+@media (min-width: 340px) {
+  .related .cards { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .related .cards > li { grid-column: span 3; }
+  .related .cards > li:is(:nth-child(6n + 1), :nth-child(6n + 6)) { grid-column: span 4; }
+  .related .cards > li:is(:nth-child(6n + 2), :nth-child(6n + 5)) { grid-column: span 2; }
+  .related .cards > li:is(:nth-child(6n + 2), :nth-child(6n + 5)) .calc-card { background: var(--subtle); padding: 12px 10px; }
+  .related .cards > li:is(:nth-child(6n + 2), :nth-child(6n + 5)) .card-name { font-size: 0.82rem; }
+  .related .cards > li:is(:nth-child(6n + 2), :nth-child(6n + 5)) .card-tag { display: none; }
+}
+:root[data-text='xlarge'] .related .cards > li { grid-column: 1 / -1; }
+:root[data-contrast='high'] .result { border: 3px solid var(--text); }
+:root[data-contrast='high'] .result .btn-primary { background: var(--btn-bg); color: var(--btn-text); }
+:root[data-contrast='high'] .result .btn:not(.btn-primary) { background: var(--bg); color: var(--text); border-color: var(--text); }

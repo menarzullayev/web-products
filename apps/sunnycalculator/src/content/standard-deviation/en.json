@@ -1,0 +1,73 @@
+{
+  "slug": "standard-deviation-calculator",
+  "name": "Standard Deviation",
+  "tag": "Spread, variance and mean",
+  "search": [
+    "variance",
+    "sd",
+    "statistics",
+    "spread",
+    "sigma"
+  ],
+  "title": "Standard Deviation Calculator: Sample and Population",
+  "description": "Paste a list of numbers to get the sample or population standard deviation, variance, mean, sum of squares and standard error, with each step shown.",
+  "h1": "Standard Deviation Calculator",
+  "lede": "Enter your numbers separated by spaces, semicolons or new lines and see how widely they spread around their average.",
+  "labels": {
+    "mode.sample": "Sample",
+    "mode.population": "Population",
+    "field.values": "Data values",
+    "out.sd": "Standard deviation",
+    "out.variance": "Variance",
+    "out.mean": "Mean",
+    "out.ss": "Sum of squares",
+    "out.count": "Count",
+    "out.se": "Standard error of the mean",
+    "cap.sample": "Sample of {count} values: mean {mean}, standard deviation {sd}",
+    "cap.population": "Population of {count} values: mean {mean}, standard deviation {sd}",
+    "step.mean": "Add the values and divide by how many there are.",
+    "step.squares": "Subtract the mean from each value, square each difference and add the squares.",
+    "step.sample": "For a sample, divide by one less than the count.",
+    "step.population": "For a whole population, divide by the count.",
+    "step.root": "The square root of the variance is the standard deviation.",
+    "step.se": "Divide by the square root of the count to get the standard error."
+  },
+  "how": {
+    "tex": [
+      "\\bar{x} = \\frac{\\sum x_i}{n}",
+      "s = \\sqrt{\\frac{\\sum (x_i - \\bar{x})^2}{n - 1}}",
+      "\\sigma = \\sqrt{\\frac{\\sum (x_i - \\mu)^2}{N}}",
+      "SE = \\frac{s}{\\sqrt{n}}"
+    ],
+    "text": [
+      "Each value is written x with an index. The mean of a sample is x̄ and the number of values is n. For a population the mean is μ and the size is N.",
+      "The sample deviation s divides by n − 1. A sample's own mean sits closer to its values than the true mean does, and the smaller divisor corrects for that.",
+      "The population deviation σ applies when the list holds every member of the group you care about.",
+      "The standard error SE estimates how much the sample mean would vary between repeated samples."
+    ]
+  },
+  "example": {
+    "text": [
+      "Eight measurements are {values}. Their mean is {mean}.",
+      "The squared distances from the mean add up to {ss}. Dividing by one less than the count gives a variance of {variance}, and its square root is {sd}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Should I choose sample or population?",
+      "a": "Choose population only if your list contains the entire group, such as the marks of every student in one class that you want to describe. If the numbers stand in for a larger group, choose sample."
+    },
+    {
+      "q": "What does a standard deviation of zero mean?",
+      "a": "All the values are identical, so none of them differs from the mean."
+    },
+    {
+      "q": "Why are the differences squared?",
+      "a": "Without squaring, the distances above and below the mean would cancel to zero. Squaring also gives values far from the mean more weight."
+    },
+    {
+      "q": "What is the difference between variance and standard deviation?",
+      "a": "Variance is the average squared distance and has squared units. The standard deviation is its square root, so it is measured in the same units as the data."
+    }
+  ]
+}

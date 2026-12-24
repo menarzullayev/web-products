@@ -1,0 +1,68 @@
+{
+  "slug": "calculadora-de-desvio-padrao",
+  "name": "Desvio padrão",
+  "tag": "Dispersão, variância e média",
+  "search": [
+    "variância",
+    "desvio-padrão",
+    "estatística",
+    "dispersão",
+    "sigma",
+    "sd"
+  ],
+  "title": "Calculadora de desvio padrão amostral e populacional",
+  "description": "Cole uma lista de números para obter o desvio padrão amostral ou populacional, a variância, a média, a soma dos quadrados e o erro padrão, passo a passo.",
+  "h1": "Calculadora de desvio padrão",
+  "lede": "Digite os números separados por espaços, ponto e vírgula ou quebras de linha e veja quanto eles se espalham em torno da média.",
+  "labels": {
+    "mode.sample": "Amostral",
+    "mode.population": "Populacional",
+    "field.values": "Dados",
+    "out.sd": "Desvio padrão",
+    "out.variance": "Variância",
+    "out.mean": "Média",
+    "out.ss": "Soma dos quadrados",
+    "out.count": "Quantidade",
+    "out.se": "Erro padrão da média",
+    "cap.sample": "Amostra (quantidade de valores: {count}): média {mean}, desvio padrão {sd}",
+    "cap.population": "População (quantidade de valores: {count}): média {mean}, desvio padrão {sd}",
+    "step.mean": "Some os valores e divida pela quantidade deles.",
+    "step.squares": "Subtraia a média de cada valor, eleve cada diferença ao quadrado e some os quadrados.",
+    "step.sample": "Para uma amostra, divida pela quantidade menos um.",
+    "step.population": "Para uma população inteira, divida pela quantidade.",
+    "step.root": "A raiz quadrada da variância é o desvio padrão.",
+    "step.se": "Divida pela raiz quadrada da quantidade para obter o erro padrão."
+  },
+  "how": {
+    "text": [
+      "Cada valor é representado por x com um índice. A média de uma amostra é x̄ e o número de valores é n. Para uma população, a média é μ e o tamanho é N.",
+      "O desvio amostral s divide por n − 1. A média da própria amostra fica mais perto dos valores dela do que a média verdadeira, e o divisor menor corrige isso.",
+      "O desvio populacional σ se aplica quando a lista contém todos os elementos do grupo que interessa.",
+      "O erro padrão SE estima quanto a média amostral variaria entre amostras repetidas."
+    ]
+  },
+  "example": {
+    "text": [
+      "Oito medições são {values}. A média delas é {mean}.",
+      "Os quadrados das distâncias até a média somam {ss}. Dividindo pela quantidade menos um, obtém-se uma variância de {variance}, cuja raiz quadrada é {sd}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Devo escolher amostral ou populacional?",
+      "a": "Escolha populacional somente se a lista contiver o grupo inteiro, como as notas de todos os alunos de uma turma que você quer descrever. Se os números representam um grupo maior, escolha amostral."
+    },
+    {
+      "q": "O que significa um desvio padrão igual a zero?",
+      "a": "Todos os valores são idênticos, então nenhum deles difere da média."
+    },
+    {
+      "q": "Por que as diferenças são elevadas ao quadrado?",
+      "a": "Sem isso, as distâncias acima e abaixo da média se anulariam, dando zero. Elevar ao quadrado também dá mais peso aos valores distantes da média."
+    },
+    {
+      "q": "Qual é a diferença entre variância e desvio padrão?",
+      "a": "A variância é a média dos quadrados das distâncias e tem unidades ao quadrado. O desvio padrão é a raiz quadrada dela, por isso é medido na mesma unidade dos dados."
+    }
+  ]
+}

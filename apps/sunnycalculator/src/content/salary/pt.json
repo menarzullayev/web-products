@@ -1,0 +1,79 @@
+{
+  "slug": "calculadora-de-salario",
+  "name": "Salário",
+  "tag": "Salário por hora, semana, mês e ano",
+  "search": [
+    "ordenado",
+    "remuneração",
+    "valor da hora",
+    "renda anual",
+    "salário por hora",
+    "contracheque",
+    "quanto ganho"
+  ],
+  "title": "Calculadora de salário: por hora, mensal e anual",
+  "description": "Converta o salário entre hora, dia, semana, quinzena, mês e ano com suas próprias horas, dias e semanas pagas. Apenas valores brutos.",
+  "h1": "Calculadora de salário",
+  "lede": "Digite um valor e o período a que ele se refere para ver o equivalente nos demais períodos. Os valores são brutos: os impostos não estão incluídos.",
+  "labels": {
+    "field.amount": "Valor do salário",
+    "field.per": "Pago por",
+    "field.hours": "Horas por semana",
+    "field.days": "Dias por semana",
+    "field.weeks": "Semanas pagas por ano",
+    "hint.weeks": "Inclua as férias pagas e exclua o período sem pagamento",
+    "opt.per.hour": "Hora",
+    "opt.per.day": "Dia",
+    "opt.per.week": "Semana",
+    "opt.per.month": "Mês",
+    "opt.per.year": "Ano",
+    "out.year": "Por ano",
+    "out.month": "Por mês",
+    "out.fortnight": "A cada duas semanas",
+    "out.week": "Por semana",
+    "out.day": "Por dia",
+    "out.hour": "Por hora",
+    "cap.year": "Salário bruto por ano, antes dos impostos",
+    "step.year": "Converta o seu valor no salário de um ano inteiro.",
+    "step.month": "Divida o ano em 12 meses.",
+    "step.fortnight": "Divida o ano em 26 períodos de duas semanas.",
+    "step.week": "Divida o valor anual pelo número de semanas pagas.",
+    "step.day": "Divida o valor semanal pelos dias trabalhados na semana.",
+    "step.hour": "Divida o valor semanal pelas horas trabalhadas na semana."
+  },
+  "how": {
+    "text": [
+      "Toda conversão passa pelo salário anual Y. A partir do valor por hora h, multiplique pelas horas semanais H e pelas semanas pagas no ano W. O valor por dia é multiplicado pelos dias por semana e por W, o valor semanal por W e o salário mensal por doze.",
+      "O valor mensal M e o valor de duas semanas F distribuem o ano igualmente em doze meses ou em vinte e seis pagamentos, mesmo que os meses tenham durações diferentes.",
+      "O valor semanal w corresponde a uma semana paga. N é o número de dias trabalhados na semana, então D é o valor de um dia e h o valor de uma hora. Todos os valores são brutos, antes do imposto de renda e de outros descontos."
+    ]
+  },
+  "example": {
+    "text": [
+      "Um emprego paga {amount} por hora, com {hours} horas por semana e {weeks} semanas por ano.",
+      "Isso dá {year} por ano, ou {month} por mês e {week} por semana, antes dos impostos."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Quantas horas de trabalho há em um ano?",
+      "a": "Uma jornada semanal de [[40]] horas ao longo de [[52]] semanas dá [[2080]] horas, ou cerca de [[173.33]] horas por mês. O seu total será menor se algumas semanas não forem pagas."
+    },
+    {
+      "q": "Como converter rapidamente o valor da hora em salário anual?",
+      "a": "Para [[40]] horas semanais, dobre o valor da hora e acrescente três zeros para uma resposta aproximada. O fator exato é [[2080]], portanto [[$25]] por hora são [[$52000]] por ano."
+    },
+    {
+      "q": "Receber a cada duas semanas é o mesmo que receber duas vezes por mês?",
+      "a": "Não. A cada duas semanas são [[26]] pagamentos por ano; duas vezes por mês são [[24]]. Com [[$52000]] por ano, isso dá [[$2000]] contra [[$2166.67]] por pagamento."
+    },
+    {
+      "q": "Quanto desse valor vai sobrar no meu bolso?",
+      "a": "Menos do que o mostrado. O imposto de renda, as contribuições sociais e outros descontos dependem do seu país e da sua situação pessoal, e esta calculadora não os subtrai."
+    },
+    {
+      "q": "Férias e feriados mudam o resultado?",
+      "a": "Quando são pagos, não: mantenha-os nas semanas pagas. As semanas não pagas devem ser retiradas, o que reduz o total anual de quem recebe por hora, dia ou semana."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "calorie-calculator",
+  "name": "Calories",
+  "tag": "Daily energy and resting energy",
+  "search": [
+    "tdee",
+    "bmr",
+    "kcal",
+    "diet",
+    "energy",
+    "calories per day"
+  ],
+  "title": "Calorie Calculator: Daily Maintenance Energy",
+  "description": "Estimate the energy an adult uses in a day and at rest with the Mifflin-St Jeor equation, in kilocalories and kilojoules, metric or imperial.",
+  "h1": "Calorie Calculator",
+  "lede": "Enter sex, age, height, weight and activity level to estimate how much energy a day keeps body weight about the same.",
+  "labels": {
+    "field.sex": "Sex used by the equation",
+    "field.age": "Age (years)",
+    "field.height": "Height",
+    "field.weight": "Weight",
+    "field.activity": "Activity level",
+    "opt.sex.female": "Female",
+    "opt.sex.male": "Male",
+    "opt.activity.sedentary": "Sedentary: little or no exercise",
+    "opt.activity.light": "Light: exercise 1–3 days a week",
+    "opt.activity.moderate": "Moderate: exercise 3–5 days a week",
+    "opt.activity.active": "Active: exercise 6–7 days a week",
+    "opt.activity.very": "Very active: hard daily exercise or physical job",
+    "band.sedentary": "Sedentary",
+    "band.light": "Light activity",
+    "band.moderate": "Moderate activity",
+    "band.active": "Active",
+    "band.very": "Very active",
+    "out.maintenance": "Daily maintenance energy (kcal)",
+    "out.maintenanceKj": "Daily maintenance energy (kJ)",
+    "out.bmr": "Resting energy, BMR (kcal)",
+    "out.bmrKj": "Resting energy, BMR (kJ)",
+    "cap.maintenance": "About {maintenance} kcal a day, of which {bmr} kcal at rest",
+    "step.bmr": "Estimate resting energy from weight in kg, height in cm and age in years.",
+    "step.activity": "Multiply by the factor for the activity level.",
+    "err.outOfRange": "The equation does not work for this combination of height, weight and age.",
+    "note.scale": "Daily energy in kcal for the same person at other activity levels. The limits lie halfway between the levels."
+  },
+  "how": {
+    "tex": [
+      "R = 10w + 6.25h - 5a + s",
+      "E = R \\cdot f"
+    ],
+    "text": [
+      "Resting energy R comes from the equation published by Mifflin, St Jeor and colleagues in 1990. Here w is weight in kilograms, h is height in centimetres, a is age in years, and s is 5 for males and −161 for females.",
+      "Daily energy E is R multiplied by an activity factor f: [[1.2]] sedentary, [[1.375]] light, [[1.55]] moderate, [[1.725]] active and [[1.9]] very active. One kilocalorie is [[4.184]] kilojoules.",
+      "This is an average for groups of people. An individual's real resting energy often differs by 10% or more, and the activity factor is a rough choice. The equation does not apply during pregnancy or breastfeeding, or to anyone under 18."
+    ]
+  },
+  "example": {
+    "text": [
+      "Sex: {sex}. Age: {age}. Height: {height}. Weight: {weight}. Activity: {activity}.",
+      "The estimated resting energy is {bmr} kcal. With the activity factor, daily maintenance energy is about {maintenance} kcal, or {maintenanceKj} kJ."
+    ]
+  },
+  "faq": [
+    {
+      "q": "What is the difference between resting and maintenance energy?",
+      "a": "Resting energy is what the body uses while awake and at rest, for breathing, circulation and keeping warm. Maintenance energy adds movement, exercise and digestion."
+    },
+    {
+      "q": "How accurate is the result?",
+      "a": "Treat it as a starting estimate. Body composition, illness, medicines and genetics all change energy use. Measuring oxygen consumption in a clinic is far more precise."
+    },
+    {
+      "q": "Which activity level should I choose?",
+      "a": "Think of a typical week, including work and daily movement. If you are between two levels, compare both results to see how much the choice matters."
+    },
+    {
+      "q": "Why does the equation ask for sex?",
+      "a": "On average, males and females of the same size and age differ in body composition, and the study fitted a separate constant for each. It cannot describe every individual."
+    }
+  ]
+}

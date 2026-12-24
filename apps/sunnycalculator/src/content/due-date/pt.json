@@ -1,0 +1,73 @@
+{
+  "slug": "calculadora-de-data-do-parto",
+  "name": "Data do parto",
+  "tag": "Data provável do parto e datas da gravidez",
+  "search": [
+    "gravidez",
+    "bebê",
+    "parto",
+    "concepção",
+    "semanas de gestação",
+    "dpp",
+    "quando nasce",
+    "grávida"
+  ],
+  "title": "Calculadora de data provável do parto: DUM, concepção ou FIV",
+  "description": "Estime a data provável do parto pela última menstruação, pela concepção ou pela transferência de embrião (FIV), com os trimestres e as 37 semanas.",
+  "h1": "Calculadora de data provável do parto",
+  "lede": "Escolha o que você sabe, informe a data e veja a data provável do parto com as principais datas da gravidez.",
+  "labels": {
+    "mode.lmp": "Menstruação",
+    "mode.conception": "Concepção",
+    "mode.ivf": "FIV",
+    "field.lmp": "1º dia da última menstruação",
+    "field.cycle": "Duração do ciclo (dias)",
+    "field.conception": "Data da concepção",
+    "field.transfer": "Data da transferência",
+    "field.embryo": "Idade do embrião",
+    "opt.embryo.3": "Dia 3",
+    "opt.embryo.5": "Dia 5",
+    "out.due": "Data provável do parto",
+    "out.conceived": "Concepção estimada",
+    "out.trimester1": "Fim do primeiro trimestre",
+    "out.trimester2": "Fim do segundo trimestre",
+    "out.term": "37 semanas completas",
+    "cap.lmp": "Calculada pela menstruação iniciada em {lmp}",
+    "cap.conception": "Calculada pela concepção em {conception}",
+    "cap.ivf": "Calculada pela transferência em {transfer}",
+    "step.lmp": "Some 280 dias ao primeiro dia da menstruação e depois corrija pela duração do ciclo.",
+    "step.conception": "Some 266 dias, ou seja, 38 semanas, à data da concepção.",
+    "step.ivf": "Some 266 dias à data da transferência e subtraia a idade do embrião."
+  },
+  "how": {
+    "text": [
+      "D é a data provável do parto, L é o primeiro dia da última menstruação (DUM) e c é a duração do ciclo em dias. Com um ciclo de 28 dias, esta é a chamada regra de Naegele: 40 semanas a partir da menstruação.",
+      "C é a data da concepção. A partir da concepção, a gravidez é contada como 38 semanas, ou 266 dias.",
+      "T é a data da transferência do embrião e e é a idade do embrião em dias, 3 ou 5. As datas dos trimestres e das 37 semanas são contadas a partir do dia que fica 280 dias antes da data provável do parto."
+    ]
+  },
+  "example": {
+    "text": [
+      "A última menstruação começou em {lmp} e o ciclo habitual é de {cycle} dias.",
+      "A data provável do parto é {due}. O primeiro trimestre termina em {trimester1}, e as 37 semanas se completam em {term}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "O bebê vai nascer na data provável?",
+      "a": "Provavelmente não nesse dia exato: só cerca de 1 em cada 20 bebês nasce nele. É comum o parto ocorrer nas semanas anteriores ou posteriores, então a data marca o meio de um intervalo."
+    },
+    {
+      "q": "Por que o ultrassom pode indicar uma data diferente?",
+      "a": "A contagem pela menstruação presume quando ocorreu a ovulação, o que varia. Um ultrassom no início da gravidez, medido por um profissional, é mais preciso, e a data pode ser atualizada depois dele."
+    },
+    {
+      "q": "Por que as semanas de gravidez são contadas a partir da última menstruação?",
+      "a": "O primeiro dia da menstruação geralmente é conhecido, já o dia da concepção muitas vezes não é. Por isso, a semana 1 começa cerca de duas semanas antes da concepção."
+    },
+    {
+      "q": "E se o meu ciclo for irregular ou eu não lembrar a data?",
+      "a": "Nesse caso, o cálculo pela menstruação não é confiável. Um médico ou uma enfermeira obstetra pode datar a gravidez com um exame de ultrassom."
+    }
+  ]
+}

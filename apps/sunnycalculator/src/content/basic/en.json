@@ -1,0 +1,63 @@
+{
+  "slug": "basic-calculator",
+  "name": "Basic calculator",
+  "tag": "Add, subtract, multiply, divide",
+  "search": [
+    "simple calculator",
+    "add",
+    "subtract",
+    "multiply",
+    "divide",
+    "plus minus",
+    "arithmetic",
+    "percent key"
+  ],
+  "title": "Basic Calculator Online with Percent and Brackets",
+  "description": "A free basic calculator for sums, differences, products and quotients, with percent and brackets. The whole expression stays visible while you type.",
+  "h1": "Basic Calculator",
+  "lede": "Type a whole calculation on the keypad or your keyboard and check it before you trust the answer.",
+  "labels": {
+    "field.expr": "Calculation",
+    "err.syntax": "This calculation cannot be read. Check the signs and brackets.",
+    "err.incomplete": "Keep typing: the calculation is not finished yet.",
+    "err.factorial": "A factorial needs a whole number from 0 to 170.",
+    "note.percentAdded": "The percentage is taken from the number before it: {amount} was added to {base}.",
+    "note.percentOff": "The percentage is taken from the number before it: {amount} was subtracted from {base}."
+  },
+  "how": {
+    "tex": [
+      "a + b \\cdot c = a + (b \\cdot c)",
+      "a + p\\% = a \\cdot \\left(1 + \\frac{p}{100}\\right)",
+      "a - p\\% = a \\cdot \\left(1 - \\frac{p}{100}\\right)"
+    ],
+    "text": [
+      "Multiplication and division are done before addition and subtraction, and brackets are done first of all. In the first formula a, b and c are any numbers.",
+      "When a percentage p follows a plus or minus sign, it means that share of the amount a before it. This is what the second and third formulas show. Anywhere else the percent sign divides the number by [[100]].",
+      "The arithmetic is decimal, so a sum such as [[0.1]] + [[0.2]] gives exactly [[0.3]]."
+    ]
+  },
+  "example": {
+    "text": [
+      "A club orders [[48]] shirts at [[12.5]] each and pays [[20]] for delivery. The calculation is {expr}.",
+      "The multiplication is done first, then the delivery is added. The total is {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Why does 2 + 3 × 4 give 14 and not 20?",
+      "a": "Multiplication comes before addition, so 3 × 4 is worked out first and 2 is added to 12. Write (2 + 3) × 4 if you want the addition first."
+    },
+    {
+      "q": "How does the percent key work?",
+      "a": "After plus or minus it takes a share of the number on the left: [[200]] + 10% is [[220]]. After a multiplication sign it is a plain fraction: [[200]] × 10% is 20."
+    },
+    {
+      "q": "Do I have to close every bracket?",
+      "a": "Closing brackets at the very end may be left out. A closing bracket that has no opening one is reported as a mistake."
+    },
+    {
+      "q": "Why is dividing by zero not allowed?",
+      "a": "Division asks how many times the divisor fits into a number. No count of zeros adds up to anything but zero, so there is no answer to give."
+    }
+  ]
+}

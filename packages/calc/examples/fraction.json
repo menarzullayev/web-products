@@ -1,0 +1,56 @@
+{
+  "source": {
+    "name": "OpenStax: Prealgebra 2e, 4.5 Add and Subtract Fractions with Different Denominators",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/4-5-add-and-subtract-fractions-with-different-denominators",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "calc",
+        "n1": "3",
+        "d1": "4",
+        "op": "add",
+        "n2": "2",
+        "d2": "3"
+      },
+      "expect": {
+        "result": "17/12",
+        "decimal": "1.416667"
+      }
+    },
+    {
+      "raw": {
+        "mode": "calc",
+        "n1": "1",
+        "d1": "4",
+        "op": "sub",
+        "n2": "1",
+        "d2": "2"
+      },
+      "expect": {
+        "result": "−1/4",
+        "decimal": "-0.25"
+      }
+    },
+    {
+      "raw": {
+        "mode": "simplify",
+        "n": "42",
+        "d": "56"
+      },
+      "expect": {
+        "result": "3/4"
+      }
+    },
+    {
+      "raw": {
+        "mode": "decimal",
+        "value": "0.375"
+      },
+      "expect": {
+        "result": "3/8"
+      }
+    }
+  ]
+}

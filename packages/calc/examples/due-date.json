@@ -1,0 +1,58 @@
+{
+  "source": {
+    "name": "ACOG Committee Opinion 700: Methods for Estimating the Due Date (copy hosted by University of Iowa)",
+    "url": "https://www.healthcare.uiowa.edu/familymedicine/fpinfo/OB/OB2017/ACOG%20redating%20gestational%20age.pdf",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "lmp",
+        "lmp": "2026-11-01",
+        "cycle": "28"
+      },
+      "expect": {
+        "due": "2027-08-08"
+      }
+    },
+    {
+      "raw": {
+        "mode": "lmp",
+        "lmp": "2027-05-20",
+        "cycle": "35"
+      },
+      "expect": {
+        "due": "2028-03-02"
+      }
+    },
+    {
+      "raw": {
+        "mode": "ivf",
+        "transfer": "2026-11-01",
+        "embryo": "5"
+      },
+      "expect": {
+        "due": "2027-07-20"
+      }
+    },
+    {
+      "raw": {
+        "mode": "ivf",
+        "transfer": "2027-06-10",
+        "embryo": "3"
+      },
+      "expect": {
+        "due": "2028-02-28"
+      }
+    },
+    {
+      "raw": {
+        "mode": "conception",
+        "conception": "2026-11-15"
+      },
+      "expect": {
+        "due": "2027-08-08"
+      }
+    }
+  ]
+}

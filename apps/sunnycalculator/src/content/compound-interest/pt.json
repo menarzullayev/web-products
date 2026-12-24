@@ -1,0 +1,82 @@
+{
+  "slug": "calculadora-de-juros-compostos",
+  "name": "Juros compostos",
+  "tag": "Rendimento com aportes mensais",
+  "search": [
+    "investimento",
+    "juros sobre juros",
+    "rendimento",
+    "aplicação",
+    "quanto rende",
+    "simulador de investimentos",
+    "apy"
+  ],
+  "title": "Calculadora de juros compostos com aportes mensais",
+  "description": "Veja como um valor inicial e aportes mensais crescem com juros compostos, com capitalização anual até diária, tabela e gráfico ano a ano.",
+  "h1": "Calculadora de juros compostos",
+  "lede": "Informe quanto você já tem, quanto investe por mês e a taxa anual para ver o saldo no fim do período.",
+  "labels": {
+    "field.principal": "Valor inicial",
+    "field.monthly": "Aporte mensal",
+    "field.rate": "Taxa de juros anual",
+    "field.years": "Prazo",
+    "field.freq": "Capitalização dos juros",
+    "hint.monthly": "Feito no fim de cada mês",
+    "opt.freq.yearly": "Anual",
+    "opt.freq.halfYearly": "Semestral",
+    "opt.freq.quarterly": "Trimestral",
+    "opt.freq.monthly": "Mensal",
+    "opt.freq.daily": "Diária (365)",
+    "out.balance": "Valor final",
+    "out.deposited": "Total investido",
+    "out.interest": "Total em juros",
+    "out.effective": "Taxa anual efetiva",
+    "cap.balance": "Saldo no fim do período (anos: {years})",
+    "step.rate": "Encontre a taxa mensal que rende o mesmo que a capitalização escolhida.",
+    "step.balance": "Leve o valor inicial e cada aporte mensal, com juros, até o fim do período.",
+    "step.interest": "Subtraia o dinheiro que você colocou para obter os juros.",
+    "col.year": "Ano",
+    "col.deposited": "Investido",
+    "col.interest": "Juros",
+    "col.balance": "Saldo",
+    "axis.year": "Ano",
+    "ser.deposited": "Investido",
+    "ser.interest": "Juros",
+    "err.months": "O prazo deve ser um número inteiro de meses."
+  },
+  "how": {
+    "text": [
+      "Juros compostos significam que os juros são somados ao saldo e depois também rendem juros. Aqui, r é a taxa anual e n é quantas vezes por ano os juros são creditados. Como os aportes são mensais, a primeira fórmula converte esses dados em uma taxa mensal equivalente i.",
+      "Na segunda fórmula, P é o valor inicial, d é o aporte mensal, m é o número de meses e A é o saldo final. Cada aporte é feito no fim do respectivo mês. Com taxa zero, o saldo é simplesmente P mais d vezes m.",
+      "A terceira fórmula dá a taxa anual efetiva E, que é o rendimento de um ano completo já com a capitalização. Use-a para comparar ofertas com períodos de capitalização diferentes."
+    ]
+  },
+  "example": {
+    "text": [
+      "Você começa com {principal}, investe {monthly} no fim de cada mês e recebe {rate} ao ano. Prazo em anos: {years}.",
+      "No total, você investe {deposited}; o saldo chega a {balance}, dos quais {interest} são juros."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Qual é a diferença entre juros compostos e juros simples?",
+      "a": "Os juros simples incidem apenas sobre o valor inicial. [[$1000]] a [[5]]% por [[10]] anos viram [[$1500]] com juros simples e [[$1628.89]] com juros compostos capitalizados anualmente."
+    },
+    {
+      "q": "A capitalização diária faz muita diferença?",
+      "a": "Menos do que a maioria das pessoas imagina. [[$1000]] a [[5]]% por [[10]] anos viram [[$1628.89]] com capitalização anual e [[$1648.66]] com capitalização diária. A taxa e o número de anos pesam muito mais."
+    },
+    {
+      "q": "Em quanto tempo o meu dinheiro dobra?",
+      "a": "Para uma estimativa rápida, divida [[72]] pela taxa anual. A [[6]]%, isso dá cerca de [[12]] anos. A regra supõe capitalização anual e nenhum novo aporte, e funciona melhor com taxas moderadas."
+    },
+    {
+      "q": "O resultado considera impostos, taxas e inflação?",
+      "a": "Não. O imposto sobre os rendimentos e as taxas da conta reduzem o saldo, e a inflação reduz o que ele pode comprar. Para ter uma ideia do poder de compra, subtraia a inflação esperada da taxa de juros, como aproximação."
+    },
+    {
+      "q": "E se eu fizer os aportes no início de cada mês?",
+      "a": "Nesse caso, cada aporte rende um mês a mais, então os aportes e os juros sobre eles chegam a (1 + i) vezes o valor calculado aqui, em que i é a taxa mensal."
+    }
+  ]
+}

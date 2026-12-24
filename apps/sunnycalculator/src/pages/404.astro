@@ -1,0 +1,12 @@
+---
+import Cards from '../components/Cards.astro';
+import { uiText } from '../content.ts';
+import Layout from '../layouts/Layout.astro';
+import { CALCULATORS } from '../manifest.ts';
+const t = uiText('en') as Record<'notFound' | 'notFoundText', string>;
+---
+<Layout lang="en" page={null} title={`${t.notFound} – SunnyCalculator`} description={t.notFoundText}>
+  <h1>{t.notFound}</h1>
+  <p class="lede">{t.notFoundText}</p>
+  <Cards ids={CALCULATORS.map((c) => c.id)} lang="en" />
+</Layout>

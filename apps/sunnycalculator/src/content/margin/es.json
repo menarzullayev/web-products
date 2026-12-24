@@ -1,0 +1,74 @@
+{
+  "slug": "calculadora-de-margen",
+  "name": "Margen",
+  "tag": "Margen de beneficio, markup y precio",
+  "search": [
+    "markup",
+    "ganancia",
+    "precio de venta",
+    "margen bruto",
+    "precio de costo",
+    "rentabilidad",
+    "recargo"
+  ],
+  "title": "Calculadora de margen: margen de beneficio y markup",
+  "description": "Calcular el margen de beneficio y el markup a partir del coste y el precio, o hallar el precio de venta para el margen o markup deseado, paso a paso.",
+  "h1": "Calculadora de margen de beneficio",
+  "lede": "Para comprobar cuánto se gana con una venta o fijar un precio según el margen o el markup necesario.",
+  "labels": {
+    "mode.margin": "Margen",
+    "mode.price": "Por margen",
+    "mode.markup": "Por markup",
+    "field.cost": "Coste",
+    "field.price": "Precio de venta",
+    "field.margin": "Margen deseado",
+    "field.markup": "Markup",
+    "out.margin": "Margen",
+    "out.price": "Precio de venta",
+    "out.profit": "Beneficio",
+    "out.markup": "Markup",
+    "cap.margin": "Coste {cost}, precio {price}: el margen es del {margin}",
+    "cap.price": "Para un margen del {margin} con un coste de {cost}, cobrar {price}",
+    "cap.markup": "Un markup del {markup} sobre {cost} da un precio de {price}",
+    "step.profit": "Restar el coste al precio.",
+    "step.margin": "Dividir el beneficio entre el precio y multiplicar por 100.",
+    "step.markup": "Dividir el beneficio entre el coste y multiplicar por 100.",
+    "step.fromMargin": "Dividir el coste entre la proporción del precio que no es beneficio.",
+    "step.fromMarkup": "Añadir al coste la parte del markup.",
+    "err.marginMax": "El margen debe ser inferior al 100%.",
+    "note.loss": "El precio está por debajo del coste, así que esta venta genera pérdidas.",
+    "note.noMarkup": "El markup se mide respecto al coste, así que no está definido cuando el coste es 0.",
+    "note.noMargin": "El margen se mide respecto al precio, así que no está definido cuando el precio es 0."
+  },
+  "how": {
+    "text": [
+      "C es el coste, P es el precio de venta, m es el margen y k es el markup. El beneficio P − C es el mismo en ambas medidas.",
+      "Lo que cambia es la base. El margen es la parte del precio de venta que es beneficio. El markup, o recargo sobre el coste, es el beneficio como parte del coste. Cuando hay beneficio, el markup es la mayor de las dos cifras.",
+      "Para fijar el precio a partir de un margen, se divide el coste entre la proporción del precio que ocupa el coste. Para fijarlo a partir de un markup, se añade ese porcentaje del coste."
+    ]
+  },
+  "example": {
+    "text": [
+      "Un artículo cuesta {cost} y se vende por {price}.",
+      "El beneficio es {profit}. Es un margen del {margin} y un markup del {markup}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre margen y markup?",
+      "a": "Ambos usan el mismo beneficio. El margen lo divide entre el precio de venta y el markup, entre el coste. Comprar a [[60]] y vender a [[100]] es un margen del [[40]]% y un markup de alrededor del [[66.7]]%."
+    },
+    {
+      "q": "¿Cómo se convierte el markup en margen?",
+      "a": "Se divide el markup entre [[100]] más el markup y se multiplica por [[100]]. Un markup del [[50]]% es [[50]] dividido entre [[150]], un margen de cerca del [[33.3]]%."
+    },
+    {
+      "q": "¿Por qué el margen no puede llegar al [[100]]%?",
+      "a": "Un margen del [[100]]% significa que todo el precio es beneficio, lo que solo es posible si el artículo no cuesta nada. Con cualquier coste mayor que cero, el margen queda por debajo del [[100]]%."
+    },
+    {
+      "q": "¿Es margen bruto o margen neto?",
+      "a": "Depende de lo que se cuente como coste. Solo con el coste de compra o de producción, es un margen bruto. Para acercarse al margen neto, hay que incluir alquiler, sueldos, comisiones y otros gastos."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "average-calculator",
+  "name": "Average",
+  "tag": "Mean, median, mode and range",
+  "search": [
+    "mean",
+    "median",
+    "mode",
+    "range",
+    "arithmetic mean"
+  ],
+  "title": "Average Calculator: Mean, Median, Mode and Range",
+  "description": "Paste a list of numbers to get the mean, median, mode, sum, count, smallest and largest value and range, with the working for the mean and median.",
+  "h1": "Average Calculator",
+  "lede": "Type or paste your numbers, separated by spaces, semicolons or new lines.",
+  "labels": {
+    "field.values": "Numbers",
+    "out.result": "Mean",
+    "out.median": "Median",
+    "out.mode": "Mode",
+    "out.sum": "Sum",
+    "out.count": "Count",
+    "out.smallest": "Smallest",
+    "out.largest": "Largest",
+    "out.range": "Range",
+    "cap.mean": "The mean of {count} values is {result}",
+    "txt.noMode": "No mode",
+    "step.mean": "Divide the sum of the values by how many there are.",
+    "step.sort": "Put the values in order from smallest to largest.",
+    "step.medianOdd": "The count is odd, so the median is the value in the middle.",
+    "step.medianEven": "The count is even, so the median is halfway between the two middle values."
+  },
+  "how": {
+    "tex": [
+      "\\bar{x} = \\frac{x_1 + x_2 + \\dots + x_n}{n}",
+      "\\tilde{x} = x_{(\\frac{n+1}{2})}",
+      "\\tilde{x} = \\frac{x_{(n/2)} + x_{(n/2+1)}}{2}",
+      "R = x_{(n)} - x_{(1)}"
+    ],
+    "text": [
+      "The mean adds all n values, written x, and shares the total equally among them.",
+      "The median is the middle of the ordered list, where the number in brackets is the position after sorting. The second formula is for an odd n and the third for an even n.",
+      "The range R is the gap between the largest and the smallest value. The mode, which needs no formula, is whichever value appears most often; a list can have several."
+    ]
+  },
+  "example": {
+    "text": [
+      "Six students scored {values} points on a short quiz.",
+      "The points add up to {sum}, and {sum} divided by {count} gives a mean of {result}. The median is {median} and the range is {range}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Which should I use, the mean or the median?",
+      "a": "Use the median when a few values are far from the rest, as with incomes or house prices. The mean suits data without such extremes, and it is the one to use when the total matters."
+    },
+    {
+      "q": "Is the average the same as the mean?",
+      "a": "In everyday speech, yes. In statistics, average can also refer to the median or the mode, so say which one you report."
+    },
+    {
+      "q": "What if no number appears twice?",
+      "a": "Then the list has no mode. This calculator says so instead of listing every value."
+    },
+    {
+      "q": "Can I average averages?",
+      "a": "Only when the groups are the same size. Otherwise multiply each average by the size of its group, add the products and divide by the total number of values."
+    }
+  ]
+}

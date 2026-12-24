@@ -1,0 +1,78 @@
+{
+  "slug": "calculadora-de-desconto",
+  "name": "Desconto",
+  "tag": "Preço com desconto, % e preço original",
+  "search": [
+    "promoção",
+    "liquidação",
+    "preço com desconto",
+    "cupom",
+    "compras",
+    "oferta",
+    "quanto economizo",
+    "black friday"
+  ],
+  "title": "Calculadora de desconto: preço final e porcentagem",
+  "description": "Calcule o preço com desconto, a porcentagem de desconto entre dois preços ou o preço original. Aceita um segundo desconto sobre o primeiro.",
+  "h1": "Calculadora de desconto",
+  "lede": "Veja quanto um produto em promoção realmente custa e quanto dinheiro fica no seu bolso.",
+  "labels": {
+    "mode.price": "Preço final",
+    "mode.percent": "% de desconto",
+    "mode.original": "Preço original",
+    "field.price": "Preço original",
+    "field.sale": "Preço com desconto",
+    "field.percent": "Desconto",
+    "field.extra": "Desconto extra",
+    "hint.extra": "Opcional. Aplicado sobre o preço já reduzido.",
+    "out.final": "Preço final",
+    "out.save": "Você economiza",
+    "out.total": "Desconto total",
+    "out.off": "Desconto",
+    "out.original": "Preço sem desconto",
+    "cap.price": "{price} com {percent} de desconto sai por {final}",
+    "cap.extra": "{price} com {percent} de desconto e depois mais {extra} sai por {final}",
+    "cap.percent": "De {price} para {sale}, o desconto é de {off}",
+    "cap.original": "Se o preço é {sale} após {percent} de desconto, o original era {original}",
+    "step.price": "Retire do preço a parte correspondente ao desconto.",
+    "step.first": "Aplique o primeiro desconto.",
+    "step.second": "Aplique o desconto extra ao preço reduzido.",
+    "step.save": "Subtraia o preço com desconto do preço original.",
+    "step.off": "Divida a economia pelo preço original e multiplique por 100.",
+    "step.original": "Divida o preço com desconto pela fração do preço que sobrou.",
+    "step.saved": "Subtraia o preço com desconto para obter a economia.",
+    "err.higher": "O preço com desconto é maior que o preço original.",
+    "err.full": "Com 100% de desconto, não é possível calcular o preço original."
+  },
+  "how": {
+    "text": [
+      "P é o preço antes da promoção, S é o preço que você paga, d é o desconto e e é um desconto extra. Deixe e em zero quando houver apenas uma redução.",
+      "Para fazer a conta de trás para frente a partir da etiqueta, divida a economia P − S pelo preço antigo P. A base da porcentagem é sempre o preço antigo.",
+      "A terceira fórmula reconstrói o preço antigo a partir do preço com desconto. Somar a porcentagem de desconto de volta sobre S dá um número menor que o correto, porque essa porcentagem foi calculada sobre P, e não sobre S."
+    ]
+  },
+  "example": {
+    "text": [
+      "Um par de sapatos custa {price} e está com {percent} de desconto.",
+      "O preço a pagar é {final}, então você economiza {save}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "[[20]]% de desconto mais [[10]]% extra é o mesmo que [[30]]% de desconto?",
+      "a": "Não. Os [[10]]% extras são calculados sobre o preço já reduzido. Em [[100]], o primeiro desconto deixa [[80]] e o segundo deixa [[72]], ou seja, [[28]]% de desconto no total."
+    },
+    {
+      "q": "A ordem de dois descontos percentuais faz diferença?",
+      "a": "Não, porque os dois fatores são multiplicados. Já um desconto em valor fixo combinado com um percentual é diferente: nesse caso, a ordem muda o resultado."
+    },
+    {
+      "q": "Como descobrir o preço antes do desconto?",
+      "a": "Divida o preço com desconto por um menos o desconto em forma decimal. Um preço de [[60]] após [[25]]% de desconto é [[60]] dividido por [[0.75]], o que dá [[80]]."
+    },
+    {
+      "q": "O resultado inclui o imposto sobre vendas?",
+      "a": "Não. O resultado é o preço com desconto a partir do valor que você informou. Se os seus preços são exibidos sem imposto, some o imposto ao preço com desconto depois."
+    }
+  ]
+}

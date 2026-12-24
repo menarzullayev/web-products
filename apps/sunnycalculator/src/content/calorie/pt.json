@@ -1,0 +1,78 @@
+{
+  "slug": "calculadora-de-calorias",
+  "name": "Calorias",
+  "tag": "Gasto calórico diário e em repouso",
+  "search": [
+    "tdee",
+    "tmb",
+    "metabolismo basal",
+    "kcal",
+    "dieta",
+    "gasto calórico",
+    "calorias diárias",
+    "emagrecer"
+  ],
+  "title": "Calculadora de calorias: gasto calórico diário",
+  "description": "Estime a energia que um adulto gasta por dia e em repouso com a equação de Mifflin-St Jeor, em quilocalorias e quilojoules, métrico ou imperial.",
+  "h1": "Calculadora de calorias",
+  "lede": "Informe sexo, idade, altura, peso e nível de atividade para estimar quanta energia por dia mantém o peso mais ou menos estável.",
+  "labels": {
+    "field.sex": "Sexo usado na equação",
+    "field.age": "Idade (anos)",
+    "field.height": "Altura",
+    "field.weight": "Peso",
+    "field.activity": "Nível de atividade",
+    "opt.sex.female": "Feminino",
+    "opt.sex.male": "Masculino",
+    "opt.activity.sedentary": "Sedentário: pouco ou nenhum exercício",
+    "opt.activity.light": "Leve: exercício 1–3 dias/semana",
+    "opt.activity.moderate": "Moderado: exercício 3–5 dias/semana",
+    "opt.activity.active": "Ativo: exercício 6–7 dias/semana",
+    "opt.activity.very": "Muito ativo: exercício diário intenso ou trabalho físico",
+    "band.sedentary": "Sedentário",
+    "band.light": "Atividade leve",
+    "band.moderate": "Atividade moderada",
+    "band.active": "Ativo",
+    "band.very": "Muito ativo",
+    "out.maintenance": "Gasto diário de manutenção (kcal)",
+    "out.maintenanceKj": "Gasto diário de manutenção (kJ)",
+    "out.bmr": "Gasto em repouso, TMB (kcal)",
+    "out.bmrKj": "Gasto em repouso, TMB (kJ)",
+    "cap.maintenance": "Cerca de {maintenance} kcal por dia, sendo {bmr} kcal em repouso",
+    "step.bmr": "Estime o gasto em repouso a partir do peso em kg, da altura em cm e da idade em anos.",
+    "step.activity": "Multiplique pelo fator do nível de atividade.",
+    "err.outOfRange": "A equação não funciona para esta combinação de altura, peso e idade.",
+    "note.scale": "Energia diária em kcal da mesma pessoa em outros níveis de atividade. Os limites ficam no meio entre os níveis."
+  },
+  "how": {
+    "text": [
+      "O gasto em repouso R vem da equação publicada por Mifflin, St Jeor e colegas em 1990. Aqui, w é o peso em quilogramas, h é a altura em centímetros, a é a idade em anos e s é 5 para homens e −161 para mulheres.",
+      "O gasto diário E é R multiplicado por um fator de atividade f: [[1.2]] sedentário, [[1.375]] leve, [[1.55]] moderado, [[1.725]] ativo e [[1.9]] muito ativo. Uma quilocaloria equivale a [[4.184]] quilojoules.",
+      "Trata-se de uma média para grupos de pessoas. O gasto em repouso real de um indivíduo muitas vezes difere em 10% ou mais, e o fator de atividade é uma escolha aproximada. A equação não se aplica durante a gravidez ou a amamentação, nem a menores de 18 anos."
+    ]
+  },
+  "example": {
+    "text": [
+      "Sexo: {sex}. Idade: {age}. Altura: {height}. Peso: {weight}. Atividade: {activity}.",
+      "O gasto em repouso estimado é de {bmr} kcal. Com o fator de atividade, o gasto diário de manutenção é de cerca de {maintenance} kcal, ou {maintenanceKj} kJ."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Qual é a diferença entre o gasto em repouso e o de manutenção?",
+      "a": "O gasto em repouso (taxa metabólica basal, TMB) é o que o corpo usa acordado e parado, para respirar, fazer o sangue circular e se manter aquecido. O gasto de manutenção acrescenta o movimento, o exercício e a digestão."
+    },
+    {
+      "q": "Qual é a precisão do resultado?",
+      "a": "Use-o como uma estimativa inicial. Composição corporal, doenças, medicamentos e genética alteram o gasto de energia. Medir o consumo de oxigênio em uma clínica é muito mais preciso."
+    },
+    {
+      "q": "Que nível de atividade devo escolher?",
+      "a": "Pense em uma semana típica, incluindo o trabalho e os movimentos do dia a dia. Se você estiver entre dois níveis, compare os dois resultados para ver quanto a escolha influencia."
+    },
+    {
+      "q": "Por que a equação pergunta o sexo?",
+      "a": "Em média, homens e mulheres de mesmo tamanho e idade diferem na composição corporal, e o estudo ajustou uma constante separada para cada um. Ela não consegue descrever todos os indivíduos."
+    }
+  ]
+}

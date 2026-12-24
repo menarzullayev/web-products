@@ -1,0 +1,82 @@
+{
+  "slug": "murakkab-foiz-kalkulyatori",
+  "name": "Murakkab foiz",
+  "tag": "Oylik badal bilan jamgʻarma oʻsishi",
+  "search": [
+    "investitsiya",
+    "omonat",
+    "depozit",
+    "jamgʻarma oʻsishi",
+    "foizga foiz",
+    "murakkab protsent",
+    "apy"
+  ],
+  "title": "Murakkab foiz kalkulyatori: oylik badal bilan",
+  "description": "Boshlangʻich summa va oylik badallar murakkab foiz bilan qanday oʻsishini koʻring: yillikdan kunlikkacha kapitallashuv, har yil uchun jadval va diagramma.",
+  "h1": "Murakkab foiz kalkulyatori",
+  "lede": "Bor summani, har oy qoʻshadigan pulingizni va yillik stavkani kiriting: muddat oxiridagi qoldiqni koʻrasiz.",
+  "labels": {
+    "field.principal": "Boshlangʻich summa",
+    "field.monthly": "Oylik badal",
+    "field.rate": "Yillik foiz stavkasi",
+    "field.years": "Muddat",
+    "field.freq": "Foiz qoʻshiladi",
+    "hint.monthly": "Har oy oxirida qoʻshiladi",
+    "opt.freq.yearly": "Yilda bir marta",
+    "opt.freq.halfYearly": "Har yarim yilda",
+    "opt.freq.quarterly": "Har chorakda",
+    "opt.freq.monthly": "Har oyda",
+    "opt.freq.daily": "Har kuni (365)",
+    "out.balance": "Yakuniy qoldiq",
+    "out.deposited": "Jami kiritilgan pul",
+    "out.interest": "Foiz daromadi",
+    "out.effective": "Samarali yillik stavka",
+    "cap.balance": "Muddat oxiridagi qoldiq (yil: {years})",
+    "step.rate": "Tanlangan kapitallashuv bilan bir xil oʻsish beradigan oylik stavkani toping.",
+    "step.balance": "Boshlangʻich summa va har bir oylik badal muddat oxirida qanchaga yetishini hisoblang.",
+    "step.interest": "Foizni topish uchun oʻzingiz kiritgan pulni ayiring.",
+    "col.year": "Yil",
+    "col.deposited": "Kiritilgan",
+    "col.interest": "Foiz",
+    "col.balance": "Qoldiq",
+    "axis.year": "Yil",
+    "ser.deposited": "Kiritilgan pul",
+    "ser.interest": "Foiz",
+    "err.months": "Muddat butun oylarga teng boʻlishi kerak."
+  },
+  "how": {
+    "text": [
+      "Murakkab foizda hisoblangan foiz qoldiqqa qoʻshiladi va keyin oʻzi ham foiz keltiradi. Bu yerda r yillik stavka, n esa yil davomida foiz necha marta qoʻshilishi. Badal har oy kiritilgani uchun birinchi formula ularni ekvivalent oylik stavka i ga aylantiradi.",
+      "Ikkinchi formulada P boshlangʻich summa, d oylik badal, m oylar soni, A yakuniy qoldiq. Har bir badal oy oxirida kiritiladi. Stavka nol boʻlsa, qoldiq P ga d va m koʻpaytmasini qoʻshishdan iborat.",
+      "Uchinchi formula samarali yillik stavka E ni, yaʼni kapitallashuvni hisobga olgan holda bir toʻliq yildagi oʻsishni beradi. Foizi turli davrlarda qoʻshiladigan takliflarni shu orqali solishtiring."
+    ]
+  },
+  "example": {
+    "text": [
+      "Boshlangʻich summa {principal}, har oy oxirida {monthly} qoʻshiladi, yillik stavka {rate}, muddat (yil): {years}.",
+      "Siz jami {deposited} kiritasiz, qoldiq {balance} ga yetadi, shundan foiz {interest}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Murakkab foiz oddiy foizdan nimasi bilan farq qiladi?",
+      "a": "Oddiy foiz faqat boshlangʻich summaga hisoblanadi. [[$1000]] [[5]]% stavkada [[10]] yilda oddiy foiz bilan [[$1500]] ga, foiz har yili qoʻshib borilsa [[$1628.89]] ga yetadi."
+    },
+    {
+      "q": "Foizni har kuni qoʻshish katta farq qiladimi?",
+      "a": "Koʻpchilik kutganidan kamroq. [[$1000]] [[5]]% stavkada [[10]] yilda yillik kapitallashuv bilan [[$1628.89]], kunlik kapitallashuv bilan [[$1648.66]] boʻladi. Stavka va yillar soni ancha muhimroq."
+    },
+    {
+      "q": "Pulim qancha vaqtda ikki baravar boʻladi?",
+      "a": "Tez chamalash uchun [[72]] ni yillik stavkaga boʻling. [[6]]% stavkada bu taxminan [[12]] yil. Bu qoida foiz yilda bir marta qoʻshiladi va yangi badal kiritilmaydi deb oladi, oʻrtacha stavkalarda eng aniq ishlaydi."
+    },
+    {
+      "q": "Natijada soliq, komissiya va inflyatsiya hisobga olinganmi?",
+      "a": "Yoʻq. Foizdan olinadigan soliq va hisob komissiyalari qoldiqni, inflyatsiya esa pulning xarid qobiliyatini kamaytiradi. Xarid qobiliyatini taxminan koʻrish uchun foiz stavkasidan kutilayotgan inflyatsiya darajasini ayiring."
+    },
+    {
+      "q": "Pulni har oy boshida kiritsam-chi?",
+      "a": "Unda har bir badal yana bir oy foiz oladi, shuning uchun badallar va ularning foizi bu yerda hisoblangan qiymatning (1 + i) baravariga teng boʻladi, bunda i oylik stavka."
+    }
+  ]
+}

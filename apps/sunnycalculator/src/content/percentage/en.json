@@ -1,0 +1,89 @@
+{
+  "slug": "percentage-calculator",
+  "name": "Percentage",
+  "tag": "Share, change, plus or minus",
+  "search": [
+    "percent",
+    "percent change",
+    "increase",
+    "decrease",
+    "% of a number",
+    "proportion"
+  ],
+  "title": "Percentage Calculator: Find X% of a Number",
+  "description": "Find a percentage of a number, what percent one number is of another, the whole from a part, or the percentage change. The working is shown for every answer.",
+  "h1": "Percentage Calculator",
+  "lede": "Pick the question you have, type two numbers and read the answer as you type.",
+  "labels": {
+    "mode.of": "X% of Y",
+    "mode.is": "X is what % of Y",
+    "mode.whole": "X is Y% of what",
+    "mode.change": "% change",
+    "mode.adjust": "Y ± X%",
+    "say.of": "What is {pct} % of {num}?",
+    "say.is": "{part} is what % of {whole}?",
+    "say.whole": "{part} is {pct} % of what number?",
+    "say.change": "What is the change in % from {from} to {to}?",
+    "field.pct": "Percentage",
+    "field.num": "Number",
+    "field.part": "Part (X)",
+    "field.whole": "Whole (Y)",
+    "field.from": "From",
+    "field.to": "To",
+    "out.diff": "Difference",
+    "out.up": "Increased",
+    "out.down": "Decreased",
+    "out.part": "The percentage itself",
+    "cap.of": "{pct} of {num} is {result}",
+    "cap.is": "{part} is {result} of {whole}",
+    "cap.whole": "{part} is {pct} of {result}",
+    "cap.change": "From {from} to {to} is {result}",
+    "cap.adjust": "{num} plus {pct} is {up}, minus {pct} is {down}",
+    "step.of": "Multiply the number by the percentage and divide by 100.",
+    "step.is": "Divide the part by the whole and multiply by 100.",
+    "step.whole": "Divide the part by the percentage and multiply by 100.",
+    "step.diff": "Subtract the starting value from the new value.",
+    "step.change": "Divide the difference by the starting value and multiply by 100.",
+    "step.up": "Add the result to the number.",
+    "step.down": "Or subtract it from the number.",
+    "err.fromZero": "Change from 0 is undefined: nothing can be divided by 0.",
+    "note.negativeBase": "The starting value is negative, so the difference is divided by its absolute value. A plus sign then always means growth."
+  },
+  "how": {
+    "tex": [
+      "r = \\frac{X}{100} \\cdot Y",
+      "p = \\frac{X}{Y} \\cdot 100\\%",
+      "Y = \\frac{X}{p} \\cdot 100",
+      "c = \\frac{B - A}{|A|} \\cdot 100\\%"
+    ],
+    "text": [
+      "A percentage is a number of hundredths. To take a share, turn the percentage into a fraction of 100 and multiply it by the whole: that is the first formula, where X is the percentage and Y is the number.",
+      "The second formula goes the other way. It tells you how many hundredths of the whole Y the part X makes up. The third one finds the whole Y when you know that the part X is p percent of it.",
+      "The fourth formula compares a new value B with an old value A. The base is always the old value. When A is negative, its absolute value is used, so a rise stays positive."
+    ]
+  },
+  "example": {
+    "text": [
+      "A jacket costs {num} and the shop takes {pct} off. How much do you save?",
+      "Multiply {num} by {pct} and divide by [[100]]. You save {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Why is a [[50]]% fall not undone by a [[50]]% rise?",
+      "a": "Because the base changes. [[200]] falling by [[50]]% is [[100]], and [[100]] rising by [[50]]% is only [[150]]. To get back to [[200]] you need a [[100]]% rise."
+    },
+    {
+      "q": "What is the difference between percent and percentage points?",
+      "a": "Percentage points are a plain subtraction of two percentages. If a rate goes from [[4]]% to [[5]]%, it rises by [[1]] percentage point, but by [[25]]% of its earlier value."
+    },
+    {
+      "q": "Can a percentage be greater than [[100]]?",
+      "a": "Yes, when the part is greater than the whole. [[150]] is [[300]]% of [[50]]. A fall, however, cannot be more than [[100]]% for a value that stays above zero."
+    },
+    {
+      "q": "How do I work out a percentage in my head?",
+      "a": "Start with [[10]]%: move the decimal mark one place to the left. Half of that is [[5]]%, and one tenth of it is [[1]]%. Add the pieces: [[15]]% of [[80]] is [[8]] plus [[4]], which is [[12]]."
+    }
+  ]
+}

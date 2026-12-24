@@ -1,0 +1,77 @@
+{
+  "slug": "exponent-calculator",
+  "name": "Exponent",
+  "tag": "Powers, roots and logarithms",
+  "search": [
+    "power",
+    "to the power of",
+    "exponents",
+    "indices",
+    "squared",
+    "cubed"
+  ],
+  "title": "Exponent Calculator: Powers, Roots and Logarithms",
+  "description": "Raise a number to any power, take a square, cube or higher root, or find a logarithm in any base. Negative and decimal exponents are accepted.",
+  "h1": "Exponent, Root and Logarithm Calculator",
+  "lede": "Three related questions in one place: what a power equals, which number was raised, and what the exponent was.",
+  "labels": {
+    "mode.power": "Power",
+    "mode.root": "Root",
+    "mode.log": "Logarithm",
+    "field.base": "Base",
+    "field.exp": "Exponent",
+    "field.x": "Number",
+    "field.degree": "Root degree",
+    "field.arg": "Number",
+    "field.logBase": "Base of the logarithm",
+    "out.ln": "Natural logarithm",
+    "out.log10": "Base 10 logarithm",
+    "cap.power": "{base} to the power {exp} is {result}",
+    "cap.root": "The root of degree {degree} of {x} is {result}",
+    "cap.log": "The logarithm of {arg} in base {logBase} is {result}",
+    "step.power": "Use the base as a factor as many times as the exponent says.",
+    "step.negative": "A negative exponent means 1 divided by the positive power.",
+    "step.fractional": "A power with a decimal exponent is found through logarithms.",
+    "step.root": "A root is a power whose exponent is 1 divided by the degree.",
+    "step.oddRoot": "An odd root of a negative number is minus the root of its absolute value.",
+    "step.log": "Divide the natural logarithm of the number by that of the base.",
+    "err.baseOne": "The base cannot be 1: every power of 1 is 1."
+  },
+  "how": {
+    "tex": [
+      "b^{n} = \\underbrace{b \\cdot b \\cdots b}_{n}",
+      "b^{-n} = \\frac{1}{b^{n}}",
+      "\\sqrt[n]{x} = x^{1/n}",
+      "\\log_b x = \\frac{\\ln x}{\\ln b}"
+    ],
+    "text": [
+      "In a power, b is the base and n is the exponent. For a whole n the base is multiplied by itself, and a negative exponent gives the reciprocal.",
+      "The root of degree n of x is the number that gives x when raised to the power n.",
+      "A logarithm asks for the exponent: to which power must b be raised to give x? It can be computed with natural logarithms, written ln."
+    ]
+  },
+  "example": {
+    "text": [
+      "A sheet of paper is folded in half {exp} times. Each fold doubles the number of layers.",
+      "Raise {base} to the power {exp}: the folded paper has {result} layers."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Why is any number to the power 0 equal to 1?",
+      "a": "Each step down in the exponent divides by the base. Going from the first power to the power 0 divides the base by itself, which gives 1. The case of 0 to the power 0 is left undefined here."
+    },
+    {
+      "q": "Can I take the root of a negative number?",
+      "a": "An odd root, yes: the cube root of −8 is −2. An even root has no real value, because an even power is never negative."
+    },
+    {
+      "q": "What does a fraction as an exponent mean?",
+      "a": "The denominator is a root and the numerator is a power. So 8 to the power 2/3 is the cube root of 8, squared, which is 4."
+    },
+    {
+      "q": "What is the difference between ln and log?",
+      "a": "The natural logarithm ln uses the base e, about [[2.71828]]. On calculators, log without a base usually means base 10."
+    }
+  ]
+}

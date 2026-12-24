@@ -1,0 +1,65 @@
+{
+  "slug": "ortacha-qiymat-kalkulyatori",
+  "name": "Oʻrtacha qiymat",
+  "tag": "Oʻrtacha arifmetik, mediana, moda",
+  "search": [
+    "oʻrta arifmetik",
+    "oʻrtacha hisoblash",
+    "mediana",
+    "moda",
+    "srednee",
+    "oʻrtacha son"
+  ],
+  "title": "Oʻrtacha arifmetik kalkulyatori: mediana va moda",
+  "description": "Sonlar roʻyxatini kiriting: oʻrtacha arifmetik, mediana, moda, yigʻindi, sonlar soni, eng kichik va eng katta qiymat hamda qamrov hisoblanadi.",
+  "h1": "Oʻrtacha qiymat kalkulyatori",
+  "lede": "Sonlarni probel, nuqtali vergul yoki yangi qator bilan ajratib yozing yoki qoʻying.",
+  "labels": {
+    "field.values": "Sonlar",
+    "out.result": "Oʻrtacha arifmetik",
+    "out.median": "Mediana",
+    "out.mode": "Moda",
+    "out.sum": "Yigʻindi",
+    "out.count": "Sonlar soni",
+    "out.smallest": "Eng kichigi",
+    "out.largest": "Eng kattasi",
+    "out.range": "Qamrov",
+    "cap.mean": "{count} ta qiymatning oʻrtacha arifmetigi: {result}",
+    "txt.noMode": "Moda yoʻq",
+    "step.mean": "Qiymatlar yigʻindisini ularning soniga boʻling.",
+    "step.sort": "Qiymatlarni kichigidan kattasiga qarab tartiblang.",
+    "step.medianOdd": "Qiymatlar soni toq, shuning uchun mediana oʻrtadagi qiymatdir.",
+    "step.medianEven": "Qiymatlar soni juft, shuning uchun mediana oʻrtadagi ikki qiymatning oʻrtachasidir."
+  },
+  "how": {
+    "text": [
+      "Oʻrtacha arifmetikni topish uchun x bilan belgilangan barcha n ta qiymat qoʻshiladi va yigʻindi ularning soniga teng boʻlinadi.",
+      "Mediana tartiblangan qatorning oʻrtasidagi qiymat; qavs ichidagi son uning tartiblangandan keyingi oʻrnini bildiradi. Ikkinchi formula n toq boʻlganda, uchinchisi juft boʻlganda ishlatiladi.",
+      "Qamrov R eng katta va eng kichik qiymat orasidagi farqdir. Moda uchun formula kerak emas: bu eng koʻp takrorlangan qiymat, roʻyxatda bir nechta moda boʻlishi mumkin."
+    ]
+  },
+  "example": {
+    "text": [
+      "Olti oʻquvchi qisqa nazorat ishidan quyidagi ballarni oldi: {values}.",
+      "Ballar yigʻindisi {sum}. {sum} ni {count} ga boʻlsak, oʻrtacha arifmetik chiqadi: {result}. Mediana: {median}, qamrov: {range}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Qaysi birini ishlatgan maʼqul: oʻrtacha arifmetiknimi yoki medianani?",
+      "a": "Daromadlar yoki uy narxlaridagi kabi bir nechta qiymat qolganlaridan keskin farq qilsa, medianani oling. Bunday chetga chiqqan qiymatlar boʻlmasa yoki umumiy yigʻindi muhim boʻlsa, oʻrtacha arifmetik toʻgʻri keladi."
+    },
+    {
+      "q": "Oʻrtacha qiymat va oʻrtacha arifmetik bir narsami?",
+      "a": "Kundalik tilda ha. Statistikada esa oʻrtacha qiymat deganda mediana yoki moda ham nazarda tutilishi mumkin, shuning uchun qaysi birini keltirayotganingizni ayting."
+    },
+    {
+      "q": "Hech bir son takrorlanmasa-chi?",
+      "a": "U holda roʻyxatda moda boʻlmaydi. Kalkulyator barcha qiymatlarni sanab oʻtmay, shuni aytadi."
+    },
+    {
+      "q": "Oʻrtachalarning oʻrtachasini olsa boʻladimi?",
+      "a": "Faqat guruhlar teng boʻlsa. Aks holda har bir oʻrtachani guruhidagi qiymatlar soniga koʻpaytiring, koʻpaytmalarni qoʻshing va jami qiymatlar soniga boʻling."
+    }
+  ]
+}

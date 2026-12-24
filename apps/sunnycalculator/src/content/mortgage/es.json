@@ -1,0 +1,91 @@
+{
+  "slug": "calculadora-de-hipoteca",
+  "name": "Hipoteca",
+  "tag": "Cuota y coste del préstamo hipotecario",
+  "search": [
+    "crédito hipotecario",
+    "préstamo para vivienda",
+    "comprar casa",
+    "cuota de la casa",
+    "enganche",
+    "entrada",
+    "piti",
+    "amortización"
+  ],
+  "title": "Calculadora de hipotecas: cuota mensual del préstamo",
+  "description": "Estimar la cuota de una hipoteca según el precio y la entrada, y sumar impuesto sobre la propiedad, seguro y cargos para ver el costo mensual total.",
+  "h1": "Calculadora de hipotecas",
+  "lede": "A partir del precio de la vivienda y de la entrada se obtiene la cuota mensual y los intereses de todo el plazo.",
+  "labels": {
+    "field.price": "Precio de la vivienda",
+    "field.down": "Entrada",
+    "field.rate": "Interés anual",
+    "field.years": "Plazo",
+    "field.tax": "Impuesto sobre la propiedad anual",
+    "field.insurance": "Seguro de hogar anual",
+    "field.pmi": "Seguro hipotecario anual",
+    "field.other": "Otros costos anuales",
+    "field.fee": "Gastos de edificio o servicios al mes",
+    "hint.tax": "Varía según el país y la ciudad. Introducir el valor propio.",
+    "out.payment": "Cuota del préstamo",
+    "out.loan": "Importe del préstamo",
+    "out.downPct": "Porcentaje de entrada",
+    "out.totalInterest": "Intereses totales",
+    "out.totalPaid": "Total devuelto al banco",
+    "out.monthly": "Costo mensual total",
+    "out.firstPrincipal": "Capital, primer mes",
+    "out.firstInterest": "Interés, primer mes",
+    "out.tax": "Impuesto sobre la propiedad",
+    "out.insurance": "Seguro de hogar",
+    "out.pmi": "Seguro hipotecario",
+    "out.other": "Otros costos",
+    "out.fee": "Gastos de edificio o servicios",
+    "cap.payment": "Préstamo de {loan} al {rate}; plazo en años: {years}",
+    "step.loan": "Restar la entrada al precio.",
+    "step.rate": "Dividir el interés anual para obtener el de un mes.",
+    "step.payment": "Aplicar la fórmula de las cuotas mensuales iguales.",
+    "step.zero": "Sin intereses, dividir el préstamo entre el número de meses.",
+    "step.monthly": "Sumar la doceava parte de los costos anuales y el cargo mensual.",
+    "col.n": "Mes",
+    "col.payment": "Cuota",
+    "col.principal": "Capital",
+    "col.interest": "Interés",
+    "col.balance": "Saldo",
+    "axis.year": "Año",
+    "ser.balance": "Deuda pendiente",
+    "ser.interest": "Intereses pagados",
+    "err.down": "La entrada debe ser menor que el precio de la vivienda.",
+    "err.months": "El plazo debe ser un número entero de meses."
+  },
+  "how": {
+    "text": [
+      "El préstamo L es el precio de la vivienda H menos la entrada D. El tipo mensual r se obtiene del tipo anual R en porcentaje, y un plazo de t años supone n cuotas mensuales.",
+      "M es la cuota que devuelve el préstamo con sus intereses. C es el costo mensual completo. Suma el impuesto anual sobre la propiedad T, el seguro de hogar S, el seguro hipotecario I y otros gastos anuales O, repartidos en doce meses, y la cuota mensual de comunidad F. Cada gasto se cuenta solo si se indica, como importe o como porcentaje del precio.",
+      "El interés se capitaliza cada mes. Algunos países son distintos: en Canadá, por ejemplo, las hipotecas a tipo fijo se capitalizan dos veces al año, así que allí la cuota varía un poco. La última cuota absorbe el redondeo y cierra el préstamo exactamente en cero."
+    ]
+  },
+  "example": {
+    "text": [
+      "Una vivienda cuesta {price} y la entrada es de {down}, así que se piden prestados {loan} al {rate}. Plazo en años: {years}.",
+      "La cuota del préstamo es de {payment} al mes. En todo el plazo los intereses suman {totalInterest} y se devuelven {totalPaid}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Es más barata una hipoteca a [[15]] años que una a [[30]]?",
+      "a": "Cuesta más cada mes y mucho menos en total. Para un préstamo de [[$240000]] al [[6.5]]%, la cuota es de unos [[$2091]] a [[15]] años y de [[$1517]] a [[30]] años, mientras que los intereses totales son de unos [[$136318]] frente a [[$306109]]. Además, los préstamos cortos suelen tener un tipo más bajo."
+    },
+    {
+      "q": "¿Qué cambia con una entrada mayor?",
+      "a": "Se pide menos dinero, de modo que bajan tanto la cuota como los intereses. Muchos bancos ofrecen además mejores condiciones, o suprimen el seguro hipotecario, a partir de cierto porcentaje del precio. Ese umbral depende del país y de la entidad."
+    },
+    {
+      "q": "¿El resultado incluye todos los gastos de tener una vivienda?",
+      "a": "Puede cubrir los habituales: al abrir la sección de más costos se pueden indicar el impuesto sobre la propiedad, el seguro, los gastos del edificio y otros costos anuales. No se incluyen los gastos que se pagan una sola vez en la compra, las reparaciones ni los suministros."
+    },
+    {
+      "q": "¿Qué pasa si el tipo de interés cambia al cabo de unos años?",
+      "a": "Este cálculo mantiene un mismo tipo durante todo el plazo. En una hipoteca variable o renovable, la cifra solo es válida para el primer periodo fijo. Conviene probar con un tipo más alto para ver si la cuota seguiría siendo asumible."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@wp/calc",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./core/*": "./src/core/*.ts",
+    "./slim-decimal": "./slim-decimal.ts",
+    "./calcs/*": "./src/calcs/*.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p ."
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@wp/config": "workspace:*",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "decimal.js": "^10.6.0"
+  }
+}

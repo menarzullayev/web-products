@@ -1,0 +1,39 @@
+{
+  "source": {
+    "name": "NIST/SEMATECH e-Handbook of Statistical Methods: 1.3.5.1 Measures of Location",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "values": "4; 8; 8; 15; 16; 21"
+      },
+      "expect": {
+        "result": "12",
+        "median": "11.5",
+        "count": "6"
+      }
+    },
+    {
+      "raw": {
+        "values": "-5; 0; 5"
+      },
+      "expect": {
+        "result": "0",
+        "median": "0",
+        "count": "3"
+      }
+    },
+    {
+      "raw": {
+        "values": "7"
+      },
+      "expect": {
+        "result": "7",
+        "median": "7",
+        "count": "1"
+      }
+    }
+  ]
+}

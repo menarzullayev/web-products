@@ -1,0 +1,89 @@
+{
+  "source": {
+    "name": "OpenStax: Contemporary Mathematics, 6.12 Renting and Homeownership",
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-12-renting-and-homeownership",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "price": "300000",
+        "down": "60000",
+        "rate": "6.5",
+        "years": "30"
+      },
+      "expect": {
+        "payment": "1516.96",
+        "loan": "240000.00",
+        "downPct": "20.00"
+      }
+    },
+    {
+      "raw": {
+        "price": "250000",
+        "down": "50000",
+        "rate": "6",
+        "years": "15"
+      },
+      "expect": {
+        "payment": "1687.71",
+        "loan": "200000.00",
+        "downPct": "20.00"
+      }
+    },
+    {
+      "raw": {
+        "price": "200000",
+        "down": "0",
+        "rate": "5",
+        "years": "30"
+      },
+      "expect": {
+        "payment": "1073.64",
+        "loan": "200000.00",
+        "downPct": "0.00"
+      }
+    },
+    {
+      "raw": {
+        "price": "180000",
+        "down": "36000",
+        "rate": "0",
+        "years": "20"
+      },
+      "expect": {
+        "payment": "600.00",
+        "loan": "144000.00",
+        "downPct": "20.00"
+      }
+    },
+    {
+      "raw": {
+        "price": "500000",
+        "down": "100000",
+        "rate": "7.25",
+        "years": "30"
+      },
+      "expect": {
+        "payment": "2728.71",
+        "loan": "400000.00",
+        "downPct": "20.00"
+      }
+    },
+    {
+      "raw": {
+        "price": "300000",
+        "down": "60000",
+        "rate": "6.5",
+        "years": "30",
+        "tax": "3600",
+        "insurance": "1200",
+        "fee": "50"
+      },
+      "expect": {
+        "payment": "1516.96",
+        "monthly": "1966.96"
+      }
+    }
+  ]
+}

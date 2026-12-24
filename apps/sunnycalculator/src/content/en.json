@@ -1,0 +1,159 @@
+{
+  "home": {
+    "title": "SunnyCalculator: 31 Free Online Calculators",
+    "description": "Free calculators for math, money, health and everyday questions. Answers appear as you type, with the working shown. No account, and nothing you type is sent.",
+    "h1": "What do you want to calculate?",
+    "lede": "Thirty-one calculators that answer as you type and show how they got there. What you type stays in your browser."
+  },
+  "legal": {
+    "privacy": {
+      "slug": "privacy",
+      "title": "Privacy",
+      "description": "What {site} stores in your browser, what is measured, and what is never sent.",
+      "h1": "Privacy policy",
+      "sections": [
+        {
+          "h": "Who runs this site",
+          "p": [
+            "{site} is run by {owner}. For any question about privacy, write to {email}."
+          ]
+        },
+        {
+          "h": "What you type stays with you",
+          "p": [
+            "All calculations run in your browser. The numbers, dates, names and notes you type, and the results, are never sent to us or to anyone else.",
+            "Settings, favourites, card order, history and last values are stored only in your browser. You can delete them in the settings panel, or by clearing the site data in your browser. Health calculators are never saved."
+          ]
+        },
+        {
+          "h": "Shared links",
+          "p": [
+            "A link made with “Share” contains the values you typed. They are placed after the # sign, a part of the address that browsers do not send to a server. Anyone who has the link can read them."
+          ]
+        },
+        {
+          "h": "What is measured",
+          "p": [
+            "The site can use Google Analytics to count visits, countries and which calculators are used, and Cloudflare Web Analytics to count visits and page speed without cookies. Only the calculator, language, theme and setting names are sent, never values or results.",
+            "If something on a page breaks, the site also reports the kind of error and the browser family (such as Chrome or Safari), never what you typed.",
+            "In the European Economic Area, the United Kingdom and Switzerland, Google Analytics starts only after you agree."
+          ]
+        },
+        {
+          "h": "Advertising",
+          "p": [
+            "The site is paid for by ads. Ad networks may use cookies or similar identifiers. In the European Economic Area, the United Kingdom and Switzerland no ad script loads before you agree.",
+            "A Global Privacy Control signal from your browser is treated as a refusal of the sale of data and of personalised ads."
+          ]
+        },
+        {
+          "h": "Hosting",
+          "p": [
+            "The site is delivered by Cloudflare, which processes technical data such as the IP address in order to deliver pages and protect them."
+          ]
+        },
+        {
+          "h": "Your rights",
+          "p": [
+            "You can change your choice at any time with “Privacy choices” at the bottom of every page. Depending on where you live, you can also ask for access to your data, its correction or deletion, and complain to your data protection authority."
+          ]
+        },
+        {
+          "h": "Children",
+          "p": [
+            "The site is not directed at children, and we do not knowingly collect data about them."
+          ]
+        },
+        {
+          "h": "Changes",
+          "p": [
+            "If this policy changes, the new version is published on this page."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "slug": "cookies",
+      "title": "Cookies",
+      "description": "Which cookies and browser storage {site} uses and how to refuse them.",
+      "h1": "Cookies and browser storage",
+      "sections": [
+        {
+          "h": "Storage that the site needs",
+          "p": [
+            "The site keeps your settings, favourites, card order, history, last values and privacy choice in your browser's local storage. These are not cookies, they are not sent to a server and they are not used for tracking."
+          ]
+        },
+        {
+          "h": "Offline copy",
+          "p": [
+            "Pages are kept in the browser cache so that the calculators work without a connection."
+          ]
+        },
+        {
+          "h": "Statistics",
+          "p": [
+            "If Google Analytics is allowed, it sets cookies whose names begin with _ga. They last up to two years and tell visits apart. Cloudflare Web Analytics does not use cookies."
+          ]
+        },
+        {
+          "h": "Advertising",
+          "p": [
+            "If advertising is allowed, ad networks can set their own cookies. Their use is described in each network's policy."
+          ]
+        },
+        {
+          "h": "How to refuse",
+          "p": [
+            "Choose “Privacy choices” at the bottom of any page. Refusing is as easy as accepting, and every calculator keeps working. You can also delete cookies and site data in your browser."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "slug": "terms",
+      "title": "Terms",
+      "description": "The rules for using {site}: free use, information only, no guarantee.",
+      "h1": "Terms of use",
+      "sections": [
+        {
+          "h": "Using the site",
+          "p": [
+            "{site} is run by {owner}. The calculators are free and need no account. By using the site you accept these terms."
+          ]
+        },
+        {
+          "h": "Information only",
+          "p": [
+            "Results are for information. We test the formulas, but we cannot promise that every result is right for your situation. Check important numbers before you rely on them.",
+            "Finance calculators are not financial, tax or legal advice. Health calculators give estimates and are not medical advice. Talk to a professional before you make a decision."
+          ]
+        },
+        {
+          "h": "Embedding",
+          "p": [
+            "You may show a calculator on your own site with the code from the calculator page, as long as the link to {site} stays visible."
+          ]
+        },
+        {
+          "h": "What is not allowed",
+          "p": [
+            "Do not copy the site as a whole, disturb its work, or present it as your own."
+          ]
+        },
+        {
+          "h": "Liability",
+          "p": [
+            "The site is provided as it is. As far as the law allows, we are not liable for losses caused by using it or by being unable to use it."
+          ]
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "Questions and reports of mistakes: {email}."
+          ]
+        }
+      ]
+    }
+  }
+}

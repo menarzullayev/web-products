@@ -1,0 +1,89 @@
+{
+  "slug": "ipoteka-kalkulyatori",
+  "name": "Ipoteka",
+  "tag": "Uy krediti toʻlovi va qiymati",
+  "search": [
+    "uy krediti",
+    "uy-joy krediti",
+    "kvartira kreditga",
+    "boshlangʻich toʻlov",
+    "uy sotib olish",
+    "ipoteka toʻlovi"
+  ],
+  "title": "Ipoteka kalkulyatori: uy kreditining oylik toʻlovi",
+  "description": "Uy narxi va boshlangʻich toʻlovdan ipoteka toʻlovini hisoblang, soʻng mol-mulk soligʻi, sugʻurta va haqlarni qoʻshib, jami oylik xarajatni koʻring.",
+  "h1": "Ipoteka kalkulyatori",
+  "lede": "Uy narxi va boshlangʻich toʻlovni kiriting: oylik toʻlovni va butun muddat uchun foizni koʻrasiz.",
+  "labels": {
+    "field.price": "Uy narxi",
+    "field.down": "Boshlangʻich toʻlov",
+    "field.rate": "Yillik foiz stavkasi",
+    "field.years": "Muddat",
+    "field.tax": "Yillik mol-mulk soligʻi",
+    "field.insurance": "Yillik uy sugʻurtasi",
+    "field.pmi": "Yillik ipoteka sugʻurtasi",
+    "field.other": "Yillik boshqa xarajatlar",
+    "field.fee": "Oylik bino yoki xizmat haqi",
+    "hint.tax": "Stavkalar davlat va shaharga qarab farq qiladi. Oʻzingiznikini kiriting.",
+    "out.payment": "Oylik kredit toʻlovi",
+    "out.loan": "Kredit summasi",
+    "out.downPct": "Boshlangʻich ulush",
+    "out.totalInterest": "Jami foiz",
+    "out.totalPaid": "Bankka jami toʻlanadi",
+    "out.monthly": "Jami oylik xarajat",
+    "out.firstPrincipal": "Asosiy qarz, birinchi oy",
+    "out.firstInterest": "Foiz, birinchi oy",
+    "out.tax": "Mol-mulk soligʻi",
+    "out.insurance": "Uy sugʻurtasi",
+    "out.pmi": "Ipoteka sugʻurtasi",
+    "out.other": "Boshqa xarajatlar",
+    "out.fee": "Bino yoki xizmat haqi",
+    "cap.payment": "Kredit {loan}, stavka {rate}, muddat (yil): {years}",
+    "step.loan": "Uy narxidan boshlangʻich toʻlovni ayiring.",
+    "step.rate": "Yillik stavkani oʻn ikkiga boʻlib, bir oylik stavkani toping.",
+    "step.payment": "Teng oylik toʻlovlar formulasini qoʻllang.",
+    "step.zero": "Foiz boʻlmasa, kredit summasini oylar soniga boʻling.",
+    "step.monthly": "Yillik xarajatlarning oʻn ikkidan birini va oylik haqni qoʻshing.",
+    "col.n": "Oy",
+    "col.payment": "Toʻlov",
+    "col.principal": "Asosiy qarz",
+    "col.interest": "Foiz",
+    "col.balance": "Qoldiq",
+    "axis.year": "Yil",
+    "ser.balance": "Qolgan qarz",
+    "ser.interest": "Toʻlangan foiz",
+    "err.down": "Boshlangʻich toʻlov uy narxidan kam boʻlishi kerak.",
+    "err.months": "Muddat butun oylarga teng boʻlishi kerak."
+  },
+  "how": {
+    "text": [
+      "Kredit summasi L uy narxi H dan boshlangʻich toʻlov D ni ayirib topiladi. Oylik stavka r foizda berilgan yillik stavka R dan chiqadi, t yillik muddat esa n ta oylik toʻlovni beradi.",
+      "M kreditni foizi bilan qaytaradigan toʻlov. C toʻliq oylik xarajat. Unga yillik mol-mulk soligʻi T, uy sugʻurtasi S, ipoteka sugʻurtasi I va boshqa yillik xarajatlar O oʻn ikki oyga taqsimlanib qoʻshiladi, shuningdek, bino uchun oylik haq F ham kiradi. Har bir xarajat faqat siz kiritsangiz hisobga olinadi: summa yoki narxning foizi koʻrinishida.",
+      "Foiz har oy qoʻshib hisoblanadi. Ayrim davlatlarda tartib boshqacha: masalan, Kanadada qatʼiy stavkali ipotekada foiz yiliga ikki marta qoʻshiladi, shuning uchun u yerda toʻlov biroz farq qiladi. Oxirgi toʻlov yaxlitlash farqini oʻziga olib, kreditni aynan nolga yopadi."
+    ]
+  },
+  "example": {
+    "text": [
+      "Uy {price} turadi, boshlangʻich toʻlov {down}, demak kredit summasi {loan}. Stavka {rate}, muddat (yil): {years}.",
+      "Kredit boʻyicha oylik toʻlov: {payment}. Butun muddat uchun foiz {totalInterest} boʻladi, jami qaytariladigan summa esa {totalPaid}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "[[15]] yillik ipoteka [[30]] yillikdan arzonroqmi?",
+      "a": "Oylik toʻlov kattaroq, lekin umumiy xarajat ancha kam. [[$240000]] kredit [[6.5]]% stavkada olinsa, oylik toʻlov [[15]] yilda taxminan [[$2091]], [[30]] yilda [[$1517]] boʻladi, jami foiz esa mos ravishda [[$136318]] va [[$306109]] ni tashkil qiladi. Qisqa muddatli kreditlarga koʻpincha pastroq stavka ham beriladi."
+    },
+    {
+      "q": "Boshlangʻich toʻlov kattaroq boʻlsa, nima oʻzgaradi?",
+      "a": "Kamroq qarz olasiz, shuning uchun toʻlov ham, foiz ham kamayadi. Boshlangʻich toʻlov uy narxining maʼlum ulushidan oshsa, koʻp kreditorlar qulayroq shartlar taklif qiladi yoki ipoteka sugʻurtasini talab qilmaydi. Bu chegara davlatga va kreditorga bogʻliq."
+    },
+    {
+      "q": "Natija uy egasining barcha xarajatlarini qamrab oladimi?",
+      "a": "Muntazam xarajatlarni qamrab olishi mumkin: qoʻshimcha xarajatlar boʻlimini oching va mol-mulk soligʻi, sugʻurta, bino uchun haq hamda boshqa yillik xarajatlarni kiriting. Sotib olishda bir marta toʻlanadigan toʻlovlar, taʼmirlash va kommunal xizmatlar kirmaydi."
+    },
+    {
+      "q": "Bir necha yildan keyin stavka oʻzgarsa-chi?",
+      "a": "Bu hisobda butun muddat davomida bitta stavka olinadi. Oʻzgaruvchan yoki yangilanadigan ipotekada natija faqat birinchi qatʼiy davr uchun toʻgʻri. Toʻlovga qurbingiz yetishini tekshirish uchun yuqoriroq stavkani kiritib koʻring."
+    }
+  ]
+}

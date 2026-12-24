@@ -1,0 +1,70 @@
+{
+  "slug": "scientific-calculator",
+  "name": "Scientific calculator",
+  "tag": "Trigonometry, logs, powers, roots",
+  "search": [
+    "sin cos tan",
+    "trigonometry",
+    "logarithm",
+    "square root",
+    "power",
+    "factorial",
+    "radians",
+    "equation"
+  ],
+  "title": "Scientific Calculator Online: Trig, Logs and Powers",
+  "description": "A free scientific calculator with editable lines: trigonometry, logarithms, powers, roots and factorials, in degrees or radians.",
+  "h1": "Scientific Calculator",
+  "lede": "Write each calculation on its own line, as you would on paper. Change any line and the ones below follow.",
+  "labels": {
+    "mode.deg": "DEG",
+    "mode.rad": "RAD",
+    "field.expr": "Expression",
+    "err.syntax": "This expression cannot be read. Check the signs, names and brackets.",
+    "err.incomplete": "Keep typing: the expression is not finished yet.",
+    "err.factorial": "A factorial needs a whole number from 0 to 170.",
+    "err.ans": "There is no result above this line for “ans”.",
+    "note.percentAdded": "The percentage is taken from the number before it: {amount} was added to {base}.",
+    "note.percentOff": "The percentage is taken from the number before it: {amount} was subtracted from {base}."
+  },
+  "how": {
+    "tex": [
+      "\\theta_{rad} = \\theta_{deg} \\cdot \\frac{\\pi}{180}",
+      "\\log_{10} x = \\frac{\\ln x}{\\ln 10}",
+      "n! = 1 \\cdot 2 \\cdot 3 \\cdots n"
+    ],
+    "text": [
+      "The first formula links the two angle units: an angle in degrees becomes radians when it is multiplied by pi and divided by [[180]]. The DEG and RAD switch tells the trigonometric keys which unit you mean, both for the angles you enter and for the angles that inverse functions return.",
+      "In the second formula x is a positive number. The log key uses base 10 and the ln key uses base e, which is about [[2.71828]].",
+      "In the third formula n is a whole number. Powers are read from right to left, and a minus sign in front of a power is applied after it, so -3^2 is -9. The word ans stands for the result of the line above."
+    ]
+  },
+  "example": {
+    "text": [
+      "Take {expr} with the switch on DEG. The sine of 30 degrees is one half, and the square root of 16 squared is 16 again.",
+      "Adding the two parts gives {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Should I use degrees or radians?",
+      "a": "Use degrees for angles measured with a protractor or given in geometry problems. Use radians for calculus, physics formulas with pi, and most programming languages."
+    },
+    {
+      "q": "Why is tan 90 degrees undefined?",
+      "a": "The tangent is the sine divided by the cosine, and the cosine of 90 degrees is zero. Near that angle the tangent grows without limit."
+    },
+    {
+      "q": "What is the difference between log and ln?",
+      "a": "log counts powers of 10, so log of [[1000]] is 3. ln counts powers of e and is the one that appears in growth and decay formulas."
+    },
+    {
+      "q": "How large a factorial can it calculate?",
+      "a": "The largest is 170!, a number with [[307]] digits. It accepts whole numbers only, starting from 0, and 0! equals 1."
+    },
+    {
+      "q": "Can I leave out the multiplication sign?",
+      "a": "Yes, before a bracket, a constant or a function. 2π, 2(3 + 4) and 2sin(30) are all read as products."
+    }
+  ]
+}

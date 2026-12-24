@@ -1,0 +1,72 @@
+{
+  "slug": "vaqt-kalkulyatori",
+  "name": "Vaqt davomiyligi",
+  "tag": "Vaqt oraligʻi, yigʻindi, oʻnli soat",
+  "search": [
+    "ikki vaqt orasi",
+    "ish soatlari",
+    "soat hisoblash",
+    "daqiqa",
+    "tabel",
+    "oʻtgan vaqt"
+  ],
+  "title": "Vaqt kalkulyatori: ikki vaqt orasidagi soat va daqiqa",
+  "description": "Ikki vaqt orasidagi soatlarni tanaffusni chegirib toping, soat, daqiqa va soniyalarni qoʻshing yoki ayiring, oʻnli soatni soat va daqiqaga aylantiring.",
+  "h1": "Vaqt davomiyligi kalkulyatori",
+  "lede": "Ish smenasini oʻlchang, bir nechta davomiylikni qoʻshing yoki oʻnli soatni soat va daqiqaga aylantiring.",
+  "labels": {
+    "mode.between": "Ikki vaqt orasi",
+    "mode.sum": "Vaqtlarni qoʻshish",
+    "mode.convert": "Oʻnli soat",
+    "field.start": "Boshlanish vaqti",
+    "field.end": "Tugash vaqti",
+    "field.break": "Tanaffus (daqiqa)",
+    "field.op": "Amal",
+    "field.h": "Soat",
+    "field.m": "Daqiqa",
+    "field.s": "Soniya",
+    "field.hours": "Soat, oʻnli kasrda",
+    "opt.op.add": "Qoʻshish",
+    "opt.op.sub": "Ayirish",
+    "out.decimal": "Oʻnli soat",
+    "out.minutes": "Jami daqiqalar",
+    "out.seconds": "Jami soniyalar",
+    "cap.between": "{start} – {end} oraligʻi, tanaffus chegirilgan: {result}",
+    "cap.sum": "Qatorlar yigʻindisi: {result}",
+    "cap.convert": "Oʻnli koʻrinishdagi {hours} soat: {result}",
+    "note.overnight": "Tugash vaqti boshlanish vaqtidan oldin, shuning uchun u keyingi kunga tegishli deb olindi.",
+    "note.negative": "Natija manfiy: koʻrsatilgan vaqtni noldan kam miqdor deb oʻqing.",
+    "err.break": "Tanaffus boshlanish va tugash orasidagi vaqtdan uzun."
+  },
+  "how": {
+    "text": [
+      "Birinchi formulada S va E boshlanish va tugash vaqtlarining yarim tundan beri oʻtgan daqiqalardagi qiymati, B tanaffus daqiqalari, T esa qolgan vaqt. Bir sutkada [[1440]] daqiqa bor: shu songa boʻlgandagi qoldiq olingani uchun boshlanishdan oldingi tugash vaqti keyingi kunga tegishli boʻladi.",
+      "Ikkinchi formula h soat, m daqiqa va s soniyani t soniyaga aylantiradi, shunda davomiyliklarni oddiy sonlar kabi qoʻshish va ayirish mumkin.",
+      "Uchinchi formulada H oʻsha davomiylikning oʻnli soatdagi qiymati. Yozgi vaqtga oʻtish hisobga olinmaydi: soat millari suriladigan tunda haqiqiy ish vaqti surilgan miqdorga farq qiladi."
+    ]
+  },
+  "example": {
+    "text": [
+      "Ish kuni {start} da boshlanib, {end} da tugaydi, tanaffus {break} daqiqa.",
+      "Ishlangan vaqt: {result}, oʻnli kasr koʻrinishida soatlar soni: {decimal}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Nega [[7.75]] soat 7 soat 75 daqiqa emas?",
+      "a": "Verguldan keyingi qism daqiqalar soni emas, soatning ulushidir. Uni [[60]] ga koʻpaytiring: [[0.75]] soat 45 daqiqaga teng."
+    },
+    {
+      "q": "Tungi smena qanday hisoblanadi?",
+      "a": "Boshlanish va tugash vaqtini borligicha kiriting. Tugash vaqti boshlanishdan oldin boʻlsa, u keyingi kunga hisoblanadi, shuning uchun smena 24 soatdan bir daqiqa kamgacha davom etishi mumkin."
+    },
+    {
+      "q": "Ikki vaqt bir xil boʻlsa nima boʻladi?",
+      "a": "Davomiylik nolga teng boʻladi. Toʻliq 24 soatlik davr uchun uni vaqtlarni qoʻshish rejimida alohida qator qilib kiriting."
+    },
+    {
+      "q": "Daqiqa yoki soniya 60 va undan koʻp boʻlishi mumkinmi?",
+      "a": "Ha. Qatorlarga 90 daqiqa deb yozsangiz boʻladi, jami qiymat avtomatik ravishda soatlarga oʻtkaziladi."
+    }
+  ]
+}

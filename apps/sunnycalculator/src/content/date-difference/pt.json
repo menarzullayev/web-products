@@ -1,0 +1,76 @@
+{
+  "slug": "calculadora-de-dias-entre-datas",
+  "name": "Diferença entre datas",
+  "tag": "Dias entre datas ou somar dias a uma data",
+  "search": [
+    "dias entre datas",
+    "quantos dias faltam",
+    "contagem regressiva",
+    "semanas entre datas",
+    "quantos dias se passaram",
+    "contar dias"
+  ],
+  "title": "Calculadora de datas: diferença em dias, somar e subtrair",
+  "description": "Conte os dias, semanas, meses e dias de segunda a sexta entre duas datas, ou some e subtraia anos, meses, semanas e dias de uma data.",
+  "h1": "Calculadora de diferença entre datas",
+  "lede": "Conte o tempo entre duas datas ou avance e volte uma data em um período escolhido.",
+  "labels": {
+    "mode.between": "Entre duas datas",
+    "mode.add": "Somar ou subtrair",
+    "field.start": "Data inicial",
+    "field.end": "Data final",
+    "field.count": "Último dia",
+    "field.date": "Data",
+    "field.op": "Operação",
+    "field.years": "Anos",
+    "field.months": "Meses",
+    "field.weeks": "Semanas",
+    "field.days": "Dias",
+    "opt.count.exclusive": "Não contar a data final",
+    "opt.count.inclusive": "Contar também a data final",
+    "opt.op.add": "Somar",
+    "opt.op.subtract": "Subtrair",
+    "out.total": "Dias",
+    "out.span": "Em anos, meses e dias",
+    "out.weeks": "Em semanas e dias",
+    "out.working": "Dias de segunda a sexta",
+    "cap.exclusive": "Dias de {start} a {end}, sem contar a data final: {total}",
+    "cap.inclusive": "Dias de {start} a {end}, contando as duas datas: {total}",
+    "cap.add": "Avançando a partir de {date}, chega-se a {result}",
+    "cap.subtract": "Voltando a partir de {date}, chega-se a {result}",
+    "note.swapped": "A data final é anterior à inicial, então as duas foram trocadas.",
+    "note.holidays": "Os dias de segunda a sexta incluem os feriados. Subtraia você os feriados do seu país.",
+    "err.range": "O resultado está fora do calendário aceito por esta calculadora."
+  },
+  "how": {
+    "text": [
+      "Na primeira fórmula, J dá o número sequencial do dia de uma data, D₁ é a data mais antiga e D₂ a mais recente, e n é o número de dias entre elas. Contar a data final acrescenta um a n.",
+      "A segunda fórmula divide n em w semanas completas e r dias restantes.",
+      "Na terceira fórmula, D é a data de partida e D′ o resultado. M avança D em y anos e m meses e, se esse dia não existir, para no último dia do mês. As w semanas e os d dias são aplicados depois. A subtração usa os mesmos passos no sentido inverso."
+    ]
+  },
+  "example": {
+    "text": [
+      "Quanto tempo há de {start} até {end}?",
+      "A diferença em dias é {total}, ou seja, {weeks}. Desse total, os dias de segunda a sexta são {working}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "A data final deve ser contada?",
+      "a": "Conte quando os dois dias são usados, como em uma folga de segunda a sexta, que dura [[5]] dias. Não conte quando medir o tempo decorrido, como as noites em um hotel."
+    },
+    {
+      "q": "Quanto é um mês depois de 31 de janeiro?",
+      "a": "O último dia de fevereiro: dia 28, ou 29 em ano bissexto. Não existe 31 de fevereiro no calendário, então o resultado para no fim do mês."
+    },
+    {
+      "q": "Quais anos são bissextos?",
+      "a": "Os divisíveis por [[4]], exceto os anos que fecham um século, a não ser que sejam divisíveis por [[400]]. Assim, 2000 foi bissexto e 1900 não."
+    },
+    {
+      "q": "Por que somar um mês e depois subtrair nem sempre volta à mesma data?",
+      "a": "Os fins de mês perdem informação. Somar um mês a 31 de março dá 30 de abril, e voltar um mês a partir daí dá 30 de março."
+    }
+  ]
+}

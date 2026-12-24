@@ -1,0 +1,42 @@
+{
+  "name": "@wp/sunnycalculator",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "build:full": "node tests/build-full.ts",
+    "typecheck": "astro check",
+    "test": "vitest run",
+    "test:build": "vitest run --config vitest.build.config.ts",
+    "e2e": "playwright test",
+    "screens": "node tests/screens.ts",
+    "smoke": "node tests/smoke.ts",
+    "uptime": "node tests/uptime.ts",
+    "deploy": "wrangler pages deploy dist --project-name sunnycalculator --branch main"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^6.1.7",
+    "@tailwindcss/vite": "^4.3.5",
+    "@wp/calc": "workspace:*",
+    "@wp/themes": "workspace:*",
+    "@wp/ui": "workspace:*",
+    "astro": "^7.5.3",
+    "katex": "^0.19.1",
+    "preact": "^11.3.0",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.66.1",
+    "@types/katex": "^0.16.8",
+    "@wp/config": "workspace:*",
+    "sharp": "^0.35.6",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2",
+    "wrangler": "4.177.0"
+  }
+}

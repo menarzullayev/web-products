@@ -1,0 +1,11 @@
+packages:
+  - apps/*
+  - packages/*
+allowBuilds:
+  esbuild: true
+  workerd: true
+  sharp: true
+# Fixed versions for build tools whose own dependencies still ask for older ones
+overrides:
+  domutils@<4.1.0: ^4.1.0
+  css-what@<8.1.0: ^8.1.0

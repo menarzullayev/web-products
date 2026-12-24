@@ -1,0 +1,58 @@
+{
+  "slug": "oddiy-kalkulyator",
+  "name": "Oddiy kalkulyator",
+  "tag": "Qoʻshish, ayirish, koʻpaytirish, boʻlish",
+  "search": [
+    "kalkulyator",
+    "qoʻshish",
+    "ayirish",
+    "koʻpaytirish",
+    "boʻlish",
+    "hisoblagich",
+    "arifmetika",
+    "onlayn kalkulyator"
+  ],
+  "title": "Oddiy onlayn kalkulyator: foiz va qavslar bilan",
+  "description": "Yigʻindi, ayirma, koʻpaytma va boʻlinmani hisoblaydigan bepul kalkulyator, foiz va qavslar bilan. Yozayotganingizda butun ifoda koʻrinib turadi.",
+  "h1": "Oddiy kalkulyator",
+  "lede": "Butun hisobni ekrandagi tugmalar yoki klaviatura orqali yozing va javobga ishonishdan oldin uni tekshiring.",
+  "labels": {
+    "field.expr": "Ifoda",
+    "err.syntax": "Bu ifodani oʻqib boʻlmadi. Amal belgilari va qavslarni tekshiring.",
+    "err.incomplete": "Yozishda davom eting: ifoda hali tugallanmagan.",
+    "err.factorial": "Faktorial uchun 0 dan 170 gacha butun son kerak.",
+    "note.percentAdded": "Foiz undan oldingi sondan olinadi: {base} ga {amount} qoʻshildi.",
+    "note.percentOff": "Foiz undan oldingi sondan olinadi: {base} dan {amount} ayirildi."
+  },
+  "how": {
+    "text": [
+      "Koʻpaytirish va boʻlish qoʻshish va ayirishdan oldin bajariladi, qavs ichidagi amallar esa hammasidan oldin. Birinchi formulada a, b va c istalgan sonlar.",
+      "p foiz qoʻshuv yoki ayiruv belgisidan keyin kelsa, u oʻzidan oldingi a miqdorning shuncha foizini bildiradi. Ikkinchi va uchinchi formulalar shuni koʻrsatadi. Boshqa barcha hollarda foiz belgisi sonni [[100]] ga boʻladi.",
+      "Hisob oʻnli sanoq tizimida bajariladi, shuning uchun [[0.1]] + [[0.2]] kabi yigʻindi roppa-rosa [[0.3]] chiqadi."
+    ]
+  },
+  "example": {
+    "text": [
+      "Toʻgarak har biri [[12.5]] turadigan [[48]] ta futbolka buyurtma qiladi va yetkazib berish uchun [[20]] toʻlaydi. Hisob ifodasi: {expr}.",
+      "Avval koʻpaytirish bajariladi, soʻng yetkazib berish haqi qoʻshiladi. Jami: {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Nega 2 + 3 × 4 ifodaning qiymati 20 emas, 14?",
+      "a": "Koʻpaytirish qoʻshishdan oldin bajariladi: avval 3 × 4 hisoblanadi, keyin 12 ga 2 qoʻshiladi. Avval qoʻshish kerak boʻlsa, (2 + 3) × 4 deb yozing."
+    },
+    {
+      "q": "Foiz tugmasi qanday ishlaydi?",
+      "a": "Qoʻshuv yoki ayiruvdan keyin u chapdagi sonning ulushini oladi: [[200]] + 10% javobi [[220]]. Koʻpaytirish belgisidan keyin esa oddiy kasr boʻladi: [[200]] × 10% javobi 20."
+    },
+    {
+      "q": "Har bir qavsni yopish shartmi?",
+      "a": "Ifoda oxiridagi yopuvchi qavslarni yozmasa ham boʻladi. Ochilmagan qavsni yopish esa xato deb koʻrsatiladi."
+    },
+    {
+      "q": "Nega nolga boʻlib boʻlmaydi?",
+      "a": "Boʻlish sonda boʻluvchi necha marta borligini soʻraydi. Nechta nol qoʻshsangiz ham, yigʻindi noldan boshqa boʻlmaydi, shuning uchun javob yoʻq."
+    }
+  ]
+}

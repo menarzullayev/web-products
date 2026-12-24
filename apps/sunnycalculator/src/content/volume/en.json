@@ -1,0 +1,91 @@
+{
+  "slug": "volume-calculator",
+  "name": "Volume",
+  "tag": "Box, tank, cylinder, sphere",
+  "search": [
+    "cubic metres",
+    "litres",
+    "cylinder",
+    "sphere",
+    "capacity",
+    "cube"
+  ],
+  "title": "Volume Calculator: Box, Cylinder, Cone, Sphere and More",
+  "description": "Calculate the volume, capacity and surface area of a box, cube, cylinder, cone, sphere, rectangular pyramid or capsule in centimetres or inches.",
+  "h1": "Volume Calculator",
+  "lede": "Pick a solid and type its inside or outside measurements to see how much space it takes and how much it can hold.",
+  "labels": {
+    "field.shape": "Solid",
+    "opt.shape.box": "Rectangular box",
+    "opt.shape.cube": "Cube",
+    "opt.shape.cylinder": "Cylinder",
+    "opt.shape.cone": "Cone",
+    "opt.shape.sphere": "Sphere",
+    "opt.shape.pyramid": "Rectangular pyramid",
+    "opt.shape.capsule": "Capsule",
+    "field.length": "Length",
+    "field.width": "Width",
+    "field.side": "Edge",
+    "field.radius": "Radius",
+    "field.height": "Height",
+    "field.middle": "Length of the straight part",
+    "out.volume": "Volume",
+    "out.capacity": "Capacity",
+    "out.surface": "Surface area",
+    "cap.box": "A box of {length} × {width} × {height} has a volume of {volume}",
+    "cap.cube": "A cube with edge {side} has a volume of {volume}",
+    "cap.cylinder": "The cylinder has a volume of {volume} and holds {capacity}",
+    "cap.cone": "The cone has a volume of {volume} and holds {capacity}",
+    "cap.sphere": "A sphere of radius {radius} has a volume of {volume}",
+    "cap.pyramid": "The pyramid has a volume of {volume}",
+    "cap.capsule": "The capsule has a volume of {volume} and holds {capacity}",
+    "step.box": "Multiply length, width and height.",
+    "step.cube": "Raise the edge to the third power.",
+    "step.cylinder": "Multiply the area of the circular base by the height.",
+    "step.cone": "A cone holds a third of the cylinder with the same base and height.",
+    "step.sphere": "Cube the radius and multiply by four thirds of π.",
+    "step.pyramid": "Take a third of the base area times the height.",
+    "step.capsule": "Add a cylinder and the two half spheres at its ends.",
+    "step.surface": "Add up the area of the outer faces.",
+    "step.capacity": "Expressed as a liquid measure, the volume is {capacity}."
+  },
+  "how": {
+    "tex": [
+      "V = l w h, \\quad V = a^3",
+      "V = \\pi r^2 h, \\quad V = \\tfrac{1}{3} \\pi r^2 h",
+      "V = \\tfrac{4}{3} \\pi r^3",
+      "V = \\tfrac{1}{3} l w h",
+      "V = \\pi r^2 \\left(\\tfrac{4}{3} r + m\\right)"
+    ],
+    "text": [
+      "V is the volume, l the length, w the width, h the height and a the edge of a cube. The radius r belongs to round solids.",
+      "The cylinder and the cone share a base and height, yet the cone holds one third as much. A pyramid relates to a box in the same way.",
+      "A capsule is a cylinder of length m closed by two half spheres of the same radius, so its total length is m plus twice r.",
+      "Capacity uses [[1000]] cubic centimetres to the litre. The US gallon is exactly [[231]] cubic inches."
+    ]
+  },
+  "example": {
+    "text": [
+      "An aquarium measures {length} by {width} and is {height} high.",
+      "The three sizes multiplied together give {volume}, or {capacity} of water when filled to the brim. Its six faces have a total area of {surface}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "What is the difference between volume and capacity?",
+      "a": "Volume is the space a solid occupies. Capacity is how much a container can hold, so it should be worked out from the inside measurements."
+    },
+    {
+      "q": "How much does the water in a tank weigh?",
+      "a": "A litre of fresh water weighs close to one kilogram. A tank holding [[200]] litres therefore carries about [[200]] kilograms of water, plus its own weight."
+    },
+    {
+      "q": "Can I use the cylinder formula for a tank lying on its side?",
+      "a": "Yes for a full tank, with the length of the tank as the height. A partly filled horizontal tank needs a different formula that this page does not cover."
+    },
+    {
+      "q": "Is the surface area of an open container the same?",
+      "a": "No. The figure shown includes every face, so for a box without a lid subtract the length times the width."
+    }
+  ]
+}

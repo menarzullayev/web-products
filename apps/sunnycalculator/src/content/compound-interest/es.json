@@ -1,0 +1,82 @@
+{
+  "slug": "calculadora-de-interes-compuesto",
+  "name": "Interés compuesto",
+  "tag": "Ahorro con aportaciones mensuales",
+  "search": [
+    "inversión",
+    "intereses sobre intereses",
+    "depósito",
+    "plazo fijo",
+    "rendimiento del ahorro",
+    "tae",
+    "capitalización"
+  ],
+  "title": "Calculadora de interés compuesto con aportaciones mensuales",
+  "description": "Ver cómo crecen un capital inicial y las aportaciones mensuales con interés compuesto, capitalizado de cada año a cada día, con tabla y gráfico año por año.",
+  "h1": "Calculadora de interés compuesto",
+  "lede": "Con el capital inicial, la aportación mensual y el interés anual se obtiene el saldo al final del plazo.",
+  "labels": {
+    "field.principal": "Capital inicial",
+    "field.monthly": "Aportación mensual",
+    "field.rate": "Interés anual",
+    "field.years": "Plazo",
+    "field.freq": "Capitalización",
+    "hint.monthly": "Se añade al final de cada mes",
+    "opt.freq.yearly": "Anual",
+    "opt.freq.halfYearly": "Semestral",
+    "opt.freq.quarterly": "Trimestral",
+    "opt.freq.monthly": "Mensual",
+    "opt.freq.daily": "Diaria (365)",
+    "out.balance": "Saldo final",
+    "out.deposited": "Total aportado",
+    "out.interest": "Intereses ganados",
+    "out.effective": "Tasa anual efectiva",
+    "cap.balance": "Saldo al final del plazo (años: {years})",
+    "step.rate": "Hallar el tipo mensual que produce el mismo crecimiento que la capitalización elegida.",
+    "step.balance": "Hacer crecer el capital inicial y cada aportación mensual hasta el final del plazo.",
+    "step.interest": "Restar el dinero aportado para obtener los intereses.",
+    "col.year": "Año",
+    "col.deposited": "Aportado",
+    "col.interest": "Intereses",
+    "col.balance": "Saldo",
+    "axis.year": "Año",
+    "ser.deposited": "Aportado",
+    "ser.interest": "Intereses",
+    "err.months": "El plazo debe ser un número entero de meses."
+  },
+  "how": {
+    "text": [
+      "Interés compuesto significa que los intereses se suman al saldo y después generan intereses a su vez. Aquí r es el interés anual y n es el número de veces al año que se abonan. Como las aportaciones son mensuales, la primera fórmula los convierte en un tipo mensual equivalente i.",
+      "En la segunda fórmula, P es el capital inicial, d la aportación mensual, m el número de meses y A el saldo final. Cada aportación se hace al final de su mes. Con un interés cero, el saldo es simplemente P más d por m.",
+      "La tercera fórmula da la tasa anual efectiva E, el crecimiento de un año completo con la capitalización incluida. Sirve para comparar ofertas que capitalizan con distinta frecuencia."
+    ]
+  },
+  "example": {
+    "text": [
+      "Se empieza con {principal}, se añaden {monthly} al final de cada mes y se obtiene un {rate} anual. Plazo en años: {years}.",
+      "En total se aportan {deposited}, el saldo llega a {balance} y, de esa cantidad, {interest} son intereses."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿En qué se diferencia el interés compuesto del interés simple?",
+      "a": "El interés simple se paga solo sobre el capital inicial. [[$1000]] al [[5]]% durante [[10]] años se convierten en [[$1500]] con interés simple y en [[$1628.89]] si los intereses se capitalizan cada año."
+    },
+    {
+      "q": "¿Se nota mucho la capitalización diaria?",
+      "a": "Menos de lo que se suele esperar. [[$1000]] al [[5]]% durante [[10]] años pasan a ser [[$1628.89]] con capitalización anual y [[$1648.66]] con capitalización diaria. El tipo de interés y el número de años pesan mucho más."
+    },
+    {
+      "q": "¿Cuánto se tarda en duplicar el dinero?",
+      "a": "Para una estimación rápida, se divide [[72]] entre el interés anual. Al [[6]]% salen unos [[12]] años. La regla supone capitalización anual y ninguna aportación nueva, y funciona mejor con tipos moderados."
+    },
+    {
+      "q": "¿El resultado tiene en cuenta impuestos, comisiones e inflación?",
+      "a": "No. Los impuestos sobre los intereses y las comisiones de la cuenta reducen el saldo, y la inflación reduce lo que se puede comprar con él. Para estimar el poder adquisitivo, se puede restar al interés la inflación prevista, como aproximación."
+    },
+    {
+      "q": "¿Y si la aportación se hace al principio de cada mes?",
+      "a": "Entonces cada aportación genera un mes más de intereses, de modo que las aportaciones y sus intereses llegan a (1 + i) veces el valor calculado aquí, donde i es el tipo mensual."
+    }
+  ]
+}

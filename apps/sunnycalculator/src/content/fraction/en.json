@@ -1,0 +1,88 @@
+{
+  "slug": "fraction-calculator",
+  "name": "Fraction",
+  "tag": "Add, divide, simplify, convert",
+  "search": [
+    "fractions",
+    "mixed number",
+    "numerator",
+    "denominator",
+    "simplify fraction",
+    "add fractions"
+  ],
+  "title": "Fraction Calculator: Add, Subtract, Multiply, Divide",
+  "description": "Add, subtract, multiply or divide two fractions, reduce a fraction to lowest terms, or turn a decimal into a fraction. Every step is shown.",
+  "h1": "Fraction Calculator",
+  "lede": "Work with two fractions, reduce one, or write a decimal number as a fraction. Answers come in lowest terms.",
+  "labels": {
+    "mode.calc": "Two fractions",
+    "mode.simplify": "Simplify",
+    "mode.decimal": "From decimal",
+    "field.n1": "First numerator",
+    "field.d1": "First denominator",
+    "field.op": "Operation",
+    "field.n2": "Second numerator",
+    "field.d2": "Second denominator",
+    "field.n": "Numerator",
+    "field.d": "Denominator",
+    "field.value": "Decimal number",
+    "opt.op.add": "Add (+)",
+    "opt.op.sub": "Subtract (−)",
+    "opt.op.mul": "Multiply (×)",
+    "opt.op.div": "Divide (÷)",
+    "out.mixed": "Mixed number",
+    "out.decimal": "Decimal value",
+    "cap.add": "{n1}/{d1} + {n2}/{d2} = {result}",
+    "cap.sub": "{n1}/{d1} − {n2}/{d2} = {result}",
+    "cap.mul": "{n1}/{d1} × {n2}/{d2} = {result}",
+    "cap.div": "{n1}/{d1} ÷ {n2}/{d2} = {result}",
+    "cap.simplify": "{n}/{d} in lowest terms is {result}",
+    "cap.decimal": "{value} written as a fraction is {result}",
+    "step.common": "Rewrite both fractions over the lowest common denominator.",
+    "step.add": "Add the numerators and keep the denominator.",
+    "step.sub": "Subtract the second numerator from the first and keep the denominator.",
+    "step.flip": "To divide by a fraction, multiply by it turned upside down.",
+    "step.mul": "Multiply the numerators together and the denominators together.",
+    "step.places": "Write the digits over a power of ten, one zero for each decimal place.",
+    "step.gcd": "Divide the numerator and denominator by their greatest common divisor, {gcd}.",
+    "step.lowest": "The numerator and denominator share no divisor above 1, so only the sign and a denominator of 1 are tidied.",
+    "err.places": "Use at most 15 decimal places."
+  },
+  "how": {
+    "tex": [
+      "\\frac{a}{b} \\pm \\frac{c}{d} = \\frac{a \\cdot \\frac{L}{b} \\pm c \\cdot \\frac{L}{d}}{L}",
+      "\\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{ac}{bd}",
+      "\\frac{a}{b} \\div \\frac{c}{d} = \\frac{ad}{bc}",
+      "\\frac{p}{q} = \\frac{p \\div g}{q \\div g}, \\quad g = \\gcd(p, q)"
+    ],
+    "text": [
+      "Here a and c are numerators, b and d are denominators. To add or subtract, both fractions need equal parts, so each is rewritten over L, the lowest common multiple of b and d.",
+      "Multiplication needs no common denominator. Division turns the second fraction over and then multiplies, which is why the second fraction cannot be zero.",
+      "The last formula reduces the answer: p and q are the numerator and denominator before reduction, and g is the largest whole number that divides both."
+    ]
+  },
+  "example": {
+    "text": [
+      "A recipe uses {n1}/{d1} of a cup of milk for the dough and {n2}/{d2} of a cup for the filling. How much milk is that?",
+      "Both amounts are rewritten in twelfths and added. The total is {result} cups, or {mixed}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Why can't I add the denominators?",
+      "a": "The denominator names the size of the parts. One half plus one half is two halves, which is a whole. Adding the denominators would give two quarters, which is only a half."
+    },
+    {
+      "q": "What is a mixed number?",
+      "a": "A whole number written next to a fraction smaller than 1. For example, 7/4 is the same amount as 1 3/4."
+    },
+    {
+      "q": "How do I turn a repeating decimal into a fraction?",
+      "a": "Subtract two shifted copies of the number. If x repeats the digit 3 forever, then 10x minus x is 3, so x is 3/9, or 1/3. A typed decimal ends somewhere, so this page reads it as ending there."
+    },
+    {
+      "q": "Where does the minus sign go in a negative fraction?",
+      "a": "It can stand before the fraction, on the numerator or on the denominator, and the value is the same. This calculator always puts it on the numerator."
+    }
+  ]
+}

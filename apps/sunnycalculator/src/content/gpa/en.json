@@ -1,0 +1,87 @@
+{
+  "slug": "gpa-calculator",
+  "name": "GPA",
+  "tag": "Grade point average by credits",
+  "search": [
+    "grade point average",
+    "college",
+    "university",
+    "credits",
+    "semester"
+  ],
+  "title": "GPA Calculator: Semester and Cumulative GPA",
+  "description": "Work out your grade point average on the 4-point scale from letter grades and credit hours, and add earlier terms to get your cumulative GPA.",
+  "h1": "GPA Calculator",
+  "lede": "Enter a letter grade and the credits for each course. Earlier results are optional.",
+  "labels": {
+    "field.name": "Course (optional)",
+    "field.grade": "Grade",
+    "field.credits": "Credits",
+    "field.prevGpa": "Previous GPA",
+    "field.prevCredits": "Previous credits",
+    "hint.prevGpa": "Leave both earlier fields empty for one term only.",
+    "opt.grade.aPlus": "A+ (4.0)",
+    "opt.grade.a": "A (4.0)",
+    "opt.grade.aMinus": "A− (3.7)",
+    "opt.grade.bPlus": "B+ (3.3)",
+    "opt.grade.b": "B (3.0)",
+    "opt.grade.bMinus": "B− (2.7)",
+    "opt.grade.cPlus": "C+ (2.3)",
+    "opt.grade.c": "C (2.0)",
+    "opt.grade.cMinus": "C− (1.7)",
+    "opt.grade.dPlus": "D+ (1.3)",
+    "opt.grade.d": "D (1.0)",
+    "opt.grade.dMinus": "D− (0.7)",
+    "opt.grade.f": "F (0)",
+    "out.gpa": "GPA",
+    "out.credits": "Total credits",
+    "out.points": "Grade points",
+    "out.cumulative": "Cumulative GPA",
+    "band.f": "F range",
+    "band.d": "D range",
+    "band.c": "C range",
+    "band.b": "B range",
+    "band.a": "A range",
+    "step.points": "For each course, multiply the points of the letter grade by the credits, then add the results.",
+    "step.gpa": "Divide the grade points by the total credits.",
+    "step.cumulative": "Add the points and credits of earlier terms, then divide again.",
+    "err.both": "Fill in both the previous GPA and the previous credits, or neither.",
+    "err.divzero": "The courses add up to 0 credits, so there is no average.",
+    "note.scale": "On a 4-point scale. Schools set their own limits, so check the rules of yours."
+  },
+  "how": {
+    "tex": [
+      "G = \\frac{\\sum p_i c_i}{\\sum c_i}",
+      "G_t = \\frac{G_0 c_0 + \\sum p_i c_i}{c_0 + \\sum c_i}"
+    ],
+    "text": [
+      "A GPA is an average in which big courses count for more. Each letter grade has a number of points p, and each course has a number of credits c. G is the average for the courses listed.",
+      "For a cumulative result, G with index t, the earlier average is first turned back into points by multiplying it by the earlier credits. G and c with index 0 are the earlier GPA and credits.",
+      "This page gives an A [[4]] points, a B [[3]], a C [[2]], a D [[1]] and an F nothing, with a plus or minus moving the value by about a third. Scales differ between schools: some give [[4.3]] for an A+, so check the rules of yours."
+    ]
+  },
+  "example": {
+    "text": [
+      "A student takes three courses: an A worth [[3]] credits, a B+ worth [[4]] and an A− worth [[3]].",
+      "The grade points add up to {points} over {credits} credits, so the GPA is {gpa}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Do pass or fail courses count towards GPA?",
+      "a": "At most schools a pass gives credits but no grade points and is left out of the average. A fail may count as zero points. Leave a passed course off the list and check your school's rule for failed ones."
+    },
+    {
+      "q": "What is the difference between weighted and unweighted GPA?",
+      "a": "An unweighted GPA uses the same scale for every course. A weighted one gives extra points for harder classes, so it can go above [[4]]. The calculator here is unweighted by difficulty and weighted only by credits."
+    },
+    {
+      "q": "Can one good term raise my GPA a lot?",
+      "a": "It depends on how many credits you already have. After [[15]] credits at [[3]], a term of [[15]] credits at [[4]] gives [[3.5]]. After [[90]] credits, the same term moves the average far less."
+    },
+    {
+      "q": "What if I retake a course?",
+      "a": "Schools handle retakes differently. Some replace the old grade with the new one, others keep both. List the courses the way your school counts them."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "kasr-kalkulyatori",
+  "name": "Kasrlar",
+  "tag": "Qoʻshish, boʻlish, qisqartirish, aylantirish",
+  "search": [
+    "kasr hisoblash",
+    "aralash son",
+    "surat va maxraj",
+    "kasrni qisqartirish",
+    "kasrlarni qoʻshish",
+    "drob"
+  ],
+  "title": "Kasr kalkulyatori: qoʻshish, ayirish, koʻpaytirish, boʻlish",
+  "description": "Ikki kasrni qoʻshing, ayiring, koʻpaytiring yoki boʻling, kasrni qisqartiring yoki oʻnli kasrni oddiy kasrga aylantiring. Har bir qadam koʻrsatiladi.",
+  "h1": "Kasr kalkulyatori",
+  "lede": "Ikki kasr ustida amal bajaring, kasrni qisqartiring yoki oʻnli kasrni oddiy kasr koʻrinishida yozing. Javob qisqarmas kasr boʻlib chiqadi.",
+  "labels": {
+    "mode.calc": "Ikki kasr",
+    "mode.simplify": "Qisqartirish",
+    "mode.decimal": "Oʻnli kasrdan",
+    "field.n1": "Birinchi surat",
+    "field.d1": "Birinchi maxraj",
+    "field.op": "Amal",
+    "field.n2": "Ikkinchi surat",
+    "field.d2": "Ikkinchi maxraj",
+    "field.n": "Surat",
+    "field.d": "Maxraj",
+    "field.value": "Oʻnli kasr",
+    "opt.op.add": "Qoʻshish (+)",
+    "opt.op.sub": "Ayirish (−)",
+    "opt.op.mul": "Koʻpaytirish (×)",
+    "opt.op.div": "Boʻlish (÷)",
+    "out.mixed": "Aralash son",
+    "out.decimal": "Oʻnli kasr koʻrinishi",
+    "cap.add": "{n1}/{d1} + {n2}/{d2} = {result}",
+    "cap.sub": "{n1}/{d1} − {n2}/{d2} = {result}",
+    "cap.mul": "{n1}/{d1} × {n2}/{d2} = {result}",
+    "cap.div": "{n1}/{d1} ÷ {n2}/{d2} = {result}",
+    "cap.simplify": "{n}/{d} qisqartirilganda: {result}",
+    "cap.decimal": "{value} oddiy kasr koʻrinishida: {result}",
+    "step.common": "Ikkala kasrni eng kichik umumiy maxrajga keltiring.",
+    "step.add": "Suratlarni qoʻshing, maxrajni oʻzgartirmang.",
+    "step.sub": "Birinchi suratdan ikkinchisini ayiring, maxrajni oʻzgartirmang.",
+    "step.flip": "Kasrga boʻlish uchun uning teskarisiga koʻpaytiring.",
+    "step.mul": "Suratni suratga, maxrajni maxrajga koʻpaytiring.",
+    "step.places": "Raqamlarni suratga yozing, maxrajga esa verguldan keyingi xonalar soncha nolli 10 ning darajasini qoʻying.",
+    "step.gcd": "Surat va maxrajni ularning eng katta umumiy boʻluvchisiga boʻling: {gcd}.",
+    "step.lowest": "Surat va maxrajning 1 dan katta umumiy boʻluvchisi yoʻq, shuning uchun faqat ishora va 1 ga teng maxraj tartibga keltiriladi.",
+    "err.places": "Verguldan keyin koʻpi bilan 15 ta raqam kiriting."
+  },
+  "how": {
+    "text": [
+      "Bu yerda a va c suratlar, b va d maxrajlar. Qoʻshish yoki ayirish uchun ikkala kasrning ulushlari teng boʻlishi kerak, shuning uchun har biri L maxrajga keltiriladi: L b va d ning eng kichik umumiy karralisidir.",
+      "Koʻpaytirishda umumiy maxraj kerak emas. Boʻlishda ikkinchi kasr agʻdarilib, keyin koʻpaytiriladi, shu sababli ikkinchi kasr nolga teng boʻlishi mumkin emas.",
+      "Oxirgi formula javobni qisqartiradi: p va q qisqartirishdan oldingi surat va maxraj, g esa ikkalasini ham boʻladigan eng katta butun son."
+    ]
+  },
+  "example": {
+    "text": [
+      "Retsept boʻyicha xamirga {n1}/{d1} stakan, ichiga solinadigan masalliqqa {n2}/{d2} stakan sut ketadi. Jami qancha sut kerak?",
+      "Ikkala miqdor oʻn ikkidan ulushlarga keltirilib qoʻshiladi. Jami stakanlar soni: {result}, aralash son koʻrinishida: {mixed}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Nega maxrajlarni qoʻshib boʻlmaydi?",
+      "a": "Maxraj ulushning kattaligini bildiradi. Yarimga yarim qoʻshilsa, ikkita yarim, yaʼni bir butun boʻladi. Maxrajlar ham qoʻshilsa, toʻrtdan ikki chiqadi, bu esa atigi yarim."
+    },
+    {
+      "q": "Aralash son nima?",
+      "a": "Butun son bilan 1 dan kichik kasr yonma-yon yozilgan son. Masalan, 7/4 va 1 3/4 bir xil miqdor."
+    },
+    {
+      "q": "Davriy oʻnli kasr oddiy kasrga qanday aylantiriladi?",
+      "a": "Sonning surilgan ikki nusxasi ayiriladi. Agar x da 3 raqami cheksiz takrorlansa, 10x dan x ni ayirsak 3 chiqadi, demak x = 3/9, yaʼni 1/3. Kiritilgan oʻnli kasr qayerdadir tugaydi, shuning uchun bu sahifa uni chekli kasr deb oʻqiydi."
+    },
+    {
+      "q": "Manfiy kasrda minus qayerga yoziladi?",
+      "a": "Uni kasr oldiga, suratga yoki maxrajga qoʻysa boʻladi, qiymat oʻzgarmaydi. Bu kalkulyator uni doim suratga yozadi."
+    }
+  ]
+}

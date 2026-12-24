@@ -1,0 +1,74 @@
+{
+  "source": {
+    "name": "OpenStax: Prealgebra 2e, 6.2 Solve General Applications of Percent",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "bill": "68.50",
+        "tip": "18",
+        "people": "1",
+        "round": "none"
+      },
+      "expect": {
+        "each": "80.83",
+        "totalTip": "12.33",
+        "total": "80.83"
+      }
+    },
+    {
+      "raw": {
+        "bill": "50",
+        "tip": "15",
+        "people": "2",
+        "round": "none"
+      },
+      "expect": {
+        "each": "28.75",
+        "totalTip": "7.50",
+        "total": "57.50"
+      }
+    },
+    {
+      "raw": {
+        "bill": "100",
+        "tip": "20",
+        "people": "3",
+        "round": "none"
+      },
+      "expect": {
+        "each": "40.00",
+        "totalTip": "20.00",
+        "total": "120.00"
+      }
+    },
+    {
+      "raw": {
+        "bill": "100",
+        "tip": "20",
+        "people": "3",
+        "round": "up"
+      },
+      "expect": {
+        "each": "40.00",
+        "totalTip": "20.00",
+        "total": "120.00"
+      }
+    },
+    {
+      "raw": {
+        "bill": "42",
+        "tip": "0",
+        "people": "4",
+        "round": "none"
+      },
+      "expect": {
+        "each": "10.50",
+        "totalTip": "0.00",
+        "total": "42.00"
+      }
+    }
+  ]
+}

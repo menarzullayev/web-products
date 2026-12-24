@@ -1,0 +1,80 @@
+{
+  "slug": "jamgarma-kalkulyatori",
+  "name": "Jamgʻarma maqsadi",
+  "tag": "Maqsad uchun oylik summa yoki muddat",
+  "search": [
+    "pul yigʻish",
+    "jamgʻarish rejasi",
+    "oylik jamgʻarma",
+    "maqsad",
+    "tejash",
+    "pul toʻplash"
+  ],
+  "title": "Jamgʻarma kalkulyatori: oylik summa yoki muddat",
+  "description": "Maqsadga oʻz vaqtida yetish uchun har oy qancha yigʻish kerakligini yoki oylik badal bilan qancha vaqt ketishini foiz va yillik jadval bilan hisoblang.",
+  "h1": "Jamgʻarma kalkulyatori",
+  "lede": "Maqsad summasini belgilang va u uchun har oy qancha yigʻish kerakligini yoki siz ajrata oladigan summa bilan qancha vaqt ketishini toping.",
+  "labels": {
+    "mode.monthly": "Oylik summa",
+    "mode.time": "Kerakli vaqt",
+    "field.goal": "Maqsad summasi",
+    "field.saved": "Yigʻilgan pul",
+    "field.rate": "Yillik foiz stavkasi",
+    "field.years": "Qancha vaqtdan keyin kerak",
+    "field.deposit": "Har oy yigʻa olasiz",
+    "out.monthly": "Har oy yigʻing",
+    "out.time": "Maqsadga yetish vaqti",
+    "out.deposited": "Oʻz pulingiz, jami",
+    "out.interest": "Foiz daromadi",
+    "out.balance": "Yakuniy qoldiq",
+    "out.months": "Oylar soni",
+    "cap.monthly": "{goal} yigʻish uchun oylik badal (yil: {years})",
+    "cap.time": "Oylik badal {deposit} boʻlsa, {goal} yigʻish vaqti",
+    "step.rate": "Bir oylik stavkani topish uchun yillik stavkani 12 ga boʻling.",
+    "step.monthly": "Maqsaddan bor jamgʻarmangizning oʻsgan qiymatini ayiring, qolganini oylarga taqsimlang va tiyingacha yuqoriga yaxlitlang.",
+    "step.time": "Qoldiq maqsadga yetguncha uni oyma-oy hisoblab boring. Bu oʻsha oydagi qoldiq.",
+    "step.already": "Bor jamgʻarmangizning oʻzi oʻsib, maqsad summasiga yetadi.",
+    "note.already": "Yigʻib qoʻygan pulingiz shu muddatda maqsadga yetish uchun kifoya, shuning uchun oylik badal kerak emas.",
+    "col.year": "Yil",
+    "col.deposited": "Oʻz pulingiz",
+    "col.interest": "Foiz",
+    "col.balance": "Qoldiq",
+    "axis.year": "Yil",
+    "ser.deposited": "Oʻz pulingiz",
+    "ser.interest": "Foiz",
+    "err.months": "Muddat butun oylarga teng boʻlishi kerak.",
+    "err.reached": "Siz allaqachon shuncha yigʻgansiz. Kattaroq maqsad kiriting.",
+    "err.never": "Bu summa bilan maqsadga 100 yil ichida ham yetib boʻlmaydi. Har oy koʻproq yigʻing."
+  },
+  "how": {
+    "text": [
+      "Foiz har oy qoʻshib hisoblanadi, shuning uchun oylik stavka i yillik stavka r ni oʻn ikkiga boʻlib topiladi. Badallar har oy oxirida kiritiladi.",
+      "Ikkinchi formula oylik badal d ni beradi. G maqsad summasi, S hozir bor pulingiz, m oylar soni. Foiz boʻlmasa, u yetmayotgan summani m ga boʻlishga aylanadi. Maqsadga bir necha tiyin yetmay qolmasligi uchun javob yuqoriga yaxlitlanadi.",
+      "Vaqtni topish uchun qoldiq S dan boshlab uchinchi formula bilan oyma-oy hisoblanadi. Qoldiq G dan kam boʻlmagan birinchi k oy javob boʻladi."
+    ]
+  },
+  "example": {
+    "text": [
+      "Maqsad {goal}, muddat (yil): {years}. Hozir {saved} bor, hisobingizga yillik {rate} foiz beriladi.",
+      "Har oy {monthly} ajratishingiz kerak. Shunda oʻz pulingiz jami {deposited} boʻladi, foiz esa {interest} qoʻshadi."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Foizsiz har oy qancha yigʻishim kerak?",
+      "a": "Maqsad summasidan bor pulingizni ayirib, oylar soniga boʻling. Noldan boshlab [[4]] yilda [[$12000]] yigʻish uchun oyiga [[$250]] kerak."
+    },
+    {
+      "q": "Qaysi foiz stavkasini kiritishim kerak?",
+      "a": "Jamgʻarma hisobingiz yoki omonatingiz amalda beradigan stavkani kiriting. U saqlanib qolishiga ishonchingiz komil boʻlmasa, pastroq stavka yoki nol kiriting, ortiqcha foizni esa zaxira deb biling."
+    },
+    {
+      "q": "Nega yakuniy qoldiq maqsaddan biroz koʻp?",
+      "a": "Badal butun tiyingacha yaxlitlanadi, vaqtni hisoblashda esa oxirgi oyda ham badal toʻliq kiritiladi. Ikkalasi ham qoldiqni maqsaddan sal oshirib yuborishi mumkin."
+    },
+    {
+      "q": "Narxlar oshishini hisobga olishim kerakmi?",
+      "a": "Maqsad bir necha yil narida boʻlsa, ha. Siz yigʻayotgan narsa bugun [[$10000]] tursa va narxlar yiliga [[3]]% oshsa, [[5]] yildan keyin u taxminan [[$11593]] turadi."
+    }
+  ]
+}

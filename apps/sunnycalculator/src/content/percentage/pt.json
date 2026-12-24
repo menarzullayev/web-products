@@ -1,0 +1,84 @@
+{
+  "slug": "calculadora-de-porcentagem",
+  "name": "Porcentagem",
+  "tag": "Parte, variação, acréscimo e desconto",
+  "search": [
+    "por cento",
+    "variação percentual",
+    "aumento",
+    "redução",
+    "% de um número",
+    "proporção",
+    "calcular %"
+  ],
+  "title": "Calculadora de porcentagem: quanto é X% de um número",
+  "description": "Calcule a porcentagem de um número, quantos por cento um é de outro, o total a partir de uma parte ou a variação percentual, sempre com a resolução.",
+  "h1": "Calculadora de porcentagem",
+  "lede": "Escolha a sua pergunta, digite dois números e veja a resposta enquanto digita.",
+  "labels": {
+    "mode.of": "X% de Y",
+    "mode.is": "X é quantos % de Y",
+    "mode.whole": "X é Y% de quanto",
+    "mode.change": "Variação %",
+    "mode.adjust": "Y ± X%",
+    "say.of": "Quanto é {pct} % de {num}?",
+    "say.is": "{part} é quantos % de {whole}?",
+    "say.whole": "{part} é {pct} % de qual número?",
+    "say.change": "Qual é a variação em % de {from} para {to}?",
+    "field.pct": "Porcentagem",
+    "field.num": "Número",
+    "field.part": "Parte (X)",
+    "field.whole": "Total (Y)",
+    "field.from": "De",
+    "field.to": "Para",
+    "out.diff": "Diferença",
+    "out.up": "Com acréscimo",
+    "out.down": "Com desconto",
+    "out.part": "Valor da porcentagem",
+    "cap.of": "{pct} de {num} é {result}",
+    "cap.is": "{part} é {result} de {whole}",
+    "cap.whole": "{part} é {pct} de {result}",
+    "cap.change": "De {from} para {to}, a variação é de {result}",
+    "cap.adjust": "{num} mais {pct} é {up}, menos {pct} é {down}",
+    "step.of": "Multiplique o número pela porcentagem e divida por 100.",
+    "step.is": "Divida a parte pelo total e multiplique por 100.",
+    "step.whole": "Divida a parte pela porcentagem e multiplique por 100.",
+    "step.diff": "Subtraia o valor inicial do novo valor.",
+    "step.change": "Divida a diferença pelo valor inicial e multiplique por 100.",
+    "step.up": "Some o resultado ao número.",
+    "step.down": "Ou subtraia-o do número.",
+    "err.fromZero": "A variação a partir de 0 é indefinida: não se pode dividir por 0.",
+    "note.negativeBase": "O valor inicial é negativo, então a diferença é dividida pelo valor absoluto dele. Assim, o sinal de mais sempre indica aumento."
+  },
+  "how": {
+    "text": [
+      "Porcentagem é uma quantidade de centésimos. Para calcular uma parte, transforme a porcentagem em uma fração de 100 e multiplique pelo total: essa é a primeira fórmula, em que X é a porcentagem e Y é o número.",
+      "A segunda fórmula faz o caminho inverso. Ela mostra quantos centésimos do total Y a parte X representa. A terceira encontra o total Y quando se sabe que a parte X é p por cento dele.",
+      "A quarta fórmula compara um novo valor B com um valor antigo A. A base é sempre o valor antigo. Quando A é negativo, usa-se o valor absoluto, para que um aumento continue positivo."
+    ]
+  },
+  "example": {
+    "text": [
+      "Uma jaqueta custa {num} e a loja dá {pct} de desconto. Quanto você economiza?",
+      "Multiplique {num} por {pct} e divida por [[100]]. Você economiza {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Por que uma queda de [[50]]% não é compensada por uma alta de [[50]]%?",
+      "a": "Porque a base muda. [[200]] com queda de [[50]]% vira [[100]], e [[100]] com alta de [[50]]% chega só a [[150]]. Para voltar a [[200]], é preciso uma alta de [[100]]%."
+    },
+    {
+      "q": "Qual é a diferença entre por cento e pontos percentuais?",
+      "a": "Pontos percentuais são a simples subtração de duas porcentagens. Se uma taxa vai de [[4]]% para [[5]]%, ela sobe [[1]] ponto percentual, mas [[25]]% em relação ao valor anterior."
+    },
+    {
+      "q": "Uma porcentagem pode ser maior que [[100]]?",
+      "a": "Sim, quando a parte é maior que o total. [[150]] é [[300]]% de [[50]]. Já uma queda não pode passar de [[100]]% para um valor que continua acima de zero."
+    },
+    {
+      "q": "Como calcular porcentagem de cabeça?",
+      "a": "Comece por [[10]]%: mova a vírgula uma casa para a esquerda. Metade disso é [[5]]%, e um décimo é [[1]]%. Some as partes: [[15]]% de [[80]] é [[8]] mais [[4]], ou seja, [[12]]."
+    }
+  ]
+}

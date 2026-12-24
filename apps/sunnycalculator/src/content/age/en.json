@@ -1,0 +1,66 @@
+{
+  "slug": "age-calculator",
+  "name": "Age",
+  "tag": "Years, months, days and next birthday",
+  "search": [
+    "how old",
+    "birthday",
+    "date of birth",
+    "years old"
+  ],
+  "title": "Age Calculator: Your Exact Age in Years, Months and Days",
+  "description": "Work out an exact age from a date of birth, on today or any other date, with total months, weeks and days and the time left until the next birthday.",
+  "h1": "Age Calculator",
+  "lede": "Enter a date of birth to see the age today, or change the second date to see the age on another day.",
+  "labels": {
+    "field.birth": "Date of birth",
+    "field.on": "Age on this date",
+    "out.months": "Total months",
+    "out.weeks": "Total weeks",
+    "out.days": "Total days",
+    "out.next": "Next birthday",
+    "out.until": "Days until the next birthday",
+    "out.born": "Born on",
+    "cap.age": "On {on}, the age of someone born on {birth} is {result}",
+    "note.leapBirthday": "This birthday is 29 February. In years without that date it is counted on 1 March.",
+    "err.order": "This date is before the date of birth."
+  },
+  "how": {
+    "tex": [
+      "D_2 = A(12y + m) + d",
+      "w = \\left\\lfloor \\frac{n}{7} \\right\\rfloor"
+    ],
+    "text": [
+      "In the first formula, D₂ is the date the age is measured on and A(k) is the date k whole months after birth. The age is y years, m months and d days. Whole months are counted as far as they fit, always from the day of the month you were born on, and the days left over make up d.",
+      "When a month is too short to have that day, its last day is used. Someone born on 31 January completes one month on the last day of February. A 29 February birthday is the exception for yearly dates: in other years it falls on 1 March.",
+      "In the second formula, n is the total number of days between the two dates and w is the number of full weeks in them. Dates are calendar dates, so the hour of birth and time zones play no part."
+    ]
+  },
+  "example": {
+    "values": {
+      "on": "2026-12-24"
+    },
+    "text": [
+      "Take a person born on {birth} and measure the age on {on}.",
+      "The answer is {result}. That is {months} full months or {days} days, and the next birthday, {next}, is {until} days away."
+    ]
+  },
+  "faq": [
+    {
+      "q": "How old is someone born on 29 February in a normal year?",
+      "a": "This calculator adds the year on 1 March. Laws differ between countries, and some treat 28 February as the legal date, so check the local rule when it matters."
+    },
+    {
+      "q": "Does the day of birth count as a day of life?",
+      "a": "No. The total is the number of nights between the two dates, so it is 0 on the day of birth and 1 on the following day."
+    },
+    {
+      "q": "Why can two ages with the same number of months differ in days?",
+      "a": "Months have [[28]] to [[31]] days. The total number of days is exact, while years and months describe positions on the calendar."
+    },
+    {
+      "q": "Can I find an age on a past or future date?",
+      "a": "Yes. Change the second date. It can be the day of an exam, a trip or a retirement, as long as it is not before the date of birth."
+    }
+  ]
+}

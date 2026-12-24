@@ -1,0 +1,17 @@
+---
+import { LANGS } from '@wp/ui/settings.ts';
+import { CALCULATORS } from '../manifest.ts';
+import { homePath, pathOf } from '../site.ts';
+// The installed app opens here. It goes to the calculator the visitor chose, or to the home page.
+const map = JSON.stringify(Object.fromEntries(LANGS.map((l) => [l, { '': homePath(l), ...Object.fromEntries(CALCULATORS.map((c) => [c.id, pathOf(c.id, l)])) }])));
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>SunnyCalculator</title>
+    <script is:inline set:html={`(function(){var M=${map},l=new URLSearchParams(location.search).get('l'),m=M.hasOwnProperty(l)?M[l]:M.en,s='';try{s=JSON.parse(localStorage.getItem('wp.start'))||''}catch(_){}location.replace(Object.prototype.hasOwnProperty.call(m,s)?m[s]:m[''])})()`} />
+  </head>
+  <body><a href="/">SunnyCalculator</a></body>
+</html>

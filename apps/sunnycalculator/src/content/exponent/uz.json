@@ -1,0 +1,71 @@
+{
+  "slug": "daraja-va-ildiz-kalkulyatori",
+  "name": "Daraja va ildiz",
+  "tag": "Daraja, ildiz va logarifm",
+  "search": [
+    "daraja",
+    "darajaga koʻtarish",
+    "ildiz",
+    "kvadrat",
+    "kub",
+    "stepen"
+  ],
+  "title": "Daraja kalkulyatori: daraja, ildiz va logarifm",
+  "description": "Sonni istalgan darajaga koʻtaring, kvadrat, kub yoki yuqori darajali ildiz chiqaring, istalgan asosli logarifmni toping. Manfiy va kasr koʻrsatkich ham mumkin.",
+  "h1": "Daraja, ildiz va logarifm kalkulyatori",
+  "lede": "Bir joyda uchta bogʻliq savol: daraja nechaga teng, qaysi son darajaga koʻtarilgan va daraja koʻrsatkichi qancha boʻlgan.",
+  "labels": {
+    "mode.power": "Daraja",
+    "mode.root": "Ildiz",
+    "mode.log": "Logarifm",
+    "field.base": "Asos",
+    "field.exp": "Daraja koʻrsatkichi",
+    "field.x": "Son",
+    "field.degree": "Ildiz koʻrsatkichi",
+    "field.arg": "Son",
+    "field.logBase": "Logarifm asosi",
+    "out.ln": "Natural logarifm",
+    "out.log10": "Oʻnli logarifm",
+    "cap.power": "Asos {base}, koʻrsatkich {exp}, daraja: {result}",
+    "cap.root": "{x} sonidan {degree}-darajali ildiz: {result}",
+    "cap.log": "{arg} sonining {logBase} asosli logarifmi: {result}",
+    "step.power": "Asosni daraja koʻrsatkichida koʻrsatilgancha marta koʻpaytuvchi qilib oling.",
+    "step.negative": "Manfiy koʻrsatkichli daraja 1 ni musbat koʻrsatkichli darajaga boʻlganga teng.",
+    "step.fractional": "Kasr koʻrsatkichli daraja logarifmlar orqali hisoblanadi.",
+    "step.root": "Ildiz ham daraja: uning koʻrsatkichi 1 ni ildiz koʻrsatkichiga boʻlganga teng.",
+    "step.oddRoot": "Manfiy sonning toq darajali ildizi uning moduli ildiziga minus qoʻyilganiga teng.",
+    "step.log": "Sonning natural logarifmini asosning natural logarifmiga boʻling.",
+    "err.baseOne": "Asos 1 boʻlishi mumkin emas: 1 ning har qanday darajasi 1 ga teng."
+  },
+  "how": {
+    "text": [
+      "Darajada b asos, n esa daraja koʻrsatkichi. n butun boʻlsa, asos oʻziga oʻzi koʻpaytiriladi, manfiy koʻrsatkich esa teskari sonni beradi.",
+      "x dan olingan n-darajali ildiz n-darajaga koʻtarilganda x ni beradigan sondir.",
+      "Logarifm daraja koʻrsatkichini soʻraydi: x chiqishi uchun b ni qaysi darajaga koʻtarish kerak? Uni ln bilan belgilanadigan natural logarifmlar orqali hisoblash mumkin."
+    ]
+  },
+  "example": {
+    "text": [
+      "Bir varaq qogʻoz {exp} marta ikki buklandi. Har buklashda qatlamlar soni ikki barobar ortadi.",
+      "{base} asosni {exp} darajaga koʻtaring: buklangan qogʻozdagi qatlamlar soni {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Nega har qanday sonning 0-darajasi 1 ga teng?",
+      "a": "Koʻrsatkich bittaga kamayganda daraja asosga boʻlinadi. Birinchi darajadan 0-darajaga oʻtishda asos oʻziga boʻlinadi va 1 chiqadi. 0 ning 0-darajasi bu yerda aniqlanmagan deb qoldirilgan."
+    },
+    {
+      "q": "Manfiy sondan ildiz chiqarsa boʻladimi?",
+      "a": "Toq darajali ildizni ha: −8 ning kub ildizi −2. Juft darajali ildiz haqiqiy sonlarda mavjud emas, chunki juft daraja hech qachon manfiy boʻlmaydi."
+    },
+    {
+      "q": "Kasr daraja koʻrsatkichi nimani bildiradi?",
+      "a": "Maxraji ildizni, surati darajani bildiradi. Demak, 8 ning 2/3 darajasi 8 ning kub ildizini kvadratga koʻtarganga teng, yaʼni 4."
+    },
+    {
+      "q": "ln va log nimasi bilan farq qiladi?",
+      "a": "Natural logarifm ln ning asosi e soni, u taxminan [[2.71828]] ga teng. Kalkulyatorlarda asosi koʻrsatilmagan log odatda 10 asosli logarifmni bildiradi."
+    }
+  ]
+}

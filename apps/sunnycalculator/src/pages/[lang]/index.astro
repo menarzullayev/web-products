@@ -1,0 +1,7 @@
+---
+import { LANGS } from '@wp/ui/settings.ts';
+import HomePage from '../../components/HomePage.astro';
+export const getStaticPaths = () => LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }));
+const { lang } = Astro.params;
+---
+<HomePage lang={lang} />

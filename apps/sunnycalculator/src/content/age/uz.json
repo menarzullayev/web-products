@@ -1,0 +1,61 @@
+{
+  "slug": "yosh-kalkulyatori",
+  "name": "Yosh",
+  "tag": "Yil, oy, kun va keyingi tugʻilgan kun",
+  "search": [
+    "yosh hisoblash",
+    "necha yoshdaman",
+    "tugʻilgan sana",
+    "tugʻilgan kun",
+    "yoshni aniqlash",
+    "necha yosh"
+  ],
+  "title": "Yosh kalkulyatori: aniq yoshingiz yil, oy va kunlarda",
+  "description": "Tugʻilgan sana boʻyicha bugungi yoki istalgan sanadagi aniq yoshni, jami oy, hafta va kunlarni hamda keyingi tugʻilgan kungacha qolgan vaqtni hisoblang.",
+  "h1": "Yosh kalkulyatori",
+  "lede": "Bugungi yoshni koʻrish uchun tugʻilgan sanani kiriting yoki boshqa kundagi yoshni bilish uchun ikkinchi sanani oʻzgartiring.",
+  "labels": {
+    "field.birth": "Tugʻilgan sana",
+    "field.on": "Qaysi sanadagi yosh",
+    "out.months": "Jami oylar",
+    "out.weeks": "Jami haftalar",
+    "out.days": "Jami kunlar",
+    "out.next": "Keyingi tugʻilgan kun",
+    "out.until": "Tugʻilgan kungacha kunlar",
+    "out.born": "Tugʻilgan kuni",
+    "cap.age": "Tugʻilgan sana: {birth}. {on} holatiga yosh: {result}",
+    "note.leapBirthday": "Bu tugʻilgan kun 29-fevral. Bunday sana yoʻq yillarda u 1-martda hisoblanadi.",
+    "err.order": "Bu sana tugʻilgan sanadan oldin."
+  },
+  "how": {
+    "text": [
+      "Birinchi formulada D₂ yosh oʻlchanadigan sana, A(k) esa tugʻilgandan k ta toʻliq oy keyingi sana. Yosh y yil, m oy va d kundan iborat. Toʻliq oylar sigʻgancha sanaladi, har doim tugʻilgan kuningizdagi oy sanasidan boshlab, ortib qolgan kunlar esa d ni tashkil qiladi.",
+      "Oy qisqa boʻlib, unda bunday sana boʻlmasa, oyning oxirgi kuni olinadi. 31-yanvarda tugʻilgan odam fevralning oxirgi kunida bir oylik boʻladi. 29-fevraldagi tugʻilgan kun yillik sanalarda istisno: boshqa yillarda u 1-martga toʻgʻri keladi.",
+      "Ikkinchi formulada n ikki sana orasidagi jami kunlar soni, w esa ulardagi toʻliq haftalar soni. Faqat kalendar sanalari olinadi, shuning uchun tugʻilgan soat va vaqt mintaqalari hisobga olinmaydi."
+    ]
+  },
+  "example": {
+    "text": [
+      "{birth} kuni tugʻilgan odamning {on} holatiga yoshini hisoblaymiz.",
+      "Javob: {result}. Toʻliq oylar soni {months}, kunlar soni {days}. Keyingi tugʻilgan kun {next}, unga qolgan kunlar: {until}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "29-fevralda tugʻilgan odamning yoshi oddiy yilda qanday hisoblanadi?",
+      "a": "Bu kalkulyator yoshga bir yilni 1-martda qoʻshadi. Qonunlar mamlakatlarda turlicha, baʼzilari 28-fevralni qonuniy sana deb oladi, shuning uchun muhim holatda mahalliy qoidani tekshiring."
+    },
+    {
+      "q": "Tugʻilgan kun umrning bir kuni hisoblanadimi?",
+      "a": "Yoʻq. Jami son ikki sana orasidagi tunlar soniga teng, shuning uchun tugʻilgan kuni 0, ertasi kuni 1 boʻladi."
+    },
+    {
+      "q": "Nega oylari bir xil ikki yosh kunlarda farq qilishi mumkin?",
+      "a": "Oylar [[28]] dan [[31]] kungacha boʻladi. Jami kunlar soni aniq, yil va oylar esa kalendardagi oʻrinni bildiradi."
+    },
+    {
+      "q": "Oʻtgan yoki kelajakdagi sanadagi yoshni bilsa boʻladimi?",
+      "a": "Ha. Ikkinchi sanani oʻzgartiring. Bu imtihon, safar yoki nafaqaga chiqish kuni boʻlishi mumkin, faqat tugʻilgan sanadan oldin boʻlmasin."
+    }
+  ]
+}

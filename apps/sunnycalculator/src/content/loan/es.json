@@ -1,0 +1,76 @@
+{
+  "slug": "calculadora-de-prestamos",
+  "name": "Préstamo",
+  "tag": "Cuota mensual y tabla de amortización",
+  "search": [
+    "crédito",
+    "pedir prestado",
+    "crédito para coche",
+    "préstamo personal",
+    "cuota mensual",
+    "amortización",
+    "financiación"
+  ],
+  "title": "Calculadora de préstamos: cuota mensual e intereses totales",
+  "description": "Calcular la cuota mensual de un préstamo a tipo fijo, los intereses totales y la tabla de amortización completa, mes a mes.",
+  "h1": "Calculadora de préstamos",
+  "lede": "Con el importe solicitado, el tipo de interés anual y el plazo se obtiene cuánto se paga cada mes y cuánto cuesta el préstamo al final.",
+  "labels": {
+    "field.amount": "Importe",
+    "field.rate": "Interés anual",
+    "field.years": "Plazo",
+    "out.payment": "Cuota mensual",
+    "out.totalInterest": "Intereses totales",
+    "out.totalPaid": "Total devuelto",
+    "out.lastPayment": "Última cuota",
+    "out.count": "Número de cuotas",
+    "cap.payment": "Préstamo de {amount} al {rate}; número de cuotas mensuales: {count}",
+    "step.rate": "Convertir el porcentaje anual en un tipo mensual.",
+    "step.payment": "Introducir el importe, el tipo mensual y el número de meses en la fórmula de la cuota.",
+    "step.zero": "Sin intereses, el importe se reparte por igual entre los meses.",
+    "col.n": "Mes",
+    "col.payment": "Cuota",
+    "col.principal": "Capital",
+    "col.interest": "Interés",
+    "col.balance": "Saldo",
+    "axis.year": "Año",
+    "ser.balance": "Saldo pendiente",
+    "ser.interest": "Intereses pagados",
+    "err.term": "El plazo debe ser un número entero de meses, de 1 a 600."
+  },
+  "how": {
+    "text": [
+      "Un préstamo a tipo fijo se devuelve en cuotas mensuales iguales. R es el tipo de interés anual en porcentaje y r, el tipo de un mes. P es el importe prestado, n el número de meses y M la cuota mensual.",
+      "Cada mes se cobra un interés I sobre el saldo B que aún se debe, y el resto de la cuota reduce ese saldo. Por eso las primeras cuotas son sobre todo intereses y las últimas, sobre todo capital. Con un tipo de interés cero, la cuota es P dividido entre n.",
+      "La tabla se calcula en céntimos, por lo que la última cuota puede variar ligeramente para dejar el saldo exactamente en cero. Aquí el interés se capitaliza cada mes. Algunas entidades y algunos países, como Canadá en las hipotecas, aplican otras reglas."
+    ]
+  },
+  "example": {
+    "text": [
+      "Se piden prestados {amount} al {rate} anual. Plazo de devolución en años: {years}.",
+      "La cuota mensual es de {payment}. Número de cuotas: {count}. Al final se han devuelto {totalPaid}, de los cuales {totalInterest} son intereses."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Cuánto cuesta un plazo más largo?",
+      "a": "Reduce la cuota mensual y aumenta los intereses totales. Con [[$20000]] al [[7.5]]%, a tres años se pagan unos [[$622]] al mes y [[$2397]] de intereses; a cinco años, unos [[$401]] al mes y [[$4046]] de intereses."
+    },
+    {
+      "q": "¿El interés anual de esta calculadora es lo mismo que la TAE?",
+      "a": "No siempre. La TAE suele incluir comisiones además de intereses, por lo que a menudo es más alta que el tipo nominal. Para coincidir con la cuota de la entidad hay que introducir el tipo nominal; para comparar ofertas, comparar su TAE."
+    },
+    {
+      "q": "¿Por qué el saldo baja tan despacio al principio?",
+      "a": "El interés se cobra sobre lo que aún se debe, y al principio esa cantidad es la mayor. A medida que el saldo disminuye, una parte mayor de cada cuota se destina al capital."
+    },
+    {
+      "q": "¿Se ahorra dinero con pagos adicionales?",
+      "a": "Normalmente sí, porque los intereses posteriores se calculan sobre un saldo menor. Antes conviene comprobar si la entidad cobra una comisión por amortización anticipada. Esta tabla supone que solo se pagan las cuotas ordinarias."
+    },
+    {
+      "q": "¿Por qué la cifra de la entidad puede ser algo distinta?",
+      "a": "Las entidades pueden calcular los intereses por días, redondear de otra forma o añadir comisiones y seguros a la cuota. El contrato que se firma indica los importes aplicables."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "tip-calculator",
+  "name": "Tip",
+  "tag": "Tip and split the bill",
+  "search": [
+    "gratuity",
+    "restaurant bill",
+    "split the bill",
+    "service charge"
+  ],
+  "title": "Tip Calculator: Split the Bill per Person",
+  "description": "Add a tip to a restaurant or service bill and split it between any number of people, with an option to round each share up to a whole amount.",
+  "h1": "Tip Calculator",
+  "lede": "Enter the bill, choose a tip and see what each person at the table owes.",
+  "labels": {
+    "field.bill": "Bill amount",
+    "field.tip": "Tip",
+    "field.people": "People",
+    "field.round": "Rounding",
+    "opt.round.none": "No rounding",
+    "opt.round.up": "Round each share up",
+    "out.each": "Total per person",
+    "out.tipEach": "Tip per person",
+    "out.totalTip": "Total tip",
+    "out.total": "Total bill with tip",
+    "cap.each": "{bill} with a {tip} tip, split by {people}: {each} each",
+    "step.share": "Add the tip to the bill and divide by the number of people.",
+    "step.up": "Round the share up to a whole amount.",
+    "step.total": "Multiply the share by the number of people.",
+    "step.totalTip": "Everything above the bill is tip.",
+    "note.rounded": "Rounding up added to the tip, so it is now more than the percentage you entered."
+  },
+  "how": {
+    "tex": [
+      "A = \\frac{B \\left(1 + t / 100\\right)}{n}",
+      "A_{up} = \\lceil A \\rceil",
+      "T = n \\cdot A_{up} - B"
+    ],
+    "text": [
+      "B is the bill, t is the tip percentage, n is the number of people and A is the share of each person.",
+      "With rounding switched on, each share is raised to the next whole unit of money. A share that is already whole stays as it is.",
+      "T is the tip actually left after rounding: what the group pays in total minus the bill. The shares are equal, so split unequal orders separately."
+    ]
+  },
+  "example": {
+    "text": [
+      "A dinner comes to {bill}, the tip is {tip} and the bill is split by {people}.",
+      "The total tip is {totalTip}, the total is {total} and each person pays {each}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "How much should I tip?",
+      "a": "Customs differ widely between countries and between kinds of service. In some places a tip is expected, in others it is optional or unusual. Ask locally when you are unsure."
+    },
+    {
+      "q": "Is the tip already included in my bill?",
+      "a": "Sometimes. Look for a line such as service charge or gratuity. If it is there, you may not need to add anything, or only a small extra amount."
+    },
+    {
+      "q": "Should the tip be worked out before or after tax?",
+      "a": "Both are used. To tip on the amount before tax, enter that figure as the bill, then add the tax to the total yourself."
+    },
+    {
+      "q": "How can I estimate a [[15]]% tip in my head?",
+      "a": "Take [[10]]% by moving the decimal mark one place left, then add half of that again. On [[50]] that is [[5]] plus [[2.5]], a tip of [[7.5]]."
+    }
+  ]
+}

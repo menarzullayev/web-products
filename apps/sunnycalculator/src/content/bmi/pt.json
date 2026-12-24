@@ -1,0 +1,74 @@
+{
+  "slug": "calculadora-de-imc",
+  "name": "IMC",
+  "tag": "Índice de massa corporal por altura e peso",
+  "search": [
+    "índice de massa corporal",
+    "peso ideal",
+    "sobrepeso",
+    "obesidade",
+    "estou acima do peso",
+    "bmi",
+    "peso e altura"
+  ],
+  "title": "Calculadora de IMC: índice de massa corporal para adultos",
+  "description": "Calcule o índice de massa corporal pela altura e pelo peso, em unidades métricas ou imperiais, com a classificação da OMS e a faixa de peso.",
+  "h1": "Calculadora de IMC",
+  "lede": "Informe altura, peso e idade para ver o índice de massa corporal e, para adultos, onde ele fica na classificação da OMS.",
+  "labels": {
+    "field.height": "Altura",
+    "field.weight": "Peso",
+    "field.age": "Idade (anos)",
+    "out.bmi": "IMC",
+    "out.category": "Classificação da OMS (adultos)",
+    "out.rangeLow": "Peso com IMC 18,5",
+    "out.rangeHigh": "Peso com IMC 25",
+    "txt.underweight": "Abaixo do peso",
+    "txt.normal": "Faixa normal",
+    "txt.overweight": "Sobrepeso",
+    "txt.obesity1": "Obesidade grau I",
+    "txt.obesity2": "Obesidade grau II",
+    "txt.obesity3": "Obesidade grau III",
+    "band.underweight": "Abaixo do peso",
+    "band.normal": "Faixa normal",
+    "band.overweight": "Sobrepeso",
+    "band.obesity1": "Obesidade grau I",
+    "band.obesity2": "Obesidade grau II",
+    "band.obesity3": "Obesidade grau III",
+    "cap.bmi": "Altura {height}, peso {weight}: IMC {bmi}",
+    "step.bmi": "Divida o peso em quilogramas pelo quadrado da altura em metros.",
+    "note.under20": "As classificações para adultos começam aos 20 anos, por isso só o número é mostrado. Para uma criança ou um adolescente, pergunte a um médico o que este IMC significa: depende da idade e do sexo.",
+    "note.scale": "Classificação da OMS para adultos. O IMC sozinho não mede a gordura corporal nem a saúde."
+  },
+  "how": {
+    "text": [
+      "O índice de massa corporal B é o peso w em quilogramas dividido pela altura h em metros elevada ao quadrado. Valores em unidades imperiais são convertidos antes para essas unidades.",
+      "Para adultos, a Organização Mundial da Saúde o interpreta assim: abaixo de [[18.5]], abaixo do peso; de [[18.5]] até menos de 25, faixa normal; de 25 até menos de 30, sobrepeso; e 30 ou mais, obesidade, em três graus que começam em 30, 35 e 40. A classificação é definida pelo valor sem arredondamento.",
+      "A faixa de peso mostrada é o peso que resulta em um IMC entre [[18.5]] e 25 na altura informada."
+    ]
+  },
+  "example": {
+    "text": [
+      "Considere uma altura de {height} e um peso de {weight}.",
+      "Dividindo o peso pela altura ao quadrado, obtém-se um IMC de {bmi}, na classificação: {category}. Nessa altura, um IMC de [[18.5]] a 25 corresponde a pesos de {rangeLow} a {rangeHigh}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "O IMC mede a gordura corporal?",
+      "a": "Não. Ele usa apenas altura e peso, por isso não distingue músculo de gordura nem mostra onde a gordura se acumula. Uma pessoa musculosa pode ter IMC alto com pouca gordura corporal."
+    },
+    {
+      "q": "Por que não há classificação para menores de 20 anos?",
+      "a": "As proporções do corpo mudam durante o crescimento. Os serviços de saúde comparam o IMC da criança ou do adolescente com curvas de crescimento para a mesma idade e sexo, em vez de usar os limites fixos de adultos."
+    },
+    {
+      "q": "Os limites são os mesmos para todas as populações?",
+      "a": "Os valores aqui são os limites gerais da OMS para adultos. O risco à saúde para um mesmo IMC varia entre populações, e alguns países usam limites menores, por exemplo para pessoas de origem asiática."
+    },
+    {
+      "q": "O IMC é útil durante a gravidez?",
+      "a": "O ganho de peso na gravidez torna o IMC atual difícil de interpretar. Os profissionais de saúde geralmente partem do peso antes da gestação ou do peso na primeira consulta do pré-natal."
+    }
+  ]
+}

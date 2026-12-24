@@ -1,0 +1,95 @@
+{
+  "slug": "calculadora-de-area",
+  "name": "Área",
+  "tag": "Rectángulo, círculo y más",
+  "search": [
+    "metros cuadrados",
+    "m2",
+    "superficie",
+    "área del círculo",
+    "medir habitación",
+    "metraje",
+    "pies cuadrados"
+  ],
+  "title": "Calculadora de áreas: rectángulo, círculo, triángulo y más",
+  "description": "Calcular el área de un rectángulo, cuadrado, triángulo, círculo, elipse, trapecio, paralelogramo o sector, en unidades métricas o imperiales, con su fórmula.",
+  "h1": "Calculadora de áreas",
+  "lede": "Basta con elegir una figura e introducir sus medidas para obtener su superficie en metros cuadrados o pies cuadrados.",
+  "labels": {
+    "field.shape": "Figura",
+    "opt.shape.rectangle": "Rectángulo",
+    "opt.shape.square": "Cuadrado",
+    "opt.shape.triangle": "Triángulo",
+    "opt.shape.circle": "Círculo",
+    "opt.shape.ellipse": "Elipse",
+    "opt.shape.trapezoid": "Trapecio",
+    "opt.shape.parallelogram": "Paralelogramo",
+    "opt.shape.sector": "Sector circular",
+    "field.length": "Largo",
+    "field.width": "Ancho",
+    "field.side": "Lado",
+    "field.base": "Base",
+    "field.baseA": "Primera base",
+    "field.baseB": "Segunda base",
+    "field.height": "Altura",
+    "field.radius": "Radio",
+    "field.angle": "Ángulo central",
+    "field.axisA": "Semieje mayor",
+    "field.axisB": "Semieje menor",
+    "out.area": "Área",
+    "out.perimeter": "Perímetro",
+    "out.circumference": "Circunferencia",
+    "out.arc": "Longitud de arco",
+    "cap.rectangle": "El área de un rectángulo de {length} por {width} es {area}",
+    "cap.square": "El área de un cuadrado de lado {side} es {area}",
+    "cap.triangle": "El área de un triángulo de base {base} y altura {height} es {area}",
+    "cap.circle": "El área de un círculo de radio {radius} es {area}",
+    "cap.ellipse": "El área de una elipse de semiejes {axisA} y {axisB} es {area}",
+    "cap.trapezoid": "El área del trapecio es {area}",
+    "cap.parallelogram": "El área de un paralelogramo de base {base} y altura {height} es {area}",
+    "cap.sector": "El área de un sector de {angle} y radio {radius} es {area}",
+    "step.rectangle": "Multiplicar el largo por el ancho.",
+    "step.rectanglePerimeter": "Para el perímetro, duplicar la suma del largo y el ancho.",
+    "step.square": "Multiplicar el lado por sí mismo.",
+    "step.squarePerimeter": "Un cuadrado tiene cuatro lados iguales.",
+    "step.triangle": "Tomar la mitad de la base por la altura.",
+    "step.circle": "Multiplicar π por el radio al cuadrado.",
+    "step.circumference": "La circunferencia es dos veces π por el radio.",
+    "step.ellipse": "Multiplicar π por los dos semiejes.",
+    "step.trapezoid": "Calcular la media de las dos bases y multiplicarla por la altura.",
+    "step.parallelogram": "Multiplicar la base por la altura perpendicular.",
+    "step.sector": "Tomar la fracción del círculo completo que representa el ángulo.",
+    "step.arc": "La misma fracción de la circunferencia es la longitud del arco."
+  },
+  "how": {
+    "text": [
+      "A es el área. Un rectángulo tiene largo l y ancho w, y un cuadrado tiene lado a.",
+      "En el triángulo y el paralelogramo, b es la base y h es la altura medida en ángulo recto respecto a ella. El trapecio tiene dos lados paralelos (las bases), a y c.",
+      "El círculo tiene radio r. La elipse tiene semiejes p y q, que son la mitad de su anchura máxima y mínima. Un sector es una porción de círculo con ángulo central θ en grados."
+    ]
+  },
+  "example": {
+    "text": [
+      "Una habitación mide {length} de largo y {width} de ancho. ¿Cuánto suelo hace falta?",
+      "Al multiplicar {length} por {width} se obtiene {area}. Un zócalo a lo largo de las cuatro paredes, sin descontar la puerta, mide {perimeter}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Cuántos pies cuadrados tiene un metro cuadrado?",
+      "a": "Un metro cuadrado equivale a unos [[10.764]] pies cuadrados. Un pie mide exactamente [[0.3048]] metros, y el factor para áreas es ese número al cuadrado."
+    },
+    {
+      "q": "¿Cómo se mide una habitación en forma de L?",
+      "a": "Se divide en dos rectángulos, se calcula cada uno y se suman los resultados. Hay que comprobar que las dos partes no se solapen."
+    },
+    {
+      "q": "¿Al duplicar los lados se duplica el área?",
+      "a": "No, el área se multiplica por cuatro, porque crecen las dos dimensiones. Lo mismo ocurre con el radio de un círculo."
+    },
+    {
+      "q": "Solo se conoce el diámetro de un círculo. ¿Qué se introduce?",
+      "a": "Se divide el diámetro entre dos y se introduce como radio. Una mesa de [[1.2]] metros de diámetro tiene un radio de [[0.6]] metros."
+    }
+  ]
+}

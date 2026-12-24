@@ -1,0 +1,69 @@
+{
+  "slug": "calculadora-de-combustivel",
+  "name": "Gasto de combustível",
+  "tag": "Quanto custa o combustível da viagem",
+  "search": [
+    "gasolina",
+    "etanol",
+    "diesel",
+    "custo da viagem",
+    "consumo do carro",
+    "km por litro",
+    "quilometragem",
+    "mpg"
+  ],
+  "title": "Calculadora de combustível: quanto custa a sua viagem",
+  "description": "Estime o combustível e o dinheiro de uma viagem pela distância, pelo consumo e pelo preço no posto, só ida ou ida e volta, e divida o custo.",
+  "h1": "Calculadora de gasto de combustível",
+  "lede": "Informe a distância, o consumo do seu carro e o preço no posto.",
+  "labels": {
+    "field.trip": "Trajeto",
+    "field.distance": "Distância só de ida",
+    "field.consumption": "Consumo de combustível",
+    "field.price": "Preço do combustível",
+    "field.people": "Pessoas dividindo",
+    "opt.trip.oneWay": "Só ida",
+    "opt.trip.return": "Ida e volta",
+    "out.cost": "Custo do combustível",
+    "out.fuel": "Combustível necessário",
+    "out.perPerson": "Custo por pessoa",
+    "cap.oneWay": "Percorrer {distance} (só ida) custa cerca de {cost} em combustível",
+    "cap.return": "Percorrer {distance} na ida e na volta custa cerca de {cost} em combustível",
+    "step.return": "Dobre a distância para incluir a volta.",
+    "step.fuelMetric": "Multiplique a distância pelo consumo a cada 100 km.",
+    "step.fuelMpg": "Divida a distância pelas milhas percorridas por galão.",
+    "step.cost": "Multiplique o combustível pelo preço de uma unidade.",
+    "step.perPerson": "Divida o custo pelo número de pessoas."
+  },
+  "how": {
+    "text": [
+      "F é o combustível gasto e d é a distância percorrida. Com medidas métricas, c é o consumo em litros a cada [[100]] quilômetros, então vale a primeira fórmula.",
+      "Os dados dos EUA informam m, as milhas percorridas com um galão, por isso a distância é dividida por esse número. Um m maior significa um carro mais econômico, enquanto um c maior significa um carro que gasta mais.",
+      "K é o custo e p é o preço de um litro ou de um galão. Pedágios, estacionamento e desgaste do carro não estão incluídos."
+    ]
+  },
+  "example": {
+    "text": [
+      "Você percorre {distance} em um carro com consumo de {consumption}.",
+      "A viagem exige {fuel} de combustível. Ao preço no posto informado acima, isso dá {cost}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Como descobrir o consumo real do meu carro?",
+      "a": "Encha o tanque, zere o hodômetro parcial e dirija como de costume. No próximo abastecimento, anote os litros ou galões colocados e a distância percorrida. Divida um pelo outro. Vários abastecimentos dão um número mais estável."
+    },
+    {
+      "q": "Como converter milhas por galão dos EUA em litros a cada [[100]] km?",
+      "a": "Divida [[235.215]] pelo valor em mpg. Um carro que faz [[30]] mpg gasta cerca de [[7.84]] litros a cada [[100]] km. A mesma divisão funciona no sentido contrário."
+    },
+    {
+      "q": "O mpg do Reino Unido é igual ao dos EUA?",
+      "a": "Não. O galão do Reino Unido é maior, então o mesmo carro mostra um número mais alto lá: [[30]] mpg nos EUA são cerca de [[36]] mpg no Reino Unido. Se o seu valor for britânico, escolha “mpg (UK)” ao lado do campo de consumo."
+    },
+    {
+      "q": "Por que a viagem gastou mais combustível do que o estimado?",
+      "a": "Os números oficiais são medidos em condições padronizadas. Velocidade alta, trajetos curtos com o motor frio, trânsito, subidas, bagageiro de teto, muita carga e pneus murchos aumentam o consumo."
+    }
+  ]
+}

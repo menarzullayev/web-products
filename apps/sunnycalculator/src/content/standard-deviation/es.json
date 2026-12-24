@@ -1,0 +1,68 @@
+{
+  "slug": "calculadora-de-desviacion-estandar",
+  "name": "Desviación estándar",
+  "tag": "Dispersión, varianza y media",
+  "search": [
+    "varianza",
+    "desviación típica",
+    "estadística",
+    "dispersión",
+    "sigma",
+    "sd"
+  ],
+  "title": "Calculadora de desviación estándar: muestral y poblacional",
+  "description": "Pegar una lista de números y obtener la desviación estándar muestral o poblacional, la varianza, la media, la suma de cuadrados y el error estándar, con pasos.",
+  "h1": "Calculadora de desviación estándar",
+  "lede": "Se introducen los números separados por espacios, punto y coma o saltos de línea para ver cuánto se dispersan respecto a su media.",
+  "labels": {
+    "mode.sample": "Muestra",
+    "mode.population": "Población",
+    "field.values": "Datos",
+    "out.sd": "Desviación estándar",
+    "out.variance": "Varianza",
+    "out.mean": "Media",
+    "out.ss": "Suma de cuadrados",
+    "out.count": "Cantidad",
+    "out.se": "Error estándar de la media",
+    "cap.sample": "Muestra (cantidad de datos: {count}): media {mean}, desviación estándar {sd}",
+    "cap.population": "Población (cantidad de datos: {count}): media {mean}, desviación estándar {sd}",
+    "step.mean": "Sumar los valores y dividir entre la cantidad de valores.",
+    "step.squares": "Restar la media a cada valor, elevar al cuadrado cada diferencia y sumar los cuadrados.",
+    "step.sample": "En una muestra, dividir entre la cantidad de datos menos uno.",
+    "step.population": "En una población completa, dividir entre la cantidad de datos.",
+    "step.root": "La raíz cuadrada de la varianza es la desviación estándar.",
+    "step.se": "Dividir entre la raíz cuadrada de la cantidad de datos para obtener el error estándar."
+  },
+  "how": {
+    "text": [
+      "Cada valor se escribe como x con un índice. La media de una muestra es x̄ y la cantidad de valores es n. En una población, la media es μ y el tamaño es N.",
+      "La desviación muestral s divide entre n − 1. La media de la propia muestra queda más cerca de sus valores que la media verdadera, y el divisor menor lo corrige.",
+      "La desviación poblacional σ se aplica cuando la lista contiene todos los miembros del grupo de interés.",
+      "El error estándar SE estima cuánto variaría la media muestral entre muestras repetidas."
+    ]
+  },
+  "example": {
+    "text": [
+      "Se tienen ocho mediciones: {values}. Su media es {mean}.",
+      "Las distancias a la media al cuadrado suman {ss}. Al dividir entre la cantidad de datos menos uno se obtiene una varianza de {variance}, y su raíz cuadrada es {sd}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Hay que elegir muestra o población?",
+      "a": "Población solo si la lista contiene el grupo entero, como las notas de todos los estudiantes de una clase que se quiere describir. Si los números representan a un grupo mayor, se elige muestra."
+    },
+    {
+      "q": "¿Qué significa una desviación estándar de cero?",
+      "a": "Que todos los valores son idénticos, así que ninguno difiere de la media."
+    },
+    {
+      "q": "¿Por qué se elevan al cuadrado las diferencias?",
+      "a": "Sin elevarlas al cuadrado, las distancias por encima y por debajo de la media se anularían y darían cero. Además, así los valores alejados de la media pesan más."
+    },
+    {
+      "q": "¿Qué diferencia hay entre varianza y desviación estándar?",
+      "a": "La varianza es la media de las distancias al cuadrado y tiene unidades al cuadrado. La desviación estándar es su raíz cuadrada, por lo que se mide en las mismas unidades que los datos."
+    }
+  ]
+}

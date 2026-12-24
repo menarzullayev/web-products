@@ -1,0 +1,159 @@
+{
+  "home": {
+    "title": "SunnyCalculator: 31 ta bepul onlayn kalkulyator",
+    "description": "Matematika, pul, salomatlik va kundalik hisoblar uchun bepul kalkulyatorlar. Yozishingiz bilanoq javob va yechim chiqadi. Kiritganlaringiz yuborilmaydi.",
+    "h1": "Nimani hisoblamoqchisiz?",
+    "lede": "Yozishingiz bilanoq javob beradigan va yechim yoʻlini koʻrsatadigan oʻttiz bitta kalkulyator. Kiritganlaringiz brauzeringizda qoladi."
+  },
+  "legal": {
+    "privacy": {
+      "slug": "maxfiylik",
+      "title": "Maxfiylik",
+      "description": "{site} brauzeringizda nimalarni saqlaydi, nimalar oʻlchanadi va nimalar hech qachon yuborilmaydi.",
+      "h1": "Maxfiylik siyosati",
+      "sections": [
+        {
+          "h": "Saytni kim yuritadi",
+          "p": [
+            "{site} saytini {owner} yuritadi. Maxfiylikka oid har qanday savol boʻyicha {email} manziliga yozing."
+          ]
+        },
+        {
+          "h": "Kiritganlaringiz oʻzingizda qoladi",
+          "p": [
+            "Barcha hisob-kitoblar brauzeringizda bajariladi. Siz kiritgan sonlar, sanalar, nomlar va izohlar hamda natijalar bizga ham, boshqa hech kimga ham hech qachon yuborilmaydi.",
+            "Sozlamalar, sevimlilar, kartalar tartibi, tarix va oxirgi qiymatlar faqat brauzeringizda saqlanadi. Ularni sozlamalar panelida yoki brauzerda sayt maʼlumotlarini tozalab oʻchirishingiz mumkin. Salomatlik kalkulyatorlari hech qachon saqlanmaydi."
+          ]
+        },
+        {
+          "h": "Ulashilgan havolalar",
+          "p": [
+            "“Ulashish” orqali yaratilgan havolada siz kiritgan qiymatlar boʻladi. Ular # belgisidan keyin, manzilning brauzerlar serverga yubormaydigan qismida joylashadi. Havolaga ega har kim ularni oʻqiy oladi."
+          ]
+        },
+        {
+          "h": "Nimalar oʻlchanadi",
+          "p": [
+            "Sayt tashriflar, mamlakatlar va qaysi kalkulyatorlar ishlatilayotganini sanash uchun Google Analyticsʼdan, tashriflar va sahifa tezligini cookie fayllarsiz oʻlchash uchun Cloudflare Web Analyticsʼdan foydalanishi mumkin. Faqat kalkulyator, til, mavzu va sozlama nomlari yuboriladi, qiymatlar yoki natijalar hech qachon yuborilmaydi.",
+            "Sahifada biror narsa ishlamay qolsa, sayt xato turi va brauzer oilasini (masalan, Chrome yoki Safari) ham yuboradi, lekin siz yozganlaringizni hech qachon yubormaydi.",
+            "Yevropa iqtisodiy hududi, Buyuk Britaniya va Shveytsariyada Google Analytics faqat siz rozilik berganingizdan keyin ishga tushadi."
+          ]
+        },
+        {
+          "h": "Reklama",
+          "p": [
+            "Sayt xarajatlari reklama hisobidan qoplanadi. Reklama tarmoqlari cookie fayllar yoki shunga oʻxshash identifikatorlardan foydalanishi mumkin. Yevropa iqtisodiy hududi, Buyuk Britaniya va Shveytsariyada siz rozilik bermaguningizcha hech qanday reklama skripti yuklanmaydi.",
+            "Brauzeringizdan kelgan Global Privacy Control signali maʼlumotlarni sotishga va shaxsiylashtirilgan reklamaga rad javobi deb qabul qilinadi."
+          ]
+        },
+        {
+          "h": "Hosting",
+          "p": [
+            "Sayt Cloudflare orqali yetkazib beriladi. U sahifalarni yetkazish va himoya qilish uchun IP manzil kabi texnik maʼlumotlarni qayta ishlaydi."
+          ]
+        },
+        {
+          "h": "Huquqlaringiz",
+          "p": [
+            "Tanlovingizni istalgan vaqtda har bir sahifa pastidagi “Maxfiylik tanlovi” orqali oʻzgartirishingiz mumkin. Yashash joyingizga qarab, maʼlumotlaringizni koʻrish, tuzatish yoki oʻchirishni soʻrashingiz va maʼlumotlarni himoya qilish organiga shikoyat qilishingiz ham mumkin."
+          ]
+        },
+        {
+          "h": "Bolalar",
+          "p": [
+            "Sayt bolalarga moʻljallanmagan va biz ular haqida bila turib maʼlumot yigʻmaymiz."
+          ]
+        },
+        {
+          "h": "Oʻzgarishlar",
+          "p": [
+            "Agar bu siyosat oʻzgarsa, yangi tahriri shu sahifada eʼlon qilinadi."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "slug": "cookies",
+      "title": "Cookie fayllar",
+      "description": "{site} qaysi cookie fayllar va brauzer xotirasidan foydalanadi hamda ulardan qanday voz kechish mumkin.",
+      "h1": "Cookie fayllar va brauzer xotirasi",
+      "sections": [
+        {
+          "h": "Sayt ishlashi uchun zarur xotira",
+          "p": [
+            "Sayt sozlamalaringiz, sevimlilar, kartalar tartibi, tarix, oxirgi qiymatlar va maxfiylik tanlovini brauzeringizning lokal xotirasida saqlaydi. Bular cookie fayl emas, ular serverga yuborilmaydi va kuzatuv uchun ishlatilmaydi."
+          ]
+        },
+        {
+          "h": "Oflayn nusxa",
+          "p": [
+            "Kalkulyatorlar internetsiz ham ishlashi uchun sahifalar brauzer keshida saqlanadi."
+          ]
+        },
+        {
+          "h": "Statistika",
+          "p": [
+            "Agar Google Analyticsʼga ruxsat berilsa, u nomi _ga bilan boshlanadigan cookie fayllar oʻrnatadi. Ular koʻpi bilan ikki yil saqlanadi va tashriflarni bir-biridan ajratadi. Cloudflare Web Analytics cookie fayllardan foydalanmaydi."
+          ]
+        },
+        {
+          "h": "Reklama",
+          "p": [
+            "Agar reklamaga ruxsat berilsa, reklama tarmoqlari oʻz cookie fayllarini oʻrnatishi mumkin. Ulardan qanday foydalanilishi har bir tarmoqning siyosatida yozilgan."
+          ]
+        },
+        {
+          "h": "Qanday voz kechiladi",
+          "p": [
+            "Istalgan sahifa pastidagi “Maxfiylik tanlovi”ni bosing. Rad etish qabul qilish kabi oson va barcha kalkulyatorlar ishlayveradi. Cookie fayllar va sayt maʼlumotlarini brauzeringizda ham oʻchirishingiz mumkin."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "slug": "shartlar",
+      "title": "Shartlar",
+      "description": "{site} saytidan foydalanish qoidalari: bepul, faqat maʼlumot uchun, kafolatsiz.",
+      "h1": "Foydalanish shartlari",
+      "sections": [
+        {
+          "h": "Saytdan foydalanish",
+          "p": [
+            "{site} saytini {owner} yuritadi. Kalkulyatorlar bepul va hisob ochishni talab qilmaydi. Saytdan foydalanib, siz shu shartlarni qabul qilasiz."
+          ]
+        },
+        {
+          "h": "Faqat maʼlumot uchun",
+          "p": [
+            "Natijalar maʼlumot uchun beriladi. Biz formulalarni tekshiramiz, lekin har bir natija sizning holatingizga toʻgʻri kelishiga kafolat bera olmaymiz. Muhim raqamlarga tayanishdan oldin ularni tekshiring.",
+            "Moliya kalkulyatorlari moliyaviy, soliq yoki huquqiy maslahat emas. Salomatlik kalkulyatorlari taxminiy baho beradi va tibbiy maslahat emas. Qaror qabul qilishdan oldin mutaxassis bilan maslahatlashing."
+          ]
+        },
+        {
+          "h": "Saytga joylash",
+          "p": [
+            "Kalkulyator sahifasidagi kod yordamida kalkulyatorni oʻz saytingizda koʻrsatishingiz mumkin, bunda {site} saytiga havola koʻrinib turishi shart."
+          ]
+        },
+        {
+          "h": "Nimalar mumkin emas",
+          "p": [
+            "Saytni toʻligʻicha koʻchirib olish, uning ishiga xalaqit berish yoki uni oʻzingizniki qilib koʻrsatish mumkin emas."
+          ]
+        },
+        {
+          "h": "Javobgarlik",
+          "p": [
+            "Sayt boricha taqdim etiladi. Qonun yoʻl qoʻygan darajada, undan foydalanish yoki foydalana olmaslik tufayli yetgan zarar uchun javobgar emasmiz."
+          ]
+        },
+        {
+          "h": "Aloqa",
+          "p": [
+            "Savollar va xatolar haqida xabarlar: {email}."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,69 @@
+:root {
+  --result-size: 3.2rem; --result-char: 0.64;
+  --font: 'Plus Jakarta Sans Variable', 'Manrope Variable', system-ui, sans-serif;
+  --font-num: var(--font);
+  --radius: 24px;
+  --radius-s: 16px;
+  --radius-l: 28px;
+  --gap: 14px;
+  --shadow: var(--lift);
+}
+.page { padding-inline: 16px; }
+.site-header { background: none; border: 0; padding: 6px 0; }
+.brand-mark { width: 36px; height: 36px; border-radius: 50%; box-shadow: var(--lift-s); }
+.brand-mark svg { width: 20px; height: 20px; }
+.header-actions { gap: 2px; }
+.header-actions .icon-btn > * { border: 1px solid var(--edge); border-radius: 999px; background: var(--surface); box-shadow: var(--lift-s); }
+.header-actions .icon-btn:hover > * { background: var(--subtle); }
+.header-actions .icon-btn:active > * { box-shadow: var(--sink); }
+
+.tabs, .segmented { border-radius: 20px; background: var(--surface); box-shadow: var(--lift-s); }
+.tabs { padding: 6px; gap: 4px; }
+.tab, .seg { border: 1px solid transparent; }
+.tab { padding-inline: 8px; }
+.tab[aria-pressed='true'], .seg[aria-pressed='true'] { border-color: var(--edge); box-shadow: var(--sink), inset 0 -3px var(--link); font-weight: 750; }
+
+/* The field is only a label over a pressed-in box; the fields together sit on one raised slab */
+.fields { padding: var(--pad); border: var(--line) solid var(--border); border-radius: var(--radius-l); box-shadow: var(--lift); }
+.field { padding: 0; border: 0; border-radius: 0; background: none; }
+.field:focus-within { outline: 0; }
+.field-label { padding-inline: 6px; }
+.field-box { padding: 3px 14px; border: 1px solid var(--edge); border-radius: var(--radius-s); background: var(--field-bg); box-shadow: var(--sink); }
+.row .field-box { margin-top: auto; }
+.field:focus-within .field-box { outline: 3px solid var(--focus); outline-offset: 1px; }
+.field[data-invalid] .field-box { border: 2px solid var(--danger); }
+.fields [data-kind='number'] .field-input { font-size: 1.35rem; }
+.field-hint, .field-error { padding-inline: 6px; }
+.row .field { padding: 0; }
+.row .field-box { padding-inline: 6px; }
+
+.key { border-color: var(--edge); box-shadow: var(--lift-s); }
+.key[data-kind='eq'] { background: var(--btn-bg); }
+.keypad, .keys { gap: 10px; }
+.btn, .theme-choice, .swatch, .tool-select select { border-color: var(--edge); box-shadow: var(--lift-s); }
+.tool-select select { background: var(--surface); }
+.btn { border-radius: 999px; }
+.btn-primary { background: var(--btn-bg); }
+.btn-quiet { border-color: transparent; box-shadow: none; }
+.key:active, .btn:active:not(:disabled), .theme-choice:active { box-shadow: var(--sink); translate: 0; }
+.row-remove { translate: 0 -50%; }
+
+.result { background: var(--result-bg); box-shadow: var(--sink); border-radius: var(--radius); }
+.result-actions .btn { flex: 1 1 7rem; }
+.result .btn:not(.btn-primary) { background: var(--surface); }
+
+.step-expr, .formula, .list > li, .code { background: var(--subtle); box-shadow: var(--sink); }
+.table-wrap { padding: 4px 6px; border-radius: var(--radius-s); box-shadow: var(--sink); background: var(--subtle); }
+.ad { background: var(--subtle); box-shadow: var(--sink); }
+.cards { gap: 16px; }
+.calc-card { align-items: center; text-align: center; justify-content: center; }
+.card-icon { border-radius: 50%; min-width: 44px; height: 44px; box-shadow: var(--sink); color: var(--link); }
+.calc-card:hover { border-color: var(--edge); }
+.calc-card:active { box-shadow: var(--sink); }
+.site-footer { background: none; border-width: var(--line) 0 0; border-radius: 0; padding-inline: 0; }
+.setting select, .setting input, .setting textarea, .panel input[type='search'] { border-color: var(--edge); box-shadow: var(--sink); }
+.theme-list, .swatches { gap: 10px; }
+.theme-choice { background: var(--surface); }
+.theme-choice[aria-pressed='true'] { box-shadow: var(--sink); }
+.banner { box-shadow: var(--lift); }
+:root[data-text='xlarge'] .site-header { flex-wrap: wrap; }

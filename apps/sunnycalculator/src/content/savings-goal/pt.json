@@ -1,0 +1,80 @@
+{
+  "slug": "calculadora-de-meta-de-poupanca",
+  "name": "Meta de economia",
+  "tag": "Quanto guardar por mês ou em quanto tempo",
+  "search": [
+    "guardar dinheiro",
+    "juntar dinheiro",
+    "plano de poupança",
+    "meta",
+    "quanto guardar por mês",
+    "objetivo"
+  ],
+  "title": "Calculadora de meta de economia: valor mensal e prazo",
+  "description": "Calcule quanto guardar por mês para atingir sua meta no prazo, ou quanto tempo leva com um depósito mensal fixo, com juros e tabela anual.",
+  "h1": "Calculadora de meta de economia",
+  "lede": "Defina sua meta e descubra quanto é preciso guardar por mês ou quanto tempo vai levar com o valor que você pode separar.",
+  "labels": {
+    "mode.monthly": "Valor mensal",
+    "mode.time": "Tempo",
+    "field.goal": "Meta",
+    "field.saved": "Já guardado",
+    "field.rate": "Taxa de juros anual",
+    "field.years": "Tempo até precisar",
+    "field.deposit": "Quanto pode guardar por mês",
+    "out.monthly": "Guardar por mês",
+    "out.time": "Tempo para atingir a meta",
+    "out.deposited": "Total do seu próprio dinheiro",
+    "out.interest": "Total em juros",
+    "out.balance": "Valor final",
+    "out.months": "Número de meses",
+    "cap.monthly": "Depósito mensal para chegar a {goal} (anos: {years})",
+    "cap.time": "Tempo para chegar a {goal} guardando {deposit} por mês",
+    "step.rate": "Divida a taxa anual por 12 para obter a taxa de um mês.",
+    "step.monthly": "Subtraia da meta o rendimento do que você já tem e distribua o restante pelos meses, arredondando para o centavo seguinte.",
+    "step.time": "Acrescente um mês de cada vez até o saldo atingir a meta. Este é o saldo nesse mês.",
+    "step.already": "O que você já tem rende o suficiente para atingir pelo menos a meta.",
+    "note.already": "O que você já guardou é suficiente para atingir a meta nesse prazo, então não é preciso fazer depósitos mensais.",
+    "col.year": "Ano",
+    "col.deposited": "Seu dinheiro",
+    "col.interest": "Juros",
+    "col.balance": "Saldo",
+    "axis.year": "Ano",
+    "ser.deposited": "Seu dinheiro",
+    "ser.interest": "Juros",
+    "err.months": "O prazo deve ser um número inteiro de meses.",
+    "err.reached": "Você já guardou esse valor. Informe uma meta maior.",
+    "err.never": "Com esse valor, a meta não é atingida em 100 anos. Guarde mais por mês."
+  },
+  "how": {
+    "text": [
+      "Os juros são capitalizados mensalmente, por isso a taxa anual r é dividida por doze para chegar à taxa mensal i. Os depósitos entram no fim de cada mês.",
+      "A segunda fórmula dá o depósito mensal d. G é a meta, S é o que você tem hoje e m é o número de meses. Sem juros, ela se reduz ao valor que falta dividido por m. O resultado é arredondado para cima para que a meta não deixe de ser atingida por alguns centavos.",
+      "Para achar o prazo, o saldo é calculado mês a mês com a terceira fórmula, partindo de S. A resposta é o primeiro mês k em que o saldo chega a pelo menos G."
+    ]
+  },
+  "example": {
+    "text": [
+      "Você quer juntar {goal} (prazo em anos: {years}), já tem {saved} e sua aplicação rende {rate} ao ano.",
+      "Você precisa separar {monthly} por mês. O seu próprio dinheiro soma então {deposited}, e os juros entram com {interest}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Quanto devo guardar por mês sem contar juros?",
+      "a": "Subtraia da meta o que você já tem e divida pelo número de meses. Uma meta de [[$12000]] em [[4]] anos, começando do zero, exige [[$250]] por mês."
+    },
+    {
+      "q": "Que taxa de juros devo informar?",
+      "a": "Use a taxa que a sua poupança ou aplicação realmente paga. Se não tiver certeza de que ela vai se manter, informe uma taxa menor ou zero e considere os juros extras como margem de segurança."
+    },
+    {
+      "q": "Por que o valor final fica um pouco acima da meta?",
+      "a": "Cada depósito é um número inteiro de centavos e, no cálculo do prazo, o último mês recebe o depósito completo. As duas coisas podem levar o saldo um pouco além da meta."
+    },
+    {
+      "q": "Devo considerar o aumento dos preços?",
+      "a": "Para uma meta a vários anos de distância, sim. Se aquilo para o que você está guardando custa [[$10000]] hoje e os preços sobem [[3]]% ao ano, em [[5]] anos vai custar cerca de [[$11593]]."
+    }
+  ]
+}

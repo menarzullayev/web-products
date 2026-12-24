@@ -1,0 +1,9 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "tasks": {
+    "build": { "dependsOn": ["^build"], "outputs": ["dist/**"], "env": ["PUBLIC_*"] },
+    "@wp/sunnycalculator#build": { "dependsOn": ["^build", "typecheck"], "outputs": ["dist/**"], "env": ["PUBLIC_*"] },
+    "typecheck": { "dependsOn": ["^build"] },
+    "test": { "dependsOn": ["^build"] }
+  }
+}

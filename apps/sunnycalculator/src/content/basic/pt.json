@@ -1,0 +1,59 @@
+{
+  "slug": "calculadora-simples",
+  "name": "Calculadora simples",
+  "tag": "Somar, subtrair, multiplicar, dividir",
+  "search": [
+    "calculadora simples",
+    "somar",
+    "subtrair",
+    "multiplicar",
+    "dividir",
+    "aritmética",
+    "contas",
+    "mais e menos",
+    "tecla de porcentagem"
+  ],
+  "title": "Calculadora online simples com porcentagem e parênteses",
+  "description": "Calculadora simples e grátis para somas, subtrações, multiplicações e divisões, com porcentagem e parênteses. A conta inteira fica visível enquanto você digita.",
+  "h1": "Calculadora simples",
+  "lede": "Digite a conta inteira no teclado da tela ou no do computador e confira antes de confiar no resultado.",
+  "labels": {
+    "field.expr": "Conta",
+    "err.syntax": "Não é possível ler esta conta. Confira os sinais e os parênteses.",
+    "err.incomplete": "Continue digitando: a conta ainda não está completa.",
+    "err.factorial": "O fatorial exige um número inteiro de 0 a 170.",
+    "note.percentAdded": "A porcentagem é calculada sobre o número anterior: {amount} foi somado a {base}.",
+    "note.percentOff": "A porcentagem é calculada sobre o número anterior: {amount} foi subtraído de {base}."
+  },
+  "how": {
+    "text": [
+      "Multiplicações e divisões são feitas antes de somas e subtrações, e os parênteses são resolvidos antes de tudo. Na primeira fórmula, a, b e c são números quaisquer.",
+      "Quando uma porcentagem p vem depois de um sinal de mais ou de menos, ela representa essa parte do valor a que está antes. É o que mostram a segunda e a terceira fórmulas. Em qualquer outra posição, o sinal de porcentagem divide o número por [[100]].",
+      "A aritmética é decimal, então uma soma como [[0.1]] + [[0.2]] dá exatamente [[0.3]]."
+    ]
+  },
+  "example": {
+    "text": [
+      "Um clube encomenda [[48]] camisetas a [[12.5]] cada e paga [[20]] de entrega. A conta é {expr}.",
+      "Primeiro é feita a multiplicação e depois soma-se a entrega. O total é {result}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Por que 2 + 3 × 4 dá 14 e não 20?",
+      "a": "A multiplicação vem antes da soma, então 3 × 4 é calculado primeiro e depois 2 é somado a 12. Escreva (2 + 3) × 4 se quiser fazer a soma primeiro."
+    },
+    {
+      "q": "Como funciona a tecla de porcentagem?",
+      "a": "Depois de mais ou menos, ela calcula uma parte do número à esquerda: [[200]] + 10% é [[220]]. Depois de um sinal de multiplicação, é uma fração simples: [[200]] × 10% é 20."
+    },
+    {
+      "q": "Preciso fechar todos os parênteses?",
+      "a": "No final da conta, os parênteses de fechamento podem ser omitidos. Já um parêntese de fechamento sem o de abertura é apontado como erro."
+    },
+    {
+      "q": "Por que não se pode dividir por zero?",
+      "a": "Dividir é perguntar quantas vezes o divisor cabe em um número. Nenhuma quantidade de zeros soma algo diferente de zero, então não há resposta."
+    }
+  ]
+}

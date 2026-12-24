@@ -1,0 +1,72 @@
+{
+  "slug": "calculadora-de-fecha-de-parto",
+  "name": "Fecha de parto",
+  "tag": "Fecha probable de parto y fechas clave",
+  "search": [
+    "embarazo",
+    "bebé",
+    "parto",
+    "concepción",
+    "semanas de embarazo",
+    "fpp",
+    "cuándo nace"
+  ],
+  "title": "Calculadora de fecha de parto: regla, concepción o FIV",
+  "description": "Estimar la fecha probable de parto según la última regla, la concepción o la transferencia de embriones (FIV), con los trimestres y la semana 37.",
+  "h1": "Calculadora de fecha de parto",
+  "lede": "Con el dato conocido y su fecha se obtiene la fecha probable de parto y las principales fechas del embarazo.",
+  "labels": {
+    "mode.lmp": "Última regla",
+    "mode.conception": "Concepción",
+    "mode.ivf": "FIV",
+    "field.lmp": "Primer día de la última regla",
+    "field.cycle": "Duración del ciclo (días)",
+    "field.conception": "Fecha de concepción",
+    "field.transfer": "Fecha de transferencia",
+    "field.embryo": "Edad del embrión",
+    "opt.embryo.3": "Día 3",
+    "opt.embryo.5": "Día 5",
+    "out.due": "Fecha probable de parto",
+    "out.conceived": "Concepción estimada",
+    "out.trimester1": "Fin del primer trimestre",
+    "out.trimester2": "Fin del segundo trimestre",
+    "out.term": "Semana 37 cumplida",
+    "cap.lmp": "Calculado desde una regla iniciada el {lmp}",
+    "cap.conception": "Calculado desde la concepción el {conception}",
+    "cap.ivf": "Calculado desde una transferencia el {transfer}",
+    "step.lmp": "Sumar 280 días al primer día de la regla y corregir según la duración del ciclo.",
+    "step.conception": "Sumar 266 días, es decir, 38 semanas, a la fecha de concepción.",
+    "step.ivf": "Sumar 266 días a la fecha de transferencia y restar la edad del embrión."
+  },
+  "how": {
+    "text": [
+      "D es la fecha de parto, L el primer día de la última regla y c la duración del ciclo en días. Con un ciclo de 28 días, es la llamada regla de Naegele: 40 semanas desde la menstruación.",
+      "C es la fecha de concepción. Desde la concepción, un embarazo se cuenta como 38 semanas, o 266 días.",
+      "T es la fecha de transferencia del embrión y e la edad del embrión en días, 3 o 5. Las fechas de los trimestres y de la semana 37 se cuentan desde el día situado 280 días antes de la fecha de parto."
+    ]
+  },
+  "example": {
+    "text": [
+      "La última regla comenzó el {lmp}. Duración habitual del ciclo en días: {cycle}.",
+      "La fecha probable de parto es el {due}. El primer trimestre termina el {trimester1} y las 37 semanas se cumplen el {term}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿El bebé nacerá en la fecha probable de parto?",
+      "a": "Probablemente no ese día exacto: solo lo hace 1 de cada 20 bebés aproximadamente. Es habitual que el parto ocurra en las semanas anteriores o posteriores, así que la fecha marca el centro de un intervalo."
+    },
+    {
+      "q": "¿Por qué una ecografía puede dar otra fecha?",
+      "a": "Contar desde la regla supone saber cuándo se produjo la ovulación, que varía. Una ecografía temprana realizada por un profesional es más precisa, y la fecha puede actualizarse después."
+    },
+    {
+      "q": "¿Por qué las semanas de embarazo se cuentan desde la última regla?",
+      "a": "El primer día de la regla suele conocerse, mientras que el día de la concepción a menudo no. Por eso la semana 1 empieza unas dos semanas antes de la concepción."
+    },
+    {
+      "q": "¿Y si los ciclos son irregulares o no se recuerda la fecha?",
+      "a": "En ese caso, el cálculo a partir de la regla no es fiable. Un médico o una matrona pueden datar el embarazo mediante una ecografía."
+    }
+  ]
+}

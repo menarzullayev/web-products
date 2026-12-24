@@ -1,0 +1,72 @@
+{
+  "slug": "calculadora-de-horas",
+  "name": "Calculadora de horas",
+  "tag": "Horas entre horários, somas, decimais",
+  "search": [
+    "horas entre horários",
+    "horas trabalhadas",
+    "minutos",
+    "folha de ponto",
+    "tempo decorrido",
+    "somar horas"
+  ],
+  "title": "Calculadora de horas: tempo entre dois horários",
+  "description": "Calcule as horas entre dois horários com intervalo não remunerado, some e subtraia durações em horas, minutos e segundos ou converta horas decimais.",
+  "h1": "Calculadora de horas",
+  "lede": "Calcule um turno de trabalho, some várias durações ou transforme horas decimais em horas e minutos.",
+  "labels": {
+    "mode.between": "Entre dois horários",
+    "mode.sum": "Somar durações",
+    "mode.convert": "Horas decimais",
+    "field.start": "Horário inicial",
+    "field.end": "Horário final",
+    "field.break": "Intervalo (minutos)",
+    "field.op": "Operação",
+    "field.h": "Horas",
+    "field.m": "Minutos",
+    "field.s": "Segundos",
+    "field.hours": "Horas em número decimal",
+    "opt.op.add": "Somar",
+    "opt.op.sub": "Subtrair",
+    "out.decimal": "Horas decimais",
+    "out.minutes": "Total de minutos",
+    "out.seconds": "Total de segundos",
+    "cap.between": "Tempo de {start} a {end}, descontado o intervalo: {result}",
+    "cap.sum": "O total das linhas é {result}",
+    "cap.convert": "Horas decimais {hours} equivalem a {result}",
+    "note.overnight": "O horário final é anterior ao inicial, por isso é considerado do dia seguinte.",
+    "note.negative": "O resultado é negativo: leia o tempo mostrado como uma quantidade abaixo de zero.",
+    "err.break": "O intervalo é maior que o tempo entre o início e o fim."
+  },
+  "how": {
+    "text": [
+      "Na primeira fórmula, S e E são os horários inicial e final em minutos a partir da meia-noite, B é o intervalo em minutos e T é o tempo que resta. O resto da divisão por [[1440]], o número de minutos de um dia, faz com que um horário final anterior ao inicial pertença ao dia seguinte.",
+      "A segunda fórmula transforma h horas, m minutos e s segundos em t segundos, para que as durações possam ser somadas e subtraídas como números comuns.",
+      "Na terceira fórmula, H é a mesma duração em horas decimais. As mudanças do horário de verão não são consideradas: na noite em que os relógios mudam, o tempo realmente trabalhado difere pelo tamanho da mudança."
+    ]
+  },
+  "example": {
+    "text": [
+      "Um dia de trabalho começa às {start} e termina às {end}, com intervalo de {break} minutos.",
+      "O tempo trabalhado é {result}, ou {decimal} horas em formato decimal."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Por que [[7.75]] horas não são 7 horas e 75 minutos?",
+      "a": "O que vem depois da vírgula é uma fração de hora, e não uma contagem de minutos. Multiplique essa parte por [[60]]: [[0.75]] de hora são 45 minutos."
+    },
+    {
+      "q": "Como calcular um turno noturno?",
+      "a": "Digite os horários de início e fim como eles são. Quando o fim é anterior ao início, ele é contado no dia seguinte, então um turno pode durar até um minuto a menos que 24 horas."
+    },
+    {
+      "q": "O que acontece se os dois horários forem iguais?",
+      "a": "A duração é zero. Para um período completo de 24 horas, adicione-o como uma linha no modo de somar durações."
+    },
+    {
+      "q": "Os minutos ou segundos podem ser 60 ou mais?",
+      "a": "Sim. Nas linhas você pode digitar 90 minutos, e o total é convertido em horas automaticamente."
+    }
+  ]
+}

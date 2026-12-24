@@ -1,0 +1,85 @@
+{
+  "slug": "hajm-kalkulyatori",
+  "name": "Hajm",
+  "tag": "Quti, idish, silindr, shar",
+  "search": [
+    "kub metr",
+    "litr",
+    "silindr",
+    "shar",
+    "sigʻim",
+    "kub",
+    "hajm hisoblash"
+  ],
+  "title": "Hajm kalkulyatori: quti, silindr, konus, shar hajmi",
+  "description": "Quti, kub, silindr, konus, shar, toʻgʻri toʻrtburchakli piramida yoki kapsulaning hajmi, sigʻimi va sirt yuzasini santimetr yoki dyuymda hisoblang.",
+  "h1": "Hajm kalkulyatori",
+  "lede": "Jismni tanlang va ichki yoki tashqi oʻlchamlarini kiriting: u qancha joy egallashi va qancha sigʻdirishini bilib olasiz.",
+  "labels": {
+    "field.shape": "Jism",
+    "opt.shape.box": "Toʻgʻri burchakli quti",
+    "opt.shape.cube": "Kub",
+    "opt.shape.cylinder": "Silindr",
+    "opt.shape.cone": "Konus",
+    "opt.shape.sphere": "Shar",
+    "opt.shape.pyramid": "Toʻrtburchakli piramida",
+    "opt.shape.capsule": "Kapsula",
+    "field.length": "Boʻyi",
+    "field.width": "Eni",
+    "field.side": "Qirrasi",
+    "field.radius": "Radiusi",
+    "field.height": "Balandligi",
+    "field.middle": "Toʻgʻri qismining uzunligi",
+    "out.volume": "Hajmi",
+    "out.capacity": "Sigʻimi",
+    "out.surface": "Sirt yuzasi",
+    "cap.box": "Oʻlchami {length} × {width} × {height} boʻlgan quti hajmi: {volume}",
+    "cap.cube": "Qirrasi {side} boʻlgan kub hajmi: {volume}",
+    "cap.cylinder": "Silindr hajmi {volume}, sigʻimi: {capacity}",
+    "cap.cone": "Konus hajmi {volume}, sigʻimi: {capacity}",
+    "cap.sphere": "Radiusi {radius} boʻlgan shar hajmi: {volume}",
+    "cap.pyramid": "Piramida hajmi: {volume}",
+    "cap.capsule": "Kapsula hajmi {volume}, sigʻimi: {capacity}",
+    "step.box": "Boʻyi, eni va balandligini koʻpaytiring.",
+    "step.cube": "Qirrani uchinchi darajaga koʻtaring.",
+    "step.cylinder": "Doira shaklidagi asos yuzasini balandlikka koʻpaytiring.",
+    "step.cone": "Konus hajmi asosi va balandligi bir xil silindrning uchdan biriga teng.",
+    "step.sphere": "Radius kubini π ga koʻpaytirib, natijani 4/3 ga koʻpaytiring.",
+    "step.pyramid": "Asos yuzasi va balandlik koʻpaytmasining uchdan birini oling.",
+    "step.capsule": "Silindr va uning uchlaridagi ikkita yarim shar hajmlarini qoʻshing.",
+    "step.surface": "Tashqi sirtlarning yuzalarini qoʻshing.",
+    "step.capacity": "Suyuqlik oʻlchovida bu hajm: {capacity}."
+  },
+  "how": {
+    "text": [
+      "V hajm, l boʻyi, w eni, h balandlik, a esa kub qirrasi. r radius aylanma jismlarga tegishli.",
+      "Silindr va konusning asosi hamda balandligi bir xil boʻlsa ham, konus hajmi uch barobar kichik. Piramida bilan quti oʻrtasida ham shunday bogʻliqlik bor.",
+      "Kapsula uzunligi m boʻlgan silindr boʻlib, ikki uchi xuddi shu radiusli yarim sharlar bilan yopilgan, shuning uchun umumiy uzunligi m ga ikkita r qoʻshilganiga teng.",
+      "Sigʻim hisobida bir litr [[1000]] kub santimetrga teng. AQSh galloni roppa-rosa [[231]] kub dyuym."
+    ]
+  },
+  "example": {
+    "text": [
+      "Akvariumning oʻlchami {length} × {width}, balandligi {height}.",
+      "Uch oʻlchamning koʻpaytmasi {volume} boʻladi; labigacha toʻldirilsa, unga sigʻadigan suv: {capacity}. Olti yogʻining umumiy yuzasi: {surface}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Hajm va sigʻim nimasi bilan farq qiladi?",
+      "a": "Hajm jism egallagan joy. Sigʻim idishga qancha sigʻishini bildiradi, shuning uchun uni ichki oʻlchamlar boʻyicha hisoblash kerak."
+    },
+    {
+      "q": "Idishdagi suv qancha tortadi?",
+      "a": "Bir litr chuchuk suvning ogʻirligi bir kilogrammga yaqin. Demak, [[200]] litrli idishda taxminan [[200]] kilogramm suv boʻladi, bunga idishning oʻz ogʻirligi ham qoʻshiladi."
+    },
+    {
+      "q": "Yotqizilgan idish uchun silindr formulasini ishlatsa boʻladimi?",
+      "a": "Idish toʻla boʻlsa ha, balandlik oʻrniga idish uzunligini kiriting. Qisman toʻldirilgan yotiq idishga boshqa formula kerak, bu sahifada u yoʻq."
+    },
+    {
+      "q": "Usti ochiq idishning sirt yuzasi ham shundaymi?",
+      "a": "Yoʻq. Koʻrsatilgan son barcha yoqlarni oʻz ichiga oladi, shuning uchun qopqoqsiz qutida boʻyi bilan eni koʻpaytmasini ayiring."
+    }
+  ]
+}

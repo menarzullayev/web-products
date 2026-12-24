@@ -1,0 +1,61 @@
+{
+  "slug": "calculadora-de-edad",
+  "name": "Edad",
+  "tag": "Años, meses, días y próximo cumpleaños",
+  "search": [
+    "cuántos años tengo",
+    "cumpleaños",
+    "fecha de nacimiento",
+    "años cumplidos",
+    "calcular años",
+    "cuántos días he vivido"
+  ],
+  "title": "Calculadora de edad: edad exacta en años, meses y días",
+  "description": "Calcular la edad exacta a partir de la fecha de nacimiento, hoy o en otra fecha, con meses, semanas y días totales y lo que falta para el próximo cumpleaños.",
+  "h1": "Calculadora de edad",
+  "lede": "Al introducir la fecha de nacimiento aparece la edad actual; cambiando la segunda fecha se ve la edad en otro día.",
+  "labels": {
+    "field.birth": "Fecha de nacimiento",
+    "field.on": "Edad en esta fecha",
+    "out.months": "Meses totales",
+    "out.weeks": "Semanas totales",
+    "out.days": "Días totales",
+    "out.next": "Próximo cumpleaños",
+    "out.until": "Días para el próximo cumpleaños",
+    "out.born": "Nació el",
+    "cap.age": "Edad a fecha de {on} de una persona nacida el {birth}: {result}",
+    "note.leapBirthday": "Este cumpleaños es el 29 de febrero. En los años sin esa fecha se cuenta el 1 de marzo.",
+    "err.order": "Esta fecha es anterior a la fecha de nacimiento."
+  },
+  "how": {
+    "text": [
+      "En la primera fórmula, D₂ es la fecha en la que se mide la edad y A(k) es la fecha k meses completos después del nacimiento. La edad es de y años, m meses y d días. Se cuentan todos los meses completos que caben, siempre a partir del día del mes de nacimiento, y los días sobrantes forman d.",
+      "Cuando un mes es demasiado corto para tener ese día, se usa su último día. Quien nació el 31 de enero cumple un mes el último día de febrero. El cumpleaños del 29 de febrero es la excepción en las fechas anuales: los demás años cae el 1 de marzo.",
+      "En la segunda fórmula, n es el número total de días entre las dos fechas y w el número de semanas completas que contienen. Se trata de fechas de calendario, así que la hora de nacimiento y las zonas horarias no influyen."
+    ]
+  },
+  "example": {
+    "text": [
+      "Se toma como ejemplo a una persona nacida el {birth} y se calcula su edad a fecha de {on}.",
+      "El resultado es {result}. En total, meses completos: {months}; días: {days}. El próximo cumpleaños es el {next}; días que faltan: {until}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Qué edad tiene en un año común alguien nacido el 29 de febrero?",
+      "a": "Esta calculadora suma el año el 1 de marzo. Las leyes varían según el país, y algunas toman el 28 de febrero como fecha legal, así que conviene consultar la norma local cuando sea importante."
+    },
+    {
+      "q": "¿El día del nacimiento cuenta como un día de vida?",
+      "a": "No. El total es el número de noches entre las dos fechas, así que es 0 el día del nacimiento y 1 al día siguiente."
+    },
+    {
+      "q": "¿Por qué dos edades con el mismo número de meses pueden diferir en días?",
+      "a": "Los meses tienen de [[28]] a [[31]] días. El total de días es exacto, mientras que los años y los meses describen posiciones en el calendario."
+    },
+    {
+      "q": "¿Se puede saber la edad en una fecha pasada o futura?",
+      "a": "Sí. Basta con cambiar la segunda fecha. Puede ser el día de un examen, de un viaje o de la jubilación, siempre que no sea anterior a la fecha de nacimiento."
+    }
+  ]
+}

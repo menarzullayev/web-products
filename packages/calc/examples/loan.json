@@ -1,0 +1,69 @@
+{
+  "source": {
+    "name": "OpenStax: Contemporary Mathematics, 6.8 The Basics of Loans",
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-8-the-basics-of-loans",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "amount": "28500",
+        "rate": "3.99",
+        "years": "5"
+      },
+      "expect": {
+        "payment": "524.74",
+        "totalInterest": "2984.54",
+        "totalPaid": "31484.54"
+      }
+    },
+    {
+      "raw": {
+        "amount": "20000",
+        "rate": "7.5",
+        "years": "5"
+      },
+      "expect": {
+        "payment": "400.76",
+        "totalInterest": "4045.51",
+        "totalPaid": "24045.51"
+      }
+    },
+    {
+      "raw": {
+        "amount": "10000",
+        "rate": "12",
+        "years": "1"
+      },
+      "expect": {
+        "payment": "888.49",
+        "totalInterest": "661.86",
+        "totalPaid": "10661.86"
+      }
+    },
+    {
+      "raw": {
+        "amount": "12000",
+        "rate": "0",
+        "years": "2"
+      },
+      "expect": {
+        "payment": "500.00",
+        "totalInterest": "0.00",
+        "totalPaid": "12000.00"
+      }
+    },
+    {
+      "raw": {
+        "amount": "5000",
+        "rate": "36",
+        "years": "3"
+      },
+      "expect": {
+        "payment": "229.02",
+        "totalInterest": "3244.68",
+        "totalPaid": "8244.68"
+      }
+    }
+  ]
+}

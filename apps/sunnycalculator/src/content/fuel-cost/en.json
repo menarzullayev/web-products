@@ -1,0 +1,72 @@
+{
+  "slug": "fuel-cost-calculator",
+  "name": "Fuel cost",
+  "tag": "What a drive costs in fuel",
+  "search": [
+    "gas",
+    "petrol",
+    "trip cost",
+    "mileage",
+    "mpg",
+    "car"
+  ],
+  "title": "Fuel Cost Calculator: Price of a Road Trip",
+  "description": "Estimate the fuel and money a drive takes from distance, consumption and pump price, for one way or return, and split the bill between travellers.",
+  "h1": "Fuel Cost Calculator",
+  "lede": "Enter the distance, your car's consumption and the price at the pump.",
+  "labels": {
+    "field.trip": "Trip",
+    "field.distance": "Distance one way",
+    "field.consumption": "Fuel consumption",
+    "field.price": "Fuel price",
+    "field.people": "People sharing",
+    "opt.trip.oneWay": "One way",
+    "opt.trip.return": "Return",
+    "out.cost": "Fuel cost",
+    "out.fuel": "Fuel needed",
+    "out.perPerson": "Cost per person",
+    "cap.oneWay": "Driving {distance} one way costs about {cost} in fuel",
+    "cap.return": "Driving {distance} there and back costs about {cost} in fuel",
+    "step.return": "Double the distance for the way back.",
+    "step.fuelMetric": "Multiply the distance by the consumption per 100 km.",
+    "step.fuelMpg": "Divide the distance by the miles driven per gallon.",
+    "step.cost": "Multiply the fuel by the price of one unit of it.",
+    "step.perPerson": "Divide the cost by the number of people."
+  },
+  "how": {
+    "tex": [
+      "F = \\frac{d \\cdot c}{100}",
+      "F = \\frac{d}{m}",
+      "K = F \\cdot p"
+    ],
+    "text": [
+      "F is the fuel used and d is the distance driven. With metric figures, c is the consumption in litres for every [[100]] kilometres, so the first formula applies.",
+      "US figures state m, the miles driven on one gallon, so the distance is divided by it instead. A higher m means a thriftier car, while a higher c means a thirstier one.",
+      "K is the cost and p is the price of one litre or one gallon. Road tolls, parking and wear on the car are not included."
+    ]
+  },
+  "example": {
+    "text": [
+      "You drive {distance} in a car rated at {consumption}.",
+      "The trip needs {fuel} of fuel. At the pump price entered above, that comes to {cost}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "How do I find my car's real fuel consumption?",
+      "a": "Fill the tank, reset the trip counter and drive as usual. At the next fill, note the litres or gallons added and the distance. Divide one by the other. Several fills give a steadier figure."
+    },
+    {
+      "q": "How do I convert US miles per gallon to litres per [[100]] km?",
+      "a": "Divide [[235.215]] by the mpg figure. A car doing [[30]] mpg uses about [[7.84]] litres per [[100]] km. The same division works the other way round."
+    },
+    {
+      "q": "Is a UK mpg figure the same as a US one?",
+      "a": "No. A UK gallon is larger, so the same car shows a higher number in the UK: [[30]] mpg in the US is about [[36]] mpg in the UK. Choose “mpg (UK)” beside the consumption field if your figure is British."
+    },
+    {
+      "q": "Why did my trip use more fuel than the estimate?",
+      "a": "Official ratings are measured under set conditions. High speed, short cold trips, traffic, hills, a roof box, heavy loads and soft tyres all raise consumption."
+    }
+  ]
+}

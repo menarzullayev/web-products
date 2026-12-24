@@ -1,0 +1,85 @@
+{
+  "slug": "calculadora-de-gpa",
+  "name": "GPA",
+  "tag": "Média de notas ponderada por créditos",
+  "search": [
+    "média de notas",
+    "coeficiente de rendimento",
+    "faculdade",
+    "universidade",
+    "créditos",
+    "semestre",
+    "gpa"
+  ],
+  "title": "Calculadora de GPA: média do semestre e acumulada",
+  "description": "Calcule seu GPA (média de notas) na escala de 4 pontos a partir de notas em letras e créditos, e some períodos anteriores para o GPA acumulado.",
+  "h1": "Calculadora de GPA",
+  "lede": "Informe a nota em letra e os créditos de cada disciplina. Os resultados anteriores são opcionais.",
+  "labels": {
+    "field.name": "Disciplina (opcional)",
+    "field.grade": "Nota",
+    "field.credits": "Créditos",
+    "field.prevGpa": "GPA anterior",
+    "field.prevCredits": "Créditos anteriores",
+    "hint.prevGpa": "Deixe os dois campos anteriores vazios para calcular só um período.",
+    "opt.grade.aPlus": "A+ (4,0)",
+    "opt.grade.a": "A (4,0)",
+    "opt.grade.aMinus": "A− (3,7)",
+    "opt.grade.bPlus": "B+ (3,3)",
+    "opt.grade.b": "B (3,0)",
+    "opt.grade.bMinus": "B− (2,7)",
+    "opt.grade.cPlus": "C+ (2,3)",
+    "opt.grade.c": "C (2,0)",
+    "opt.grade.cMinus": "C− (1,7)",
+    "opt.grade.dPlus": "D+ (1,3)",
+    "opt.grade.d": "D (1,0)",
+    "opt.grade.dMinus": "D− (0,7)",
+    "opt.grade.f": "F (0)",
+    "out.gpa": "GPA",
+    "out.credits": "Total de créditos",
+    "out.points": "Pontos",
+    "out.cumulative": "GPA acumulado",
+    "band.f": "Faixa F",
+    "band.d": "Faixa D",
+    "band.c": "Faixa C",
+    "band.b": "Faixa B",
+    "band.a": "Faixa A",
+    "step.points": "Em cada disciplina, multiplique os pontos da nota pelos créditos e depois some os resultados.",
+    "step.gpa": "Divida os pontos pelo total de créditos.",
+    "step.cumulative": "Some os pontos e os créditos dos períodos anteriores e divida novamente.",
+    "err.both": "Preencha o GPA anterior e os créditos anteriores, ou nenhum dos dois.",
+    "err.divzero": "As disciplinas somam 0 créditos, então não há média.",
+    "note.scale": "Em uma escala de 4 pontos. Cada instituição define seus próprios limites; confira as regras da sua."
+  },
+  "how": {
+    "text": [
+      "O GPA (Grade Point Average) é uma média em que as disciplinas maiores pesam mais. Cada nota em letra vale um número de pontos p, e cada disciplina tem um número de créditos c. G é a média das disciplinas listadas.",
+      "Para o resultado acumulado, G com índice t, a média anterior é primeiro transformada de volta em pontos, multiplicando-a pelos créditos anteriores. G e c com índice 0 são o GPA e os créditos anteriores.",
+      "Esta página atribui [[4]] pontos a um A, [[3]] a um B, [[2]] a um C, [[1]] a um D e nenhum a um F, e o sinal de mais ou de menos altera o valor em cerca de um terço. As escalas variam entre as instituições: algumas dão [[4.3]] para um A+, então confira as regras da sua."
+    ]
+  },
+  "example": {
+    "text": [
+      "Um estudante cursa três disciplinas: um A em uma de [[3]] créditos, um B+ em uma de [[4]] e um A− em uma de [[3]].",
+      "Os pontos somam {points} em {credits} créditos, então o GPA é {gpa}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Disciplinas de aprovado ou reprovado contam no GPA?",
+      "a": "Na maioria das instituições, a aprovação dá créditos, mas não dá pontos, e fica fora da média. A reprovação pode contar como zero ponto. Não inclua na lista uma disciplina apenas aprovada e verifique a regra da sua instituição para as reprovadas."
+    },
+    {
+      "q": "Qual é a diferença entre GPA ponderado e não ponderado?",
+      "a": "O GPA não ponderado usa a mesma escala para todas as disciplinas. O ponderado dá pontos extras às turmas mais difíceis, por isso pode passar de [[4]]. Esta calculadora não pondera pela dificuldade, apenas pelos créditos."
+    },
+    {
+      "q": "Um único período bom pode aumentar muito o meu GPA?",
+      "a": "Depende de quantos créditos você já tem. Depois de [[15]] créditos com média [[3]], um período de [[15]] créditos com [[4]] resulta em [[3.5]]. Depois de [[90]] créditos, o mesmo período muda bem menos a média."
+    },
+    {
+      "q": "E se eu cursar uma disciplina de novo?",
+      "a": "Cada instituição trata a repetição de um jeito. Algumas substituem a nota antiga pela nova, outras mantêm as duas. Liste as disciplinas da forma como a sua instituição as considera."
+    }
+  ]
+}

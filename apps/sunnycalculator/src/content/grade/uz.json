@@ -1,0 +1,75 @@
+{
+  "slug": "baho-kalkulyatori",
+  "name": "Baho",
+  "tag": "Fan bahosi va yakuniy imtihon balli",
+  "search": [
+    "ball hisoblash",
+    "yakuniy nazorat",
+    "maktab",
+    "imtihon",
+    "reyting",
+    "test natijasi",
+    "vaznli oʻrtacha"
+  ],
+  "title": "Baho kalkulyatori: vaznli oʻrtacha va yakuniy imtihon",
+  "description": "Vaznli ballardan fan bahosini yoki istagan bahoga erishish uchun yakuniy imtihonda kerak boʻladigan ballni toping. Yechim koʻrsatiladi.",
+  "h1": "Baho kalkulyatori",
+  "lede": "Baholangan ishlaringizning vaznli oʻrtachasini hisoblang yoki yakuniy imtihonda qancha ball kerakligini bilib oling.",
+  "labels": {
+    "mode.weighted": "Vaznli baho",
+    "mode.final": "Yakuniy imtihon",
+    "field.name": "Ish turi (ixtiyoriy)",
+    "field.score": "Ball",
+    "field.weight": "Vazni",
+    "field.current": "Hozirgi baho",
+    "field.wanted": "Istagan bahoyingiz",
+    "field.finalWeight": "Yakuniy imtihon vazni",
+    "out.average": "Vaznli oʻrtacha",
+    "out.totalWeight": "Jami vazn",
+    "out.needed": "Yakuniyda kerakli ball",
+    "band.below50": "Yarmidan kam",
+    "band.from50": "Yarmi yoki koʻproq",
+    "band.from70": "Yaxshi",
+    "band.from85": "Juda yaxshi",
+    "cap.weighted": "Vaznli oʻrtachangiz {average}, jami vazn {totalWeight}",
+    "cap.final": "Yakunda {wanted} olish uchun yakuniy imtihonda {needed} kerak",
+    "step.products": "Har bir ballni vazniga koʻpaytirib, koʻpaytmalarni qoʻshing.",
+    "step.divide": "Bu yigʻindini jami vaznga boʻling.",
+    "step.final": "Maqsaddan hozirgi bahoyingiz taʼminlagan qismni ayiring, soʻng imtihon vazniga boʻling.",
+    "err.divzero": "Vaznlar yigʻindisi 0, shuning uchun oʻrtacha hisoblab boʻlmaydi.",
+    "note.weightsNot100": "Vaznlar yigʻindisi 100% emas. Oʻrtacha faqat roʻyxatdagi ishlar boʻyicha.",
+    "note.over100": "Kerakli ball 100% dan yuqori. Qoʻshimcha ballsiz bu maqsadga erishib boʻlmaydi.",
+    "note.alreadySafe": "Yakuniy imtihondan 0 olsangiz ham, bu maqsadga erishasiz.",
+    "note.scale": "Foizlarda umumiy moʻljal. Oʻtish ballari va harfli baholar oʻquv yurtlarida har xil."
+  },
+  "how": {
+    "text": [
+      "Birinchi formulada har bir s ball oʻz w vazniga koʻpaytiriladi, A esa shu koʻpaytmalar yigʻindisini vaznlar yigʻindisiga boʻlishdan chiqadi. Jami vaznga boʻlingani uchun vaznlar foiz, ball yoki boshqa istalgan oʻlchovda boʻlishi mumkin.",
+      "Ikkinchi formulada C hozirgi bahoyingiz, T istagan bahoyingiz, w yakuniy imtihonning kasr koʻrinishidagi ulushi, x esa imtihonda olish kerak boʻlgan ball."
+    ]
+  },
+  "example": {
+    "text": [
+      "Uy vazifasidan [[88]]% olingan, vazni [[30]]%, oraliq nazoratdan [[76]]%, vazni [[30]]%, loyihadan [[92]]%, vazni [[40]]%.",
+      "Ballar vaznlarga koʻpaytirilib qoʻshiladi va jami vaznga, yaʼni {totalWeight} ga boʻlinadi. Fan bahosi: {average}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Menda [[88]]% bor va yakuniy imtihon vazni [[20]]% boʻlsa, [[90]]% olish uchun unda qancha kerak?",
+      "a": "Bajarilgan ishlar [[88]] × [[0.8]] = [[70.4]] ball beradi. Maqsad [[90]], demak imtihon [[19.6]] ball qoʻshishi kerak, [[19.6]] ÷ [[0.2]] = [[98]]%."
+    },
+    {
+      "q": "Vaznli oʻrtacha oddiy oʻrtachadan nimasi bilan farq qiladi?",
+      "a": "Oddiy oʻrtachada barcha ballar teng hisoblanadi. Vaznli oʻrtachada imtihon kichik testdan koʻproq salmoqqa ega boʻlishi mumkin. Vaznlar teng boʻlsa, ikkalasi bir xil son beradi."
+    },
+    {
+      "q": "Fanning bir qismi hali baholanmagan boʻlsa-chi?",
+      "a": "Faqat baholangan ishlarni kiriting. Natija hozirgacha toʻplagan bahoyingiz boʻladi, uni yakuniy imtihon rejimida hozirgi baho sifatida ishlatishingiz mumkin."
+    },
+    {
+      "q": "Foiz oʻrniga ball kiritsam boʻladimi?",
+      "a": "Avval har bir natijani foizga aylantiring: toʻplangan ballni mumkin boʻlgan eng yuqori ballga boʻling. Shunda eng yuqori ball vazn vazifasini bajarishi mumkin."
+    }
+  ]
+}

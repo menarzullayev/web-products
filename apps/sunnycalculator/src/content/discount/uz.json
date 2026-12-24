@@ -1,0 +1,77 @@
+{
+  "slug": "chegirma-kalkulyatori",
+  "name": "Chegirma",
+  "tag": "Chegirmali narx, chegirma foizi, eski narx",
+  "search": [
+    "skidka",
+    "aksiya",
+    "arzonlashtirish",
+    "chegirmali narx",
+    "kupon",
+    "xarid",
+    "sale"
+  ],
+  "title": "Chegirma kalkulyatori: chegirmali narx va foiz",
+  "description": "Chegirmali narxni, ikki narx orasidagi chegirma foizini yoki chegirmadan oldingi narxni hisoblang. Ustiga ikkinchi chegirmani ham qoʻshish mumkin.",
+  "h1": "Chegirma kalkulyatori",
+  "lede": "Arzonlashtirilgan mahsulot aslida qanchaga tushishini va qancha pul tejashingizni bilib oling.",
+  "labels": {
+    "mode.price": "Yangi narx",
+    "mode.percent": "Chegirma foizi",
+    "mode.original": "Eski narx",
+    "field.price": "Eski narx",
+    "field.sale": "Chegirmali narx",
+    "field.percent": "Chegirma",
+    "field.extra": "Yana chegirma",
+    "hint.extra": "Ixtiyoriy. Chegirmali narxdan olinadi.",
+    "out.final": "Yakuniy narx",
+    "out.save": "Tejaysiz",
+    "out.total": "Jami chegirma",
+    "out.off": "Chegirma",
+    "out.original": "Chegirmagacha narx",
+    "cap.price": "Narx {price}, chegirma {percent}: toʻlanadi {final}",
+    "cap.extra": "Narx {price}, chegirma {percent}, yana {extra}: toʻlanadi {final}",
+    "cap.percent": "Narx {price} edi, {sale} boʻldi: chegirma {off}",
+    "cap.original": "Chegirma {percent}, yangi narx {sale}: eski narx {original}",
+    "step.price": "Narxdan chegirma ulushini ayiring.",
+    "step.first": "Birinchi chegirmani qoʻllang.",
+    "step.second": "Qoʻshimcha chegirmani arzonlashgan narxga qoʻllang.",
+    "step.save": "Eski narxdan chegirmali narxni ayiring.",
+    "step.off": "Tejalgan summani eski narxga boʻlib, 100 ga koʻpaytiring.",
+    "step.original": "Chegirmali narxni narxning qolgan ulushiga boʻling.",
+    "step.saved": "Tejalgan summani topish uchun chegirmali narxni ayiring.",
+    "err.higher": "Chegirmali narx eski narxdan yuqori.",
+    "err.full": "Chegirma 100% boʻlsa, eski narxni hisoblab boʻlmaydi."
+  },
+  "how": {
+    "text": [
+      "P chegirmagacha boʻlgan narx, S siz toʻlaydigan narx, d chegirma, e esa qoʻshimcha chegirma. Chegirma bitta boʻlsa, e ni nol qoldiring.",
+      "Narx yorligʻidan chegirma foizini topish uchun tejalgan P − S summani eski narx P ga boʻling. Foiz doim eski narxga nisbatan hisoblanadi.",
+      "Uchinchi formula chegirmali narxdan eski narxni tiklaydi. Chegirma foizini S ning ustiga qayta qoʻshsangiz, kichikroq son chiqadi, chunki bu foiz S dan emas, P dan hisoblangan."
+    ]
+  },
+  "example": {
+    "text": [
+      "Poyabzal narxi {price}, chegirma {percent}.",
+      "Siz {final} toʻlaysiz, tejalgan summa esa {save}."
+    ]
+  },
+  "faq": [
+    {
+      "q": "[[20]]% chegirma va yana [[10]]% chegirma [[30]]% chegirmaga tengmi?",
+      "a": "Yoʻq. Qoʻshimcha [[10]]% arzonlashgan narxdan olinadi. [[100]] dan birinchi chegirmadan keyin [[80]], ikkinchisidan keyin [[72]] qoladi, yaʼni jami chegirma [[28]]%."
+    },
+    {
+      "q": "Ikki foizli chegirmaning tartibi muhimmi?",
+      "a": "Yoʻq, chunki ikkala koeffitsiyent bir-biriga koʻpaytiriladi. Aniq summadagi chegirma foizli chegirma bilan birga kelsa, holat boshqacha: bunda tartib natijani oʻzgartiradi."
+    },
+    {
+      "q": "Chegirmadan oldingi narxni qanday topaman?",
+      "a": "Chegirmali narxni birdan chegirma ulushini ayirishdan chiqqan songa boʻling. [[25]]% chegirmadan keyin narx [[60]] boʻlsa, [[60]] ni [[0.75]] ga boʻlasiz va [[80]] chiqadi."
+    },
+    {
+      "q": "Natijaga savdo soligʻi kirganmi?",
+      "a": "Yoʻq. Natija siz kiritgan narxning chegirmali qiymati. Narxlar soliqsiz koʻrsatilgan boʻlsa, soliqni chegirmali narxga keyin qoʻshing."
+    }
+  ]
+}

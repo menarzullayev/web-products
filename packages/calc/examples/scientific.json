@@ -1,0 +1,45 @@
+{
+  "source": {
+    "name": "OpenStax: College Algebra 2e, 1.1 Real Numbers: Algebra Essentials",
+    "url": "https://openstax.org/books/college-algebra-2e/pages/1-1-real-numbers-algebra-essentials",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "mode": "deg",
+        "expr": "sin(30)+√(16)^2"
+      },
+      "expect": {
+        "result": "16.5"
+      }
+    },
+    {
+      "raw": {
+        "mode": "rad",
+        "expr": "cos(π)"
+      },
+      "expect": {
+        "result": "-1"
+      }
+    },
+    {
+      "raw": {
+        "mode": "deg",
+        "expr": "(2+3)^2*4-10/5"
+      },
+      "expect": {
+        "result": "98"
+      }
+    },
+    {
+      "raw": {
+        "mode": "deg",
+        "expr": "-3^2"
+      },
+      "expect": {
+        "result": "-9"
+      }
+    }
+  ]
+}

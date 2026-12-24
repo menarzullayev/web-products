@@ -1,0 +1,93 @@
+{
+  "source": {
+    "name": "OpenStax: Contemporary Mathematics, 6.6 Methods of Savings",
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-6-methods-of-savings",
+    "checked": "2026-12-24"
+  },
+  "examples": [
+    {
+      "raw": {
+        "principal": "10000",
+        "monthly": "0",
+        "rate": "5",
+        "years": "10",
+        "freq": "yearly"
+      },
+      "expect": {
+        "balance": "16288.95",
+        "interest": "6288.95",
+        "effective": "5.0000"
+      }
+    },
+    {
+      "raw": {
+        "principal": "0",
+        "monthly": "250",
+        "rate": "3.75",
+        "years": "8",
+        "freq": "monthly"
+      },
+      "expect": {
+        "balance": "27938.20",
+        "interest": "3938.20",
+        "effective": "3.8151"
+      }
+    },
+    {
+      "raw": {
+        "principal": "10000",
+        "monthly": "100",
+        "rate": "5",
+        "years": "10",
+        "freq": "yearly"
+      },
+      "expect": {
+        "balance": "31725.26",
+        "interest": "9725.26",
+        "effective": "5.0000"
+      }
+    },
+    {
+      "raw": {
+        "principal": "5000",
+        "monthly": "0",
+        "rate": "6",
+        "years": "5",
+        "freq": "quarterly"
+      },
+      "expect": {
+        "balance": "6734.28",
+        "interest": "1734.28",
+        "effective": "6.1364"
+      }
+    },
+    {
+      "raw": {
+        "principal": "1000",
+        "monthly": "50",
+        "rate": "0",
+        "years": "3",
+        "freq": "monthly"
+      },
+      "expect": {
+        "balance": "2800.00",
+        "interest": "0.00",
+        "effective": "0.0000"
+      }
+    },
+    {
+      "raw": {
+        "principal": "1000",
+        "monthly": "0",
+        "rate": "10",
+        "years": "2",
+        "freq": "daily"
+      },
+      "expect": {
+        "balance": "1221.37",
+        "interest": "221.37",
+        "effective": "10.5156"
+      }
+    }
+  ]
+}

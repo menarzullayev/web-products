@@ -1,0 +1,79 @@
+{
+  "slug": "calculadora-de-salario",
+  "name": "Salario",
+  "tag": "Sueldo por hora, semana, mes y año",
+  "search": [
+    "sueldo",
+    "salario",
+    "pago por hora",
+    "ingreso anual",
+    "nómina",
+    "cuánto gano",
+    "sueldo mensual"
+  ],
+  "title": "Calculadora de salario: sueldo por hora, mensual y anual",
+  "description": "Convertir un sueldo entre importes por hora, día, semana, quincena, mes y año según las horas, los días y las semanas pagadas de cada caso. Solo salario bruto.",
+  "h1": "Calculadora de salario",
+  "lede": "Con un solo importe y el periodo que cubre se obtiene el mismo sueldo para los demás periodos. Las cifras son brutas: no incluyen impuestos.",
+  "labels": {
+    "field.amount": "Sueldo",
+    "field.per": "Pagado por",
+    "field.hours": "Horas por semana",
+    "field.days": "Días por semana",
+    "field.weeks": "Semanas pagadas al año",
+    "hint.weeks": "Incluir las vacaciones pagadas, no el tiempo sin sueldo",
+    "opt.per.hour": "Hora",
+    "opt.per.day": "Día",
+    "opt.per.week": "Semana",
+    "opt.per.month": "Mes",
+    "opt.per.year": "Año",
+    "out.year": "Al año",
+    "out.month": "Al mes",
+    "out.fortnight": "Cada dos semanas",
+    "out.week": "A la semana",
+    "out.day": "Al día",
+    "out.hour": "Por hora",
+    "cap.year": "Salario bruto anual, antes de impuestos",
+    "step.year": "Convertir la cifra en el sueldo de un año completo.",
+    "step.month": "Dividir el año entre 12 meses.",
+    "step.fortnight": "Dividir el año entre 26 periodos de dos semanas.",
+    "step.week": "Dividir el año entre el número de semanas pagadas.",
+    "step.day": "Dividir el sueldo semanal entre los días trabajados por semana.",
+    "step.hour": "Dividir el sueldo semanal entre las horas trabajadas por semana."
+  },
+  "how": {
+    "text": [
+      "Todas las conversiones pasan por el salario anual Y. A partir de una tarifa por hora h, se multiplica por las horas semanales H y las semanas pagadas al año W. Una tarifa diaria se multiplica por los días por semana y por W, una semanal por W y un salario mensual por doce.",
+      "El importe mensual M y el quincenal F reparten el año por igual entre doce meses o veintiséis pagas, aunque los meses no duren lo mismo.",
+      "El sueldo semanal w corresponde a una semana pagada. N es el número de días laborables por semana, así que D es el sueldo de un día y h el de una hora. Todas las cifras son brutas, antes del impuesto sobre la renta y otras deducciones."
+    ]
+  },
+  "example": {
+    "text": [
+      "Un empleo paga {amount} por hora. Horas por semana: {hours}. Semanas al año: {weeks}.",
+      "Eso supone {year} al año, o {month} al mes y {week} a la semana, antes de impuestos."
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Cuántas horas laborables tiene un año?",
+      "a": "Una jornada completa de [[40]] horas durante [[52]] semanas da [[2080]] horas, unas [[173.33]] horas al mes. El total propio es menor si algunas semanas no se pagan."
+    },
+    {
+      "q": "¿Cómo pasar rápido de salario por hora a salario anual?",
+      "a": "Con [[40]] horas semanales, se duplica la cifra por hora y se añaden tres ceros para tener una aproximación. El factor exacto es [[2080]], así que [[$25]] por hora son [[$52000]] al año."
+    },
+    {
+      "q": "¿Cobrar cada dos semanas es lo mismo que cobrar dos veces al mes?",
+      "a": "No. Cada dos semanas son [[26]] pagos al año y dos veces al mes son [[24]]. Con [[$52000]] anuales, son [[$2000]] frente a [[$2166.67]] por pago."
+    },
+    {
+      "q": "¿Cuánto de esto se cobra en mano?",
+      "a": "Menos de lo que aparece. El impuesto sobre la renta, las cotizaciones sociales y otras deducciones dependen del país y de la situación personal, y esta calculadora no las resta."
+    },
+    {
+      "q": "¿Las vacaciones cambian el resultado?",
+      "a": "Las pagadas no: deben contarse entre las semanas pagadas. Las semanas sin sueldo hay que descontarlas, lo que reduce el total anual de una tarifa por hora, día o semana."
+    }
+  ]
+}
